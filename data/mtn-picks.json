@@ -5,12 +5,103 @@
     "part1": "https://www.mtn.co.kr/program/588/replay",
     "part2": "https://www.mtn.co.kr/program/589/replay"
   },
-  "generated_at": "2026-11-27T22:15:29+00:00",
+  "generated_at": "2026-12-01T04:05:57+00:00",
   "collection_status": "partial",
   "errors": [
     "레이크머티리얼즈 vs에이비엘바이오: 종목코드 확인 불가"
   ],
   "stocks": [
+    {
+      "code": "078600",
+      "name": "대주전자재료",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
+      "mentions": 2,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121e23-a216-1b94-81a2-17c56e5c0032",
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 엘리스 vs 케이엠더블유 vs 루닛 vs 대주전자재료, 공략법은? 2026-11-30",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+    },
+    {
+      "code": "161580",
+      "name": "필옵틱스",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6120a7f-a22b-1bf8-81a2-2d8260b50012"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '필옵틱스, 드림시큐리티' 명예의 전당 갈 종목은? 2026-11-30",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6120a7f-a22b-1bf8-81a2-2d8260b50012"
+    },
+    {
+      "code": "032500",
+      "name": "케이엠더블유",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 엘리스 vs 케이엠더블유 vs 루닛 vs 대주전자재료, 공략법은? 2026-11-30",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+    },
+    {
+      "code": "0158S0",
+      "name": "엘리스",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 엘리스 vs 케이엠더블유 vs 루닛 vs 대주전자재료, 공략법은? 2026-11-30",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+    },
+    {
+      "code": "328130",
+      "name": "루닛",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 엘리스 vs 케이엠더블유 vs 루닛 vs 대주전자재료, 공략법은? 2026-11-30",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
+    },
+    {
+      "code": "203650",
+      "name": "드림시큐리티",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6120a7f-a22b-1bf8-81a2-2d8260b50012"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '필옵틱스, 드림시큐리티' 명예의 전당 갈 종목은? 2026-11-30",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6120a7f-a22b-1bf8-81a2-2d8260b50012"
+    },
     {
       "code": "397030",
       "name": "에이프릴바이오",
@@ -182,21 +273,6 @@
     {
       "code": "439090",
       "name": "마녀공장",
-      "market": "코스닥",
-      "theme": "robot",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "mentions": 1,
-      "episodes": [
-        "1부|https://www.mtn.co.kr/program/588/replay/c6121e23-a216-1b94-81a2-17c56e5c0032"
-      ],
-      "latest_part": "1부",
-      "latest_episode": "[여의도 투자본부 1부] '마녀공장, 대주전자재료' 명예의 전당 갈 종목은? 2026-11-26",
-      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121e23-a216-1b94-81a2-17c56e5c0032"
-    },
-    {
-      "code": "078600",
-      "name": "대주전자재료",
       "market": "코스닥",
       "theme": "robot",
       "first_seen": "2026-11-26",
