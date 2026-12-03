@@ -1117,7 +1117,7 @@ function setupWarningTips(){
 }
 
 
-const interestThemes=[['gold','금'],['cable','전선'],['semiconductor','반도체'],['aerospace','우주항공'],['oil','유가'],['ai','AI'],['defense','방산'],['telecom','통신'],['battery','2차전지'],['shipping','해운'],['robot','로봇'],['beauty','화장품'],['bio','바이오']];
+const interestThemes=[['spacex','스페이스X'],['gold','금'],['cable','전선'],['semiconductor','반도체'],['aerospace','우주항공'],['oil','유가'],['ai','AI'],['defense','방산'],['telecom','통신'],['battery','2차전지'],['shipping','해운'],['robot','로봇'],['beauty','화장품'],['bio','바이오']];
 function themeData(id){return (newsMeta.themes||[]).find(t=>t.id===id)||{id,label:interestThemes.find(x=>x[0]===id)?.[1]||id,articles:[],candidates:[],errors:[]}}
 function themeCandidates(id){return (themeData(id).candidates||[]).filter(c=>rows.some(r=>String(r.code)===String(c.code)))}
 const primaryThemeOverrides={
@@ -1143,6 +1143,7 @@ const themeKeywordRules={
 };
 function stockThemeIds(stock){
  const code=String(stock?.code||''),weighted=[];
+ if(fixedWatch.some(w=>String(w.code)===code&&w.theme==="spacex"))weighted.push({id:"spacex",weight:2000,order:-2});
  if(primaryThemeOverrides[code])weighted.push({id:primaryThemeOverrides[code],weight:1000,order:-1});
  (newsMeta.themes||[]).forEach((t,idx)=>{
   const c=(t.candidates||[]).find(x=>String(x.code)===code);
@@ -1414,6 +1415,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
     <div id="nfScopeTabs" class="nfScopeTabs">
       <button type="button" data-scope="saved" class="active">저장 종목</button>
       <button type="button" data-scope="mtn">MTN PICK</button>
+      <button type="button" data-scope="spacex">스페이스X</button>
     </div>
     <label class="nfSearch">
       <input id="nfSearch" type="search" placeholder="저장된 종목명 또는 코드 검색" autocomplete="off">
@@ -1449,6 +1451,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
  let list=[],mtnByCode={},fixedCodes=new Set(),activeScope='saved',searchQuery='';
 
  const themeDefs=[
+  ['spacex','스페이스X',/스페이스X|SpaceX/i],
   ['semiconductor','반도체',/반도체|HBM|메모리|웨이퍼|파운드리|패키징|식각|증착/i],
   ['ai','AI·소프트웨어',/인공지능|AI|LLM|생성형|딥러닝|소프트웨어|클라우드|데이터센터/i],
   ['robot','로봇',/로봇|로보틱스|자동화|스마트팩토리|협동로봇/i],
@@ -1520,6 +1523,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
  }
  function themeFor(stock){
   const code=String(stock.code);
+  if(stock.theme==='spacex')return 'spacex';
   if(mtnByCode[code]?.theme&&mtnByCode[code].theme!=='other')return mtnByCode[code].theme;
   if(nfPrimaryThemeOverrides[code])return nfPrimaryThemeOverrides[code];
   const articles=n.stocks?.[code]?.news||[];
@@ -1571,8 +1575,9 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
   const mtnBadge=mp?'<span class="nfMtnBadge"><b>MTN PICK</b> '+escapeHtml(mp.latest_part||'')+' · '+escapeHtml(mp.last_seen||'날짜 미확인')+' · '+Number(mp.mentions||1)+'회</span>':'';
   const canDelete=!fixedCodes.has(code)&&!mp;
   const deleteButton=canDelete?'<button class="nfDelete" type="button" data-delete="'+escapeHtml(code)+'">삭제</button>':'';
+  const spacexInfo=stock.theme==='spacex'?'<div class="nfMtnEpisode"><b>'+escapeHtml(stock.spacex_stage||'관련 후보')+'</b> · '+escapeHtml(stock.spacex_product||'')+'</div>':'';
   const episode=mp?'<div class="nfMtnEpisode">'+escapeHtml(mp.latest_episode||'여의도 투자본부 PICK')+(mp.latest_url?' · <a href="'+safeUrl(mp.latest_url)+'" target="_blank" rel="noopener noreferrer">방송 보기</a>':'')+'</div>':'';
-  return '<article class="nfCard"><div class="nfCardHead"><div><h3>'+escapeHtml(stock.name)+'</h3><span class="nfCode">'+escapeHtml(code)+'</span>'+mtnBadge+'</div>'+deleteButton+'</div>'+episode+
+  return '<article class="nfCard"><div class="nfCardHead"><div><h3>'+escapeHtml(stock.name)+'</h3><span class="nfCode">'+escapeHtml(code)+'</span>'+mtnBadge+'</div>'+deleteButton+'</div>'+episode+spacexInfo+
    '<div class="nfFlow"><div class="nfMetric"><small>외국인 5일</small><b class="'+flowClass(flow?.foreign5)+'">'+fmt(flow?.foreign5)+'</b></div><div class="nfMetric"><small>기관 5일</small><b class="'+flowClass(flow?.inst5)+'">'+fmt(flow?.inst5)+'</b></div></div>'+
    '<div class="nfNewsTitle">저장된 최신 뉴스</div><div class="nfNews">'+newsHtml+'</div>'+more+
    '<div class="nfLinks"><a href="https://finance.naver.com/item/frgn.naver?code='+encodeURIComponent(code)+'" target="_blank" rel="noopener noreferrer">수급 원문</a><a href="https://news.google.com/search?q='+encodeURIComponent(stock.name)+'&hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener noreferrer">최신 뉴스 검색</a><a href="https://dart.fss.or.kr/" target="_blank" rel="noopener noreferrer">DART 공시</a></div></article>';
@@ -1583,7 +1588,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
  function filteredStocks(){
   const source=activeScope==='mtn'
    ?(mtn.stocks||[]).map(p=>({code:p.code,name:p.name,mtn_pick:true,mtn_mentions:p.mentions,mtn_last_seen:p.last_seen,mtn_theme:p.theme}))
-   :list.filter(x=>!mtnByCode[String(x.code)]||fixedCodes.has(String(x.code)));
+   :activeScope==='spacex'?list.filter(x=>x.theme==='spacex'):list.filter(x=>!mtnByCode[String(x.code)]||fixedCodes.has(String(x.code)));
   const q=searchQuery.trim().toLowerCase();
   if(!q)return source;
   return source.filter(x=>String(x.name||'').toLowerCase().includes(q)||String(x.code||'').toLowerCase().includes(q));
@@ -1594,7 +1599,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
   const filtered=filteredStocks();
   el('nfSearchCount').textContent=searchQuery?filtered.length+'개':'';
   el('nfThemeNav').hidden=activeScope==='mtn';
-  document.querySelector('.nfToolbar strong').textContent=activeScope==='mtn'?'MTN 여의도 투자본부':'테마 바로가기';
+  document.querySelector('.nfToolbar strong').textContent=activeScope==='mtn'?'MTN 여의도 투자본부':activeScope==='spacex'?'스페이스X 공급망 · 납품 보도와 후보 구분 (직접계약 확정 여부 별도 확인)':'테마 바로가기';
   if(activeScope==='mtn'){
    el('nfThemeNav').innerHTML='';
    const sorted=[...filtered].sort((a,b)=>{
