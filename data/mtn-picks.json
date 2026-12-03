@@ -5,12 +5,104 @@
     "part1": "https://www.mtn.co.kr/program/588/replay",
     "part2": "https://www.mtn.co.kr/program/589/replay"
   },
-  "generated_at": "2026-12-02T11:57:08+00:00",
+  "generated_at": "2026-12-03T16:00:34+00:00",
   "collection_status": "partial",
   "errors": [
     "레이크머티리얼즈 vs에이비엘바이오: 종목코드 확인 불가"
   ],
   "stocks": [
+    {
+      "code": "103590",
+      "name": "일진전기",
+      "market": "코스피",
+      "theme": "semiconductor",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-02",
+      "mentions": 2,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6122192-a20c-1007-81a2-0dace16c000f",
+        "1부|https://www.mtn.co.kr/program/588/replay/c6120104-a235-13d3-81a2-376367210030"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '가온전선, 일진전기' 명예의 전당 갈 종목은? 2026-12-02",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6120104-a235-13d3-81a2-376367210030"
+    },
+    {
+      "code": "278470",
+      "name": "에이피알",
+      "market": "코스피",
+      "theme": "robot",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-02",
+      "mentions": 2,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121df7-a1f7-1832-81a2-08d0074800e0",
+        "2부|https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? 2026-12-02",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+    },
+    {
+      "code": "0053F0",
+      "name": "티앤이코리아",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? 2026-12-02",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+    },
+    {
+      "code": "089890",
+      "name": "코세스",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? 2026-12-02",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+    },
+    {
+      "code": "000500",
+      "name": "가온전선",
+      "market": "코스피",
+      "theme": "robot",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6120104-a235-13d3-81a2-376367210030"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '가온전선, 일진전기' 명예의 전당 갈 종목은? 2026-12-02",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6120104-a235-13d3-81a2-376367210030"
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "코스피",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? 2026-12-02",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c61220ac-a235-158d-81a2-376a352b003f"
+    },
     {
       "code": "047810",
       "name": "한국항공우주",
@@ -436,21 +528,6 @@
       "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121df7-a1f7-1832-81a2-08d074bd00e1"
     },
     {
-      "code": "103590",
-      "name": "일진전기",
-      "market": "코스피",
-      "theme": "semiconductor",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "mentions": 1,
-      "episodes": [
-        "2부|https://www.mtn.co.kr/program/589/replay/c6122192-a20c-1007-81a2-0dace16c000f"
-      ],
-      "latest_part": "2부",
-      "latest_episode": "[여의도 투자본부 2부] HPSP vs 현대무벡스 vs 일진전기 vs 나노신소재, 공략법은? 2026-11-24",
-      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6122192-a20c-1007-81a2-0dace16c000f"
-    },
-    {
       "code": "058610",
       "name": "에스피지",
       "market": "코스닥",
@@ -524,21 +601,6 @@
       "latest_part": "2부",
       "latest_episode": "[여의도 투자본부 2부] HPSP vs 현대무벡스 vs 일진전기 vs 나노신소재, 공략법은? 2026-11-24",
       "latest_url": "https://www.mtn.co.kr/program/589/replay/c6122192-a20c-1007-81a2-0dace16c000f"
-    },
-    {
-      "code": "278470",
-      "name": "에이피알",
-      "market": "코스피",
-      "theme": "robot",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "mentions": 1,
-      "episodes": [
-        "1부|https://www.mtn.co.kr/program/588/replay/c6121df7-a1f7-1832-81a2-08d0074800e0"
-      ],
-      "latest_part": "1부",
-      "latest_episode": "[여의도 투자본부 1부] '로보티즈, 에이피알' 명예의 전당 갈 종목은? 2026-11-23",
-      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121df7-a1f7-1832-81a2-08d0074800e0"
     },
     {
       "code": "041510",
