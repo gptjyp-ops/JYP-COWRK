@@ -7,7 +7,10 @@
     },
     {
       "code": "347700",
-      "name": "스피어"
+      "name": "스피어",
+      "theme": "spacex",
+      "spacex_stage": "납품 보도·계약",
+      "spacex_product": "특수합금 소재"
     },
     {
       "code": "024840",
@@ -15,11 +18,17 @@
     },
     {
       "code": "218410",
-      "name": "RFHIC"
+      "name": "RFHIC",
+      "theme": "spacex",
+      "spacex_stage": "간접 수혜 후보",
+      "spacex_product": "GaN 전력증폭기"
     },
     {
       "code": "032500",
-      "name": "케이엠더블유"
+      "name": "케이엠더블유",
+      "theme": "spacex",
+      "spacex_stage": "간접 수혜 후보",
+      "spacex_product": "무선통신 장비"
     },
     {
       "code": "036930",
@@ -120,6 +129,69 @@
     {
       "code": "028050",
       "name": "삼성E&A"
+    },
+    {
+      "code": "295310",
+      "name": "에이치브이엠",
+      "theme": "spacex",
+      "spacex_stage": "납품 보도",
+      "spacex_product": "첨단금속·초내열합금"
+    },
+    {
+      "code": "274090",
+      "name": "켄코아에어로스페이스",
+      "theme": "spacex",
+      "spacex_stage": "납품 보도",
+      "spacex_product": "미국 자회사 특수금속·항공부품"
+    },
+    {
+      "code": "209640",
+      "name": "와이제이링크",
+      "theme": "spacex",
+      "spacex_stage": "납품 보도",
+      "spacex_product": "전자회로 생산 자동화 장비"
+    },
+    {
+      "code": "272290",
+      "name": "이녹스첨단소재",
+      "theme": "spacex",
+      "spacex_stage": "납품 보도",
+      "spacex_product": "전자파 차폐 소재"
+    },
+    {
+      "code": "008970",
+      "name": "KBI동양철관",
+      "theme": "spacex",
+      "spacex_stage": "납품 보도",
+      "spacex_product": "발사시설용 강관"
+    },
+    {
+      "code": "271160",
+      "name": "하나에어로",
+      "theme": "spacex",
+      "spacex_stage": "공급 추진",
+      "spacex_product": "항공기 정밀가공 부품"
+    },
+    {
+      "code": "417010",
+      "name": "나노팀",
+      "theme": "spacex",
+      "spacex_stage": "샘플 단계 보도",
+      "spacex_product": "방열 소재"
+    },
+    {
+      "code": "417970",
+      "name": "모델솔루션",
+      "theme": "spacex",
+      "spacex_stage": "시제품 단계 보도",
+      "spacex_product": "제품 시제품·정밀 제조"
+    },
+    {
+      "code": "073490",
+      "name": "LIG아큐버",
+      "theme": "spacex",
+      "spacex_stage": "간접 수혜 후보",
+      "spacex_product": "무선망 시험·최적화 장비"
     }
   ]
 }
