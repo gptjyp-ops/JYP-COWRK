@@ -5,12 +5,43 @@
     "part1": "https://www.mtn.co.kr/program/588/replay",
     "part2": "https://www.mtn.co.kr/program/589/replay"
   },
-  "generated_at": "2026-12-03T16:00:34+00:00",
+  "generated_at": "2026-12-04T21:35:00+00:00",
   "collection_status": "partial",
   "errors": [
+    "6천선 향해가는 코스피...업종 순환매 적극 활용? 2026-12-04: 종목코드 확인 불가",
     "레이크머티리얼즈 vs에이비엘바이오: 종목코드 확인 불가"
   ],
   "stocks": [
+    {
+      "code": "217590",
+      "name": "티엠씨",
+      "market": "코스피",
+      "theme": "robot",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c61212d2-a239-1f71-81a2-3dcb12ee0075"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '지엔씨에너지, 티엠씨' 명예의 전당 갈 종목은? 2026-12-03",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c61212d2-a239-1f71-81a2-3dcb12ee0075"
+    },
+    {
+      "code": "119850",
+      "name": "지엔씨에너지",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c61212d2-a239-1f71-81a2-3dcb12ee0075"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '지엔씨에너지, 티엠씨' 명예의 전당 갈 종목은? 2026-12-03",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c61212d2-a239-1f71-81a2-3dcb12ee0075"
+    },
     {
       "code": "103590",
       "name": "일진전기",
