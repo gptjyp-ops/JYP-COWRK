@@ -1,49 +1,49 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-06T17:05:28.969490+00:00",
-  "updated_kst": "2026년 12월 07일 02:05",
+  "updated_at": "2026-12-06T23:20:18.471907+00:00",
+  "updated_kst": "2026년 12월 07일 08:20",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "spurs vs arsenal",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "토트넘 대 아스널",
-          "m": "검색량 10000+"
-        },
-        {
-          "k": "아무르 표범",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "정성호",
+          "k": "백지영",
           "m": "검색량 100+"
         },
         {
-          "k": "newcastle vs sunderland",
-          "m": "검색량 200+"
+          "k": "손흥민",
+          "m": "검색량 5000+"
         },
         {
-          "k": "아틀레틱 대 레알 마드리드",
-          "m": "검색량 10000+"
+          "k": "주가",
+          "m": "검색량 5000+"
         },
         {
-          "k": "athletic vs real madrid",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "이다해",
+          "k": "thời tiết",
           "m": "검색량 2000+"
         },
         {
-          "k": "샬케 대 도르트문트",
-          "m": "검색량 1000+"
+          "k": "thứ hạng của athletic bilbao gặp real madrid",
+          "m": "검색량 100+"
         },
         {
-          "k": "박은영",
-          "m": "검색량 200+"
+          "k": "天气",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "날씨",
+          "m": "검색량 500000+"
+        },
+        {
+          "k": "weather",
+          "m": "검색량 5000+"
+        },
+        {
+          "k": "klasemen athletic bilbao vs real madrid",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "thứ hạng của tottenham gặp arsenal",
+          "m": "검색량 100+"
         }
       ]
     },
@@ -177,7 +177,9 @@
           "m": "다음 공식 실시간 트렌드",
           "url": "https://search.daum.net/search?w=tot&q=%EC%98%A4%EC%84%B8%ED%9B%88%20%ED%8E%B8%EC%9E%85%EC%9D%B4%EB%A0%A5"
         }
-      ]
+      ],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     "creator": {
       "updated": "2026년 11월 30일",
@@ -227,44 +229,44 @@
   },
   "items": [
     {
-      "k": "spurs vs arsenal",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "토트넘 대 아스널",
-      "m": "검색량 10000+"
-    },
-    {
-      "k": "아무르 표범",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "정성호",
+      "k": "백지영",
       "m": "검색량 100+"
     },
     {
-      "k": "newcastle vs sunderland",
-      "m": "검색량 200+"
+      "k": "손흥민",
+      "m": "검색량 5000+"
     },
     {
-      "k": "아틀레틱 대 레알 마드리드",
-      "m": "검색량 10000+"
+      "k": "주가",
+      "m": "검색량 5000+"
     },
     {
-      "k": "athletic vs real madrid",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "이다해",
+      "k": "thời tiết",
       "m": "검색량 2000+"
     },
     {
-      "k": "샬케 대 도르트문트",
-      "m": "검색량 1000+"
+      "k": "thứ hạng của athletic bilbao gặp real madrid",
+      "m": "검색량 100+"
     },
     {
-      "k": "박은영",
-      "m": "검색량 200+"
+      "k": "天气",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "날씨",
+      "m": "검색량 500000+"
+    },
+    {
+      "k": "weather",
+      "m": "검색량 5000+"
+    },
+    {
+      "k": "klasemen athletic bilbao vs real madrid",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "thứ hạng của tottenham gặp arsenal",
+      "m": "검색량 100+"
     }
   ]
 }
