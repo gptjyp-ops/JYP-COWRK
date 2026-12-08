@@ -1,48 +1,48 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-08T07:40:36.716935+00:00",
-  "updated_kst": "2026년 12월 08일 16:40",
+  "updated_at": "2026-12-08T20:23:27.466090+00:00",
+  "updated_kst": "2026년 12월 09일 05:23",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "개인택시",
-          "m": "검색량 2000+"
-        },
-        {
-          "k": "정년",
-          "m": "검색량 5000+"
-        },
-        {
-          "k": "파산",
+          "k": "애스턴 빌라 대 psg",
           "m": "검색량 500+"
         },
         {
-          "k": "수익률",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "수갑",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "판결",
+          "k": "바이에른 대 슬라비아 프라하",
           "m": "검색량 1000+"
         },
         {
-          "k": "주가",
-          "m": "검색량 20000+"
-        },
-        {
-          "k": "천무 다연장로켓",
+          "k": "챔스",
           "m": "검색량 200+"
         },
         {
-          "k": "kbs",
+          "k": "디스코드",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "이동경",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "비야레알 대 sabah",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "al-gharafa vs al-nassr",
           "m": "검색량 200+"
         },
         {
-          "k": "소유진",
+          "k": "fomc",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "닥터둠",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "알가라파 대 알나스르",
           "m": "검색량 500+"
         }
       ]
@@ -113,69 +113,69 @@
       ]
     },
     "daum": {
-      "updated": "2026-12-08T16:38:37.862+09:00",
+      "updated": "2026-12-09T01:03:02.128+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "클라라 중국 생활 고백",
+          "k": "장현성 아내 의부증 고백",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%81%B4%EB%9D%BC%EB%9D%BC%20%EC%A4%91%EA%B5%AD%20%EC%83%9D%ED%99%9C%20%EA%B3%A0%EB%B0%B1"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%A5%ED%98%84%EC%84%B1%20%EC%95%84%EB%82%B4%20%EC%9D%98%EB%B6%80%EC%A6%9D%20%EA%B3%A0%EB%B0%B1"
         },
         {
-          "k": "한정선 위생불량 적발",
+          "k": "양희정 과거사진 미모",
           "rank": 2,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%95%9C%EC%A0%95%EC%84%A0%20%EC%9C%84%EC%83%9D%EB%B6%88%EB%9F%89%20%EC%A0%81%EB%B0%9C"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%96%91%ED%9D%AC%EC%A0%95%20%EA%B3%BC%EA%B1%B0%EC%82%AC%EC%A7%84%20%EB%AF%B8%EB%AA%A8"
         },
         {
-          "k": "박중훈 故 안성기",
+          "k": "뉴진스 해린 혜인 컴백",
           "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%B0%95%EC%A4%91%ED%9B%88%20%E6%95%85%20%EC%95%88%EC%84%B1%EA%B8%B0"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%89%B4%EC%A7%84%EC%8A%A4%20%ED%95%B4%EB%A6%B0%20%ED%98%9C%EC%9D%B8%20%EC%BB%B4%EB%B0%B1"
         },
         {
-          "k": "조희대 탄핵안 보고",
+          "k": "조혜련 아들 같이 일할 것",
           "rank": 4,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%95%88%20%EB%B3%B4%EA%B3%A0"
-        },
-        {
-          "k": "두 번째 시그널",
-          "rank": 5,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%91%90%20%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90"
-        },
-        {
-          "k": "판사 탄핵 반대",
-          "rank": 6,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%8C%90%EC%82%AC%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%A1%B0%ED%98%9C%EB%A0%A8%20%EC%95%84%EB%93%A4%20%EA%B0%99%EC%9D%B4%20%EC%9D%BC%ED%95%A0%20%EA%B2%83"
         },
         {
           "k": "페이코",
-          "rank": 7,
+          "rank": 5,
           "m": "다음 공식 실시간 트렌드",
           "url": "https://search.daum.net/search?w=tot&q=%ED%8E%98%EC%9D%B4%EC%BD%94"
         },
         {
-          "k": "리섭 31기 상철 고소",
+          "k": "표지훈 SBS 연기대상 MC",
+          "rank": 6,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%ED%91%9C%EC%A7%80%ED%9B%88%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20MC"
+        },
+        {
+          "k": "셧다운 뜻",
+          "rank": 7,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EC%85%A7%EB%8B%A4%EC%9A%B4%20%EB%9C%BB"
+        },
+        {
+          "k": "조희대 탄핵안 발의",
           "rank": 8,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%A6%AC%EC%84%AD%2031%EA%B8%B0%20%EC%83%81%EC%B2%A0%20%EA%B3%A0%EC%86%8C"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%95%88%20%EB%B0%9C%EC%9D%98"
         },
         {
-          "k": "우리들의 발라드2",
+          "k": "에덴의 동쪽",
           "rank": 9,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98%20%EB%B0%9C%EB%9D%BC%EB%93%9C2"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%97%90%EB%8D%B4%EC%9D%98%20%EB%8F%99%EC%AA%BD"
         },
         {
-          "k": "이영자 허리디스크 고백",
+          "k": "김도영 골든글러브 수상",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%98%81%EC%9E%90%20%ED%97%88%EB%A6%AC%EB%94%94%EC%8A%A4%ED%81%AC%20%EA%B3%A0%EB%B0%B1"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EB%8F%84%EC%98%81%20%EA%B3%A8%EB%93%A0%EA%B8%80%EB%9F%AC%EB%B8%8C%20%EC%88%98%EC%83%81"
         }
       ]
     },
@@ -227,43 +227,43 @@
   },
   "items": [
     {
-      "k": "개인택시",
-      "m": "검색량 2000+"
-    },
-    {
-      "k": "정년",
-      "m": "검색량 5000+"
-    },
-    {
-      "k": "파산",
+      "k": "애스턴 빌라 대 psg",
       "m": "검색량 500+"
     },
     {
-      "k": "수익률",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "수갑",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "판결",
+      "k": "바이에른 대 슬라비아 프라하",
       "m": "검색량 1000+"
     },
     {
-      "k": "주가",
-      "m": "검색량 20000+"
-    },
-    {
-      "k": "천무 다연장로켓",
+      "k": "챔스",
       "m": "검색량 200+"
     },
     {
-      "k": "kbs",
+      "k": "디스코드",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "이동경",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "비야레알 대 sabah",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "al-gharafa vs al-nassr",
       "m": "검색량 200+"
     },
     {
-      "k": "소유진",
+      "k": "fomc",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "닥터둠",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "알가라파 대 알나스르",
       "m": "검색량 500+"
     }
   ]
