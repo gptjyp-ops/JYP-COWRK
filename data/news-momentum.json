@@ -83,7 +83,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:51+00:00",
+      "checked_at": "2026-12-08T13:04:17+00:00",
       "news_status": "ok"
     },
     "105740": {
@@ -95,7 +95,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:25+00:00",
+      "checked_at": "2026-12-08T13:03:50+00:00",
       "news_status": "no_articles"
     },
     "107640": {
@@ -107,7 +107,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:32+00:00",
+      "checked_at": "2026-12-08T13:03:57+00:00",
       "news_status": "no_articles"
     },
     "109820": {
@@ -131,7 +131,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:39+00:00",
+      "checked_at": "2026-12-08T13:04:05+00:00",
       "news_status": "no_articles"
     },
     "115440": {
@@ -167,7 +167,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:38+00:00",
+      "checked_at": "2026-12-08T13:04:04+00:00",
       "news_status": "no_articles"
     },
     "125020": {
@@ -270,11 +270,19 @@
     "189300": {
       "code": "189300",
       "name": "인텔리안테크",
-      "news_score": 0,
+      "news_score": 1,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 2,
       "news_reasons": [],
       "news": [
+        {
+          "title": "[더벨]인텔리안테크, '6G Vision Fest 2026' 참가 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51eTNGSU9UMmg2Z0Zxajg1T09RUEEyMnJJZ0Nab3pheHNlcTF5ZXRVUjBnZUt1N0YtYjEweTV1ZjZCcjFlRjluSTRPaVd0OFVlVkJqNU5Yb1NIaDdMeDhHTnBKYlM2bFJ40gFuQVVfeXFMUHZTWWYtTnRHTF9WQnNZM3lTSThIVXk0bnpGZ1pRc3RyNjhkOEV3Vnl3MF9rNm84NWU0SFNkb3FoQ2NtOHFRMzlBamtrZ25tX1NGLUdacEJPMEw1eE5sbGd5QzM4azd6cGVhenhJTnc?oc=5",
+          "published": "2026-12-08T05:41:52+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-08T13:03:54+00:00"
+        },
         {
           "title": "[더벨]인텔리안테크, 무역의 날 '2억불 수출의 탑' 수상 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ib1c2aHRFUk1CamQzTVRiN2k3RFBiX0U4am5UY0dPNlJSdXFraTdHbG5rRmVRVDJsa29pVHUwRklLbThQRk5KRDlfc3U0MDZnN0tLVG0tejRiRjVkanFlZG1FaXVJRk5U0gFuQVVfeXFMTmI4LVBGeFJkbmk0akhWWUpyTVFPSTVTS3doOHRsN0RQc01HZi1qOWJwaEkzbTRTNE83R2doQjAyemJSMGVuZ1lxSUZwZG9qQU11TGZhcFRIRnd6RTlZRXB6X3ctRmlQWG1YREVSY2c?oc=5",
@@ -285,7 +293,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:28+00:00",
+      "checked_at": "2026-12-08T13:03:54+00:00",
       "news_status": "ok"
     },
     "189330": {
@@ -297,7 +305,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:35+00:00",
+      "checked_at": "2026-12-08T13:04:01+00:00",
       "news_status": "no_articles"
     },
     "200350": {
@@ -321,7 +329,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:00+00:00",
+      "checked_at": "2026-12-08T13:04:25+00:00",
       "news_status": "no_articles"
     },
     "204270": {
@@ -339,9 +347,9 @@
     "214450": {
       "code": "214450",
       "name": "파마리서치",
-      "news_score": 2,
-      "news_label": "형성중",
-      "news_count": 4,
+      "news_score": 1,
+      "news_label": "약함",
+      "news_count": 2,
       "news_reasons": [
         "허가"
       ],
@@ -361,26 +369,10 @@
           "source": "연합뉴스",
           "source_group": "연합뉴스",
           "first_seen_at": "2026-12-02T11:57:53+00:00"
-        },
-        {
-          "title": "제18회 대한민국코스닥대상 국무총리상에 파마리서치 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83NDVsWWpvb1FLYWJxWXgtRHV5YnVGSlY0dF9fa21DWXV1b3ltb2NzNURQY1VHd0tJU1lEUXlxQ2lYVklsbmkydXp3Vll1TWVEYXJia3hiTUx4enB3STBWbdIBYEFVX3lxTE83NDVsWWpvb1FLYWJxWXgtRHV5YnVGSlY0dF9fa21DWXV1b3ltb2NzNURQY1VHd0tJU1lEUXlxQ2lYVklsbmkydXp3Vll1TWVEYXJia3hiTUx4enB3STBWbQ?oc=5",
-          "published": "2026-12-01T06:00:01+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-01T19:03:33+00:00"
-        },
-        {
-          "title": "파마리서치, 코스닥대상 국무총리상…올해 최고 코스닥 기업 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBseldaTmU4M0RQQldtOV9zNVhnd21JdUJPZWdoTk9CNTZFNDgzN0pUcDg2ME9RTTBpZ25qdW1TbkRldHZFZm9FTlBHQXYxY2swMDVXajNHSjA0MnlXalBva2diUjNFb3Jj0gFuQVVfeXFMUGZRWGZZQ3ZzUWJoU1VVYUFBM1BUbGJmNFNqeFBLYTFGN2VTejctdUFOQlFFZGVvQWhWMHJjQ21xZEZDZmRhNk1LM1BJYXZ3QnVGRkJtTTQ5Ym5vVjMwNUxvR1REck5FZWNabFFXd0E?oc=5",
-          "published": "2026-12-01T06:00:00+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-01T19:03:33+00:00"
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:29+00:00",
+      "checked_at": "2026-12-08T13:03:54+00:00",
       "news_status": "ok"
     },
     "215790": {
@@ -413,7 +405,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:50+00:00",
+      "checked_at": "2026-12-08T13:04:16+00:00",
       "news_status": "ok"
     },
     "218410": {
@@ -425,7 +417,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:26+00:00",
+      "checked_at": "2026-12-08T13:03:52+00:00",
       "news_status": "no_articles"
     },
     "224060": {
@@ -449,7 +441,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:15+00:00",
+      "checked_at": "2026-12-08T13:04:41+00:00",
       "news_status": "no_articles"
     },
     "253840": {
@@ -584,7 +576,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:36+00:00",
+      "checked_at": "2026-12-08T13:04:02+00:00",
       "news_status": "no_articles"
     },
     "307750": {
@@ -693,7 +685,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:25+00:00",
+      "checked_at": "2026-12-08T13:03:51+00:00",
       "news_status": "ok"
     },
     "348030": {
@@ -717,7 +709,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:14+00:00",
+      "checked_at": "2026-12-08T13:04:40+00:00",
       "news_status": "no_articles"
     },
     "356680": {
@@ -777,7 +769,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:30+00:00",
+      "checked_at": "2026-12-08T13:03:56+00:00",
       "news_status": "no_articles"
     },
     "402340": {
@@ -814,7 +806,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:31+00:00",
+      "checked_at": "2026-12-08T13:03:57+00:00",
       "news_status": "ok"
     },
     "403870": {
@@ -826,7 +818,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:10+00:00",
+      "checked_at": "2026-12-08T13:04:36+00:00",
       "news_status": "no_articles"
     },
     "406820": {
@@ -929,7 +921,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:33+00:00",
+      "checked_at": "2026-12-08T13:03:59+00:00",
       "news_status": "no_articles"
     },
     "448900": {
@@ -941,7 +933,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:33+00:00",
+      "checked_at": "2026-12-08T13:03:58+00:00",
       "news_status": "no_articles"
     },
     "452190": {
@@ -962,7 +954,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:45+00:00",
+      "checked_at": "2026-12-08T13:04:11+00:00",
       "news_status": "ok"
     },
     "456010": {
@@ -995,7 +987,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:32+00:00",
+      "checked_at": "2026-12-08T13:03:58+00:00",
       "news_status": "no_articles"
     },
     "488280": {
@@ -1031,7 +1023,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:38+00:00",
+      "checked_at": "2026-12-08T13:04:04+00:00",
       "news_status": "no_articles"
     },
     "028670": {
@@ -1892,7 +1884,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:35+00:00",
+      "checked_at": "2026-12-08T13:04:01+00:00",
       "news_status": "no_articles"
     },
     "041190": {
@@ -1904,7 +1896,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:31+00:00",
+      "checked_at": "2026-12-08T13:03:56+00:00",
       "news_status": "no_articles"
     },
     "011700": {
@@ -1949,7 +1941,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:26+00:00",
+      "checked_at": "2026-12-08T13:03:51+00:00",
       "news_status": "ok"
     },
     "003220": {
@@ -2036,17 +2028,32 @@
     "005930": {
       "code": "005930",
       "name": "삼성전자",
-      "news_score": 4,
-      "news_label": "강함",
+      "news_score": 3,
+      "news_label": "형성중",
       "news_count": 20,
       "news_reasons": [
-        "급등",
-        "회복"
+        "급등"
       ],
       "news": [
         {
+          "title": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
+          "published": "2026-12-08T07:50:00+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-08T13:03:53+00:00"
+        },
+        {
+          "title": "델 \"내년은 AI 에이전트 거버넌스 시대\"…삼성전자·IBK 사례 주목 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrU0NTanQzeVVHa2NfMk9QUGZ2aHpLY29CQUR5Um5sWnExMVVCYm82TXhBRVpvcVp3ZWdIb1JJazRVRE1VOXJaMldYY2VKNWJ0UnNGTGlIVTNZZ1BfNF84MVRBY09nekXSAWxBVV95cUxOSE5XX2RYdy1zSDB5a2FiVy1zSHV3bDhrcUNfcWJjWF9GdEFXdGxHUjZJOGtlb0tJSE1hYzFIOXMtOWEyOURDcElBTWpNLUtkQ3Y3YzJRTHVDOFVzS0NfQlFwcVdOV0diN2ExWVI?oc=5",
+          "published": "2026-12-08T07:00:00+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-08T13:03:53+00:00"
+        },
+        {
           "title": "삼성전자 주가 20% 급등락 가정한 삼성생명 자본비율 공시한다 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42OFpWeE9MbWZ6UHZYS2xxeUpROWpOejRfQzB4cGJpZFVXbmxMcnU0cGVoeXRDYTZoZXpjTXZManplUzJhS2xTUTlwbVdITVlqOUE0c2JSaTBDOVBjS053TUkzamhfRy13Q3Jr?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42OFpWeE9MbWZ6UHZYS2xxeUpROWpOejRfQzB4cGJpZFVXbmxMcnU0cGVoeXRDYTZoZXpjTXZManplUzJhS2xTUTlwbVdITVlqOUE0c2JSaTBDOVBjS053TUkzamhfRy13Q3Jr0gFwQVVfeXFMUGVyMHhvV3dEb09IbV9VN1dyTWhsTGVkVGMyeEZ2RlducE5MZmZfcEMyNXVqSjNOZzVxZVdQRkd4d0ZwVFJic1Qyai1RTkNhVWgyZ2dJZzZnUC1IYnUwMER4emdjbHFibWF3LXBDU2kyOA?oc=5",
           "published": "2026-12-08T03:00:00+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
@@ -2187,26 +2194,10 @@
           "source": "연합뉴스",
           "source_group": "연합뉴스",
           "first_seen_at": "2026-12-03T11:32:13+00:00"
-        },
-        {
-          "title": "[속보]삼성전자, 12거래일 만에 20만원 회복 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iOVpfdVAxdUJIVVV6eE1jUU5nX0R3UnZibVB2MGNHMm53OWl5cTNmSGRsZi00TjZKY0FlNVhSVk5xNGU1dmMydExCSnZrSVpHQ3R3VEVTOEMybnNaR01pTUNUSXV6RGtZ0gFuQVVfeXFMTXNTRXNRNURLd1N5R0dQcmE1TzJFaG5uQzVScjYzQWNiTzg0TXludG9tUFhZcGxPQ1hFMG9OMFI3eGVyeGRvXzB3d1E3T2xqdUhCdVhVSVhDTGs2ZnN0U2I5Mmx0N09VU3htUVYwdlE?oc=5",
-          "published": "2026-12-02T00:42:35+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-02T11:57:52+00:00"
-        },
-        {
-          "title": "[특징주] 삼성전자, 장 초반 3.1% 급등…SK하이닉스는 5.1% 껑충 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6LTNSVnVlaXNIT21hZThKNEh6ZjV2WHFMWDlhNW5EWW9IbWlsZXM5S095bDlwX0tuTUVLSXB6b3VBNXhrb3NLbWM1U01JdkZSQTh5LTZNc19sM2PSAWBBVV95cUxNWmsxYnY3MjNxOEF5Q0pHZEltS0VJX08zdGFiaWw0ZG1kcUlUM1daeEhnTmhsOVVPVnhjdWdmb2x5eGNwcnFaaVZNOFAxTGR0dGNrdXBEYnl4aFE3OHZMWUk?oc=5",
-          "published": "2026-12-02T00:22:41+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-02T11:57:52+00:00"
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:28+00:00",
+      "checked_at": "2026-12-08T13:03:53+00:00",
       "news_status": "ok"
     },
     "000660": {
@@ -2230,7 +2221,7 @@
         },
         {
           "title": "中매체 \"SK하이닉스 美공장 계획 철회, 대중국 기술통제 부작용\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WenZfM3YzMnJxTkJPS2dkOFVaYmlES0RjNUFQbFJ5VEFYN2JuNWItSTZYLXRVbDZnYkdzS0poV2hGcXRXbjJ3Z1BiTVFsR1NRd0JzQVVTQW53NzTSAWBBVV95cUxNRzdvZWhObndUV0V2c1AwMjRhWEZvVFAwejlvTXBwUTI3NnAxM19GSm9FMkNSQVZybTY4SFRJb0wzc3NSaUkxVnpRUnNuSXpSeENFX08yX2tmYm5iMTh6b2I?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HN29laE5ud1RXRXZzUDAyNGFYRm9UUDB6OW9NcHBRMjc2cDEzX0ZKb0UyQ1JBVnJtNjhIVElvTDNzc1JpSTFWelFSc25JelJ4Q0VfTzJfa2ZibmIxOHpvYtIBYEFVX3lxTE1HN29laE5ud1RXRXZzUDAyNGFYRm9UUDB6OW9NcHBRMjc2cDEzX0ZKb0UyQ1JBVnJtNjhIVElvTDNzc1JpSTFWelFSc25JelJ4Q0VfTzJfa2ZibmIxOHpvYg?oc=5",
           "published": "2026-12-08T01:35:36+00:00",
           "source": "연합뉴스",
           "source_group": "연합뉴스",
@@ -2310,7 +2301,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:34+00:00",
+      "checked_at": "2026-12-08T13:04:00+00:00",
       "news_status": "ok"
     },
     "019170": {
@@ -2355,7 +2346,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:49+00:00",
+      "checked_at": "2026-12-08T13:04:15+00:00",
       "news_status": "ok"
     },
     "010140": {
@@ -2414,7 +2405,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:30+00:00",
+      "checked_at": "2026-12-08T13:03:55+00:00",
       "news_status": "no_articles"
     },
     "012210": {
@@ -2438,7 +2429,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:02+00:00",
+      "checked_at": "2026-12-08T13:04:28+00:00",
       "news_status": "no_articles"
     },
     "012330": {
@@ -2459,7 +2450,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:37+00:00",
+      "checked_at": "2026-12-08T13:04:03+00:00",
       "news_status": "ok"
     },
     "098460": {
@@ -2533,7 +2524,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:37+00:00",
+      "checked_at": "2026-12-08T13:04:03+00:00",
       "news_status": "ok"
     },
     "050890": {
@@ -2561,7 +2552,7 @@
         {
           "title": "서건창 \"팬분들과 좋은 추억을 쌓을 수 있어 기쁘다\"... 키움, 현대백화점 목동점과 함께하는 2026 연말 자선행사 성료 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44RXZQSzJ4RmNXQzJPckJSNVhTRTFxZlFXeDJmTDVhdkJVWU9pdVhFNy1BaWpFWnBfejZhYmhvZDBxRHNOel95MUgxbnhWcGtYVHRwLWZRX2tQN1RJbkZtWXd2YzB5bDE2VXfSAW9BVV95cUxOSmtPdWtkV1RJazlvbFdzdHFyWFM5RnhKRFFERUMwVDM2cWFucWtMMkIydmRFMkQycW5PV0JEd1kyRUJIZGFUTTdnVXZsUVZNZ0dOb1BSbDI4RW1kUFl3UWFaQ2lyWXVGbnFDdGV4cHM?oc=5",
-          "published": "2026-12-07T20:10:42+00:00",
+          "published": "2026-12-08T10:19:51+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-06T19:10:33+00:00"
@@ -2616,7 +2607,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:36+00:00",
+      "checked_at": "2026-12-08T13:04:02+00:00",
       "news_status": "ok"
     },
     "041960": {
@@ -2764,7 +2755,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:13+00:00",
+      "checked_at": "2026-12-08T13:04:39+00:00",
       "news_status": "ok"
     },
     "064350": {
@@ -2776,7 +2767,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:34+00:00",
+      "checked_at": "2026-12-08T13:03:59+00:00",
       "news_status": "no_articles"
     },
     "095700": {
@@ -2800,7 +2791,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:42+00:00",
+      "checked_at": "2026-12-08T13:04:08+00:00",
       "news_status": "no_articles"
     },
     "072950": {
@@ -2821,7 +2812,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:50+00:00",
+      "checked_at": "2026-12-08T13:04:16+00:00",
       "news_status": "ok"
     },
     "065530": {
@@ -2869,7 +2860,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:27+00:00",
+      "checked_at": "2026-12-08T13:03:53+00:00",
       "news_status": "no_articles"
     },
     "097800": {
@@ -2987,7 +2978,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:27+00:00",
+      "checked_at": "2026-12-08T13:03:52+00:00",
       "news_status": "ok"
     },
     "036540": {
@@ -3088,7 +3079,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:53+00:00",
+      "checked_at": "2026-12-08T13:04:19+00:00",
       "news_status": "ok"
     },
     "0161M0": {
@@ -3100,7 +3091,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:29+00:00",
+      "checked_at": "2026-12-08T13:03:55+00:00",
       "news_status": "no_articles"
     },
     "028050": {
@@ -3129,7 +3120,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:39+00:00",
+      "checked_at": "2026-12-08T13:04:05+00:00",
       "news_status": "ok"
     },
     "180640": {
@@ -3141,7 +3132,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:03+00:00",
+      "checked_at": "2026-12-08T13:04:29+00:00",
       "news_status": "no_articles"
     },
     "950260": {
@@ -3153,7 +3144,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:04+00:00",
+      "checked_at": "2026-12-08T13:04:30+00:00",
       "news_status": "no_articles"
     },
     "192820": {
@@ -3165,7 +3156,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:04+00:00",
+      "checked_at": "2026-12-08T13:04:29+00:00",
       "news_status": "no_articles"
     },
     "307950": {
@@ -3188,7 +3179,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:03+00:00",
+      "checked_at": "2026-12-08T13:04:28+00:00",
       "news_status": "ok"
     },
     "108490": {
@@ -3209,7 +3200,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:02+00:00",
+      "checked_at": "2026-12-08T13:04:27+00:00",
       "news_status": "ok"
     },
     "232680": {
@@ -3230,7 +3221,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:05+00:00",
+      "checked_at": "2026-12-08T13:04:30+00:00",
       "news_status": "ok"
     },
     "397030": {
@@ -3242,7 +3233,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:00+00:00",
+      "checked_at": "2026-12-08T13:04:26+00:00",
       "news_status": "no_articles"
     },
     "476830": {
@@ -3254,7 +3245,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:05+00:00",
+      "checked_at": "2026-12-08T13:04:31+00:00",
       "news_status": "no_articles"
     },
     "439090": {
@@ -3275,7 +3266,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:06+00:00",
+      "checked_at": "2026-12-08T13:04:31+00:00",
       "news_status": "ok"
     },
     "078600": {
@@ -3287,7 +3278,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:58+00:00",
+      "checked_at": "2026-12-08T13:04:23+00:00",
       "news_status": "no_articles"
     },
     "073490": {
@@ -3299,7 +3290,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:44+00:00",
+      "checked_at": "2026-12-08T13:04:10+00:00",
       "news_status": "no_articles"
     },
     "319400": {
@@ -3311,7 +3302,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:06+00:00",
+      "checked_at": "2026-12-08T13:04:32+00:00",
       "news_status": "no_articles"
     },
     "160190": {
@@ -3323,7 +3314,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:07+00:00",
+      "checked_at": "2026-12-08T13:04:32+00:00",
       "news_status": "no_articles"
     },
     "281820": {
@@ -3335,7 +3326,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:07+00:00",
+      "checked_at": "2026-12-08T13:04:33+00:00",
       "news_status": "no_articles"
     },
     "058610": {
@@ -3347,7 +3338,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:08+00:00",
+      "checked_at": "2026-12-08T13:04:33+00:00",
       "news_status": "no_articles"
     },
     "388210": {
@@ -3359,7 +3350,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:08+00:00",
+      "checked_at": "2026-12-08T13:04:34+00:00",
       "news_status": "no_articles"
     },
     "491000": {
@@ -3371,7 +3362,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:09+00:00",
+      "checked_at": "2026-12-08T13:04:35+00:00",
       "news_status": "no_articles"
     },
     "121600": {
@@ -3383,7 +3374,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:09+00:00",
+      "checked_at": "2026-12-08T13:04:35+00:00",
       "news_status": "no_articles"
     },
     "278470": {
@@ -3404,7 +3395,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:52+00:00",
+      "checked_at": "2026-12-08T13:04:18+00:00",
       "news_status": "ok"
     },
     "041510": {
@@ -3416,7 +3407,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:10+00:00",
+      "checked_at": "2026-12-08T13:04:36+00:00",
       "news_status": "no_articles"
     },
     "293490": {
@@ -3428,7 +3419,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:11+00:00",
+      "checked_at": "2026-12-08T13:04:37+00:00",
       "news_status": "no_articles"
     },
     "138080": {
@@ -3449,7 +3440,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:11+00:00",
+      "checked_at": "2026-12-08T13:04:37+00:00",
       "news_status": "ok"
     },
     "473980": {
@@ -3461,7 +3452,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:12+00:00",
+      "checked_at": "2026-12-08T13:04:38+00:00",
       "news_status": "no_articles"
     },
     "020120": {
@@ -3473,7 +3464,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:12+00:00",
+      "checked_at": "2026-12-08T13:04:38+00:00",
       "news_status": "no_articles"
     },
     "067630": {
@@ -3485,7 +3476,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:13+00:00",
+      "checked_at": "2026-12-08T13:04:39+00:00",
       "news_status": "no_articles"
     },
     "0035S0": {
@@ -3497,7 +3488,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:14+00:00",
+      "checked_at": "2026-12-08T13:04:40+00:00",
       "news_status": "no_articles"
     },
     "100090": {
@@ -3509,7 +3500,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:15+00:00",
+      "checked_at": "2026-12-08T13:04:41+00:00",
       "news_status": "no_articles"
     },
     "468670": {
@@ -3521,7 +3512,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:16+00:00",
+      "checked_at": "2026-12-08T13:04:42+00:00",
       "news_status": "no_articles"
     },
     "059090": {
@@ -3552,7 +3543,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:16+00:00",
+      "checked_at": "2026-12-08T13:04:42+00:00",
       "news_status": "ok"
     },
     "190510": {
@@ -3564,7 +3555,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:17+00:00",
+      "checked_at": "2026-12-08T13:04:43+00:00",
       "news_status": "no_articles"
     },
     "037270": {
@@ -3576,7 +3567,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:17+00:00",
+      "checked_at": "2026-12-08T13:04:43+00:00",
       "news_status": "no_articles"
     },
     "241710": {
@@ -3588,7 +3579,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:18+00:00",
+      "checked_at": "2026-12-08T13:04:44+00:00",
       "news_status": "no_articles"
     },
     "007810": {
@@ -3600,7 +3591,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:18+00:00",
+      "checked_at": "2026-12-08T13:04:44+00:00",
       "news_status": "no_articles"
     },
     "086450": {
@@ -3621,7 +3612,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:19+00:00",
+      "checked_at": "2026-12-08T13:04:45+00:00",
       "news_status": "ok"
     },
     "003010": {
@@ -3633,7 +3624,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:01+00:00",
+      "checked_at": "2026-12-08T13:04:26+00:00",
       "news_status": "no_articles"
     },
     "039490": {
@@ -3688,7 +3679,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:09:01+00:00",
+      "checked_at": "2026-12-08T13:04:27+00:00",
       "news_status": "ok"
     },
     "161580": {
@@ -3700,7 +3691,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:58+00:00",
+      "checked_at": "2026-12-08T13:04:24+00:00",
       "news_status": "no_articles"
     },
     "0158S0": {
@@ -3712,7 +3703,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:59+00:00",
+      "checked_at": "2026-12-08T13:04:24+00:00",
       "news_status": "no_articles"
     },
     "328130": {
@@ -3741,7 +3732,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:59+00:00",
+      "checked_at": "2026-12-08T13:04:25+00:00",
       "news_status": "ok"
     },
     "047810": {
@@ -3762,7 +3753,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:55+00:00",
+      "checked_at": "2026-12-08T13:04:20+00:00",
       "news_status": "ok"
     },
     "264850": {
@@ -3783,7 +3774,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:55+00:00",
+      "checked_at": "2026-12-08T13:04:21+00:00",
       "news_status": "ok"
     },
     "059120": {
@@ -3804,7 +3795,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:56+00:00",
+      "checked_at": "2026-12-08T13:04:21+00:00",
       "news_status": "ok"
     },
     "009150": {
@@ -3825,7 +3816,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:56+00:00",
+      "checked_at": "2026-12-08T13:04:22+00:00",
       "news_status": "ok"
     },
     "018260": {
@@ -3846,7 +3837,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:57+00:00",
+      "checked_at": "2026-12-08T13:04:22+00:00",
       "news_status": "ok"
     },
     "062040": {
@@ -3877,7 +3868,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:57+00:00",
+      "checked_at": "2026-12-08T13:04:23+00:00",
       "news_status": "ok"
     },
     "295310": {
@@ -3889,7 +3880,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:40+00:00",
+      "checked_at": "2026-12-08T13:04:06+00:00",
       "news_status": "no_articles"
     },
     "274090": {
@@ -3901,7 +3892,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:40+00:00",
+      "checked_at": "2026-12-08T13:04:06+00:00",
       "news_status": "no_articles"
     },
     "209640": {
@@ -3922,7 +3913,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:41+00:00",
+      "checked_at": "2026-12-08T13:04:07+00:00",
       "news_status": "ok"
     },
     "272290": {
@@ -3934,7 +3925,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:41+00:00",
+      "checked_at": "2026-12-08T13:04:07+00:00",
       "news_status": "no_articles"
     },
     "271160": {
@@ -3957,7 +3948,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:42+00:00",
+      "checked_at": "2026-12-08T13:04:08+00:00",
       "news_status": "ok"
     },
     "417010": {
@@ -3969,7 +3960,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:43+00:00",
+      "checked_at": "2026-12-08T13:04:09+00:00",
       "news_status": "no_articles"
     },
     "417970": {
@@ -3981,7 +3972,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:43+00:00",
+      "checked_at": "2026-12-08T13:04:09+00:00",
       "news_status": "no_articles"
     },
     "0053F0": {
@@ -4012,7 +4003,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:52+00:00",
+      "checked_at": "2026-12-08T13:04:18+00:00",
       "news_status": "ok"
     },
     "089890": {
@@ -4033,7 +4024,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:53+00:00",
+      "checked_at": "2026-12-08T13:04:19+00:00",
       "news_status": "ok"
     },
     "017670": {
@@ -4054,7 +4045,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:54+00:00",
+      "checked_at": "2026-12-08T13:04:20+00:00",
       "news_status": "ok"
     },
     "119850": {
@@ -4075,7 +4066,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:51+00:00",
+      "checked_at": "2026-12-08T13:04:17+00:00",
       "news_status": "ok"
     },
     "298040": {
@@ -4104,7 +4095,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:44+00:00",
+      "checked_at": "2026-12-08T13:04:10+00:00",
       "news_status": "ok"
     },
     "041460": {
@@ -4125,7 +4116,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:45+00:00",
+      "checked_at": "2026-12-08T13:04:11+00:00",
       "news_status": "ok"
     },
     "368770": {
@@ -4146,7 +4137,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:46+00:00",
+      "checked_at": "2026-12-08T13:04:12+00:00",
       "news_status": "ok"
     },
     "294570": {
@@ -4167,7 +4158,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:46+00:00",
+      "checked_at": "2026-12-08T13:04:12+00:00",
       "news_status": "ok"
     },
     "115500": {
@@ -4188,7 +4179,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:47+00:00",
+      "checked_at": "2026-12-08T13:04:13+00:00",
       "news_status": "ok"
     },
     "000720": {
@@ -4235,7 +4226,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:47+00:00",
+      "checked_at": "2026-12-08T13:04:13+00:00",
       "news_status": "ok"
     },
     "195870": {
@@ -4256,7 +4247,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:48+00:00",
+      "checked_at": "2026-12-08T13:04:14+00:00",
       "news_status": "ok"
     },
     "950140": {
@@ -4277,7 +4268,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:48+00:00",
+      "checked_at": "2026-12-08T13:04:14+00:00",
       "news_status": "ok"
     },
     "232830": {
@@ -4298,7 +4289,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-08T03:08:49+00:00",
+      "checked_at": "2026-12-08T13:04:15+00:00",
       "news_status": "ok"
     }
   },
@@ -7430,8 +7421,8 @@
     }
   ],
   "theme_method": "최근 7일 기사·공시 제목 기반. 기업 업종 및 직접 수혜 확정 아님.",
-  "watch_checked_at": "2026-12-08T03:09:19+00:00",
+  "watch_checked_at": "2026-12-08T13:04:45+00:00",
   "manual_updated_at": null,
   "manual_updated_codes": [],
-  "watch_generated_at": "2026-12-08T03:09:19+00:00"
+  "watch_generated_at": "2026-12-08T13:04:45+00:00"
 }
