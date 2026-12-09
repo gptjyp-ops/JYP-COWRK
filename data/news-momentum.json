@@ -82,9 +82,11 @@
           "first_seen_at": "2026-12-03T11:32:43+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:25+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:11+00:00",
+      "news_status": "partial"
     },
     "105740": {
       "code": "105740",
@@ -94,9 +96,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:55+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:41+00:00",
+      "news_status": "error"
     },
     "107640": {
       "code": "107640",
@@ -106,9 +110,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:02+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:48+00:00",
+      "news_status": "error"
     },
     "109820": {
       "code": "109820",
@@ -130,9 +136,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:09+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:55+00:00",
+      "news_status": "error"
     },
     "115440": {
       "code": "115440",
@@ -166,9 +174,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:08+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:54+00:00",
+      "news_status": "error"
     },
     "125020": {
       "code": "125020",
@@ -292,9 +302,11 @@
           "first_seen_at": "2026-12-04T18:54:38+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:59+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:44+00:00",
+      "news_status": "partial"
     },
     "189330": {
       "code": "189330",
@@ -304,9 +316,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:06+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:51+00:00",
+      "news_status": "error"
     },
     "200350": {
       "code": "200350",
@@ -328,9 +342,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:32+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:18+00:00",
+      "news_status": "error"
     },
     "204270": {
       "code": "204270",
@@ -363,9 +379,11 @@
           "first_seen_at": "2026-12-03T11:32:14+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:59+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:45+00:00",
+      "news_status": "partial"
     },
     "215790": {
       "code": "215790",
@@ -396,9 +414,11 @@
           "first_seen_at": "2026-12-04T21:36:08+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:24+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:10+00:00",
+      "news_status": "partial"
     },
     "218410": {
       "code": "218410",
@@ -408,9 +428,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:57+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:42+00:00",
+      "news_status": "error"
     },
     "224060": {
       "code": "224060",
@@ -432,9 +454,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:48+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:34+00:00",
+      "news_status": "error"
     },
     "253840": {
       "code": "253840",
@@ -567,9 +591,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:06+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:52+00:00",
+      "news_status": "error"
     },
     "307750": {
       "code": "307750",
@@ -652,12 +678,10 @@
     "347700": {
       "code": "347700",
       "name": "스피어",
-      "news_score": 2,
-      "news_label": "형성중",
-      "news_count": 2,
-      "news_reasons": [
-        "공급계약"
-      ],
+      "news_score": 0,
+      "news_label": "약함",
+      "news_count": 1,
+      "news_reasons": [],
       "news": [
         {
           "title": "[더벨]스피어, 무역의 날 '5천만불 수출의 탑' 수상 - 머니투데이",
@@ -666,19 +690,13 @@
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-04T18:54:34+00:00"
-        },
-        {
-          "title": "[종목상담 주식민원처리반] 스페이스X와 10년 장기공급계약 체결 부각 '스피어' - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rZDFkQTBTTUUteXhaaTNtc2Y2Ni1OSkVOaDR0TXA1UGtPaGJKOWFTSUlET1pTc0kxbEhCWW0xSkdfaUFSV0ZvOTQtalVKWmtrdzlXdG56aXBwNHJEVDZDd0VqZVFOdkU00gFuQVVfeXFMUHBZSlpZejFHWHZIeTNwUWhuUWZ6SEJsN1duU1AzSjNIR3lncFNybVFUcmJCR1AycFVmZTZCZlY1dmZ1elFIZjF5MkFjUW03aDNXUXZaRFF2dGxvdVJkVWlKcTRsNkd2dVdkS1I1QXc?oc=5",
-          "published": "2026-12-02T10:08:50+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-02T15:35:04+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:56+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:41+00:00",
+      "news_status": "partial"
     },
     "348030": {
       "code": "348030",
@@ -700,9 +718,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:47+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:33+00:00",
+      "news_status": "error"
     },
     "356680": {
       "code": "356680",
@@ -760,9 +780,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:01+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:46+00:00",
+      "news_status": "error"
     },
     "402340": {
       "code": "402340",
@@ -789,9 +811,11 @@
           "first_seen_at": "2026-12-03T11:32:17+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:02+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:47+00:00",
+      "news_status": "partial"
     },
     "403870": {
       "code": "403870",
@@ -801,9 +825,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:43+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:28+00:00",
+      "news_status": "error"
     },
     "406820": {
       "code": "406820",
@@ -904,9 +930,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:04+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:49+00:00",
+      "news_status": "error"
     },
     "448900": {
       "code": "448900",
@@ -916,9 +944,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:03+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:49+00:00",
+      "news_status": "error"
     },
     "452190": {
       "code": "452190",
@@ -931,15 +961,17 @@
         {
           "title": "[여의도 투자본부 2부] 케이씨에스 vs 한빛레이저 vs 파이버프로 vs 쿠콘, 공략법은? - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SWMyYnBFV3ZRczhnQldHTURaeWlrc3R0SFhkYzdJSjV0OUdIRU5rdFJtZnEtb0RnUDZtY2RQZ05PcmtOV1N3NEEzbzR3TzFNQWc3cTBNOXA4Ylp1YVVJUHN1NWdtOUZw0gFuQVVfeXFMUDFOclNRSlZNVXlhb3l1dmpCeFpoWk1HZk92Z1pxaUY4N3RnSjA4UGhSYXJoczlINlB2TnRFWWl3SU5rdFNuUXIyQXY3V3c4aWltczhWTXVFOFJweTRuLVlkZkIxdldnNlRMQmxDdUE?oc=5",
-          "published": "2026-12-07T21:44:00+00:00",
+          "published": "2026-12-09T03:48:36+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-08T03:08:45+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:19+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:04+00:00",
+      "news_status": "partial"
     },
     "456010": {
       "code": "456010",
@@ -970,9 +1002,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:03+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:48+00:00",
+      "news_status": "error"
     },
     "488280": {
       "code": "488280",
@@ -1006,9 +1040,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:09+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:55+00:00",
+      "news_status": "error"
     },
     "028670": {
       "code": "028670",
@@ -1867,9 +1903,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:05+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:51+00:00",
+      "news_status": "error"
     },
     "041190": {
       "code": "041190",
@@ -1879,9 +1917,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:01+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:47+00:00",
+      "news_status": "error"
     },
     "011700": {
       "code": "011700",
@@ -1924,9 +1964,11 @@
           "first_seen_at": "2026-12-02T15:35:04+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:56+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:42+00:00",
+      "news_status": "error"
     },
     "003220": {
       "code": "003220",
@@ -2020,6 +2062,62 @@
       ],
       "news": [
         {
+          "title": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
+          "published": "2026-12-09T08:33:22+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-08T13:03:53+00:00"
+        },
+        {
+          "title": "삼성전자, 미 모덱서스에 19조원 베팅…AI인프라로 사업 확장(종합2보) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZOHhXNmcxT3BDZW45bUF4bUhBLTRBVm9yUkNBa29MX29Ma2FmVWx6MHpCRHZXbUhXUE1HVXhWUFVkOXM1c1ZvX3lpYi1VcFU1UHUxRXN2QVREM1HSAWBBVV95cUxQbDFnWE8xeHg2YjdpbGltSzEtazdsY21nUFJTOWFvYnFnSVdYRjlzLXBFQ2g1UFRza2gzVVdRM3dFbk1FZVhBYzdoelM3T2ZuTi04TWItal9kcFkyUUtsNGw?oc=5",
+          "published": "2026-12-09T07:51:16+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
+          "title": "'180조 공조시장' 잡는다..삼성전자 현금 19조 '美모덱서스'에 풀베팅 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sXzNuY19YOGViWHktbXdtc3NtZ3pURUYzV0RIalh0X1paeEZib0g0OWhBa284cTNyY1BvWHIwREhGYWdsWmVOWGdkN21Fa05fTmdzbk1HVkZSUi1WNk9ycjJnMUlfTDhsSmpQWdIBckFVX3lxTFA4V1FQakpBZklKazlmdnpxaml6M2NRc0dfLWtWYll1bWRUUGJlWHpkYlUxc2hERVJNS0oyU0g2QVRjb2lJbFZsUVFJUVcwX3J4dE1zckloQXZuVzFsU19zbExCOUYta2s3cXRTZndfdm55QQ?oc=5",
+          "published": "2026-12-09T07:00:01+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
+          "title": "\"위기가 기회?\" 삼성전자 스마트폰, 중동·유럽 점유율 늘었다 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuZnAyUzBsZklKUjh4TXRmOHlqTzV3MGc2N3BHX1VSRklBN0oyVEpoaWlOVlJhVFU1ZHVsNGpLVEZzVGU0VFJXMTM2cEhCdXlWRGdLNXd5NGVmalZYZVRUUnQ5cUs3MEXSAWxBVV95cUxQNWRKZEFtenBYT0E3NFZxQS1yY2c0QkY0X3V3TkFCY2Q0bVBpOXBRUmVSRUhSNkFibzM2R2h4YVE5TkRhaFRMRDZzRE5tQ0k3NVF0X0VlQVpQaVo0NGxJTTZZOW5kTWNRbUZKTGI?oc=5",
+          "published": "2026-12-09T06:35:26+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
+          "title": "삼성전자 '19조' 빅딜에 車 부품주가 불기둥?…증권가 \"묻지마 투자 안돼\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rVk9tYklQTDNTcUcwYm9tMmJ3cnppeUJCUWVjUjQ2VVJxZFhiRTZQTDlFSk9POG9keTNhVWtEdDlNaDl3RmxhdVNwWUNvX25ndVZPWG9kaUx5bHVqX2JWSHNDdGkyMlhY0gFuQVVfeXFMTWRnWmgzWF9waXl3cHdJdlptQktIWTh5WW53NmtxR3ZsdmNReWt2T1lMMDllNWIzcXdoSUNoUHowY0dKNGlsT3hhblRDNUJaX1QtZlpiU29EdzI5RmtqNk1td3NMSXNySVRkeUdzZkE?oc=5",
+          "published": "2026-12-09T02:11:52+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
+          "title": "삼성전자, SKT·KT와 피지컬 AI 실증 성공…로봇이 공장 순찰하고 용접까지 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Rbk00TEJrVmgyclBJWTdnVENIWE5aSU90enlkVjA2YXM5VVd0SWY3T05nQVdUd29INkR6SWVCOUd6eURSUlU3SzJodlFzZUV2OXU5TzJDV3lGVFl0N0QtYVFfN2tvZzTSAWxBVV95cUxQS1JCdUd5aWpHeWZ3OTRXYVpEdmRGTTBwVFdmMjNZUkpmNXJOa2IzZFd6WmZGenh4bG15ckIwakxkbzJDWUVMNC13ZDQwNk5COFo4d3pLU0JyNURTT2FMckhVOXlVcFVXZWk5Xzg?oc=5",
+          "published": "2026-12-09T01:00:00+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
+          "title": "삼성전자 19조원 빅딜…AI 인프라로 DX 부문 체질 바꾼다 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yd3R0Q29JV0VLbnEzdXJzaDJEZXhzZ0FScFpXaktaYjlUN3RtVlZ1c09oWFZvanpNcVhYdjJ6VVJDNUtoXzNaVVBmYXo3c3ZZNGRkeXo5dDhFazDSAWBBVV95cUxQSTdRckNxcWZwbUZSN0FtQVRTNVhIbjF4VVlyQWR5QXpNMTRCS0ZaMnBXWmJwZkRhVU5zMU02ZVRmeWNpOGNmY2N0SHh2SmxLVFZSTFoybkl0UGx5OFRneU0?oc=5",
+          "published": "2026-12-09T00:45:08+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
           "title": "삼성공조, 상한가…삼성전자, 美 AI 공조 업체 인수 소식에 들썩 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSVlBcUVEUUxrOEFMZ2hOR01BNTF6Zy13U29ZRURvNUF0LXUzOUxPNzhMWk1xcGpVSXlUYzJmZkpfV19PUTUteHJlWkQ2N3FGQ3RPSzZHa1BLb3QzdEZDR1ZsZGE4aUJ30gFuQVVfeXFMTmVGaEcxbEhNX1VYZGdRdTJJdl9QOFZ6Wm5lZGEzNmJIWW54aUt1THlIT2Rna1FrdWtVYS1OMjVoeEZ3aS1Da3dJTVR6ZjgxR1NpLWZGRVVGd0pUclBTMnc0ZnVfWThlSVpVY2prN1E?oc=5",
           "published": "2026-12-09T00:10:19+00:00",
@@ -2036,6 +2134,14 @@
           "first_seen_at": "2026-12-09T00:00:30+00:00"
         },
         {
+          "title": "AI 열풍 올라탄 삼성전자, 열 잡는데 19조 베팅…냉각시장 뛰어든 이유는 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YQ2tydWQ3LUh4OEZENHpqNUxmQndKZkMxbklLcVZSUkV3UkoySlhqOU1weDZRaTRlY19QbnB5bTJWS1FQd2RtYzdkS2xRVXRCNUdEc0FGSXdaWE9JRkQzZnk2S3diOFFLb3lqONIBckFVX3lxTE9kZFY5c0xiNFlLc004MXN1T3hxZUo0MlFZdEVrb1lZa25QQ1NGenMyN2hhVnRJTHNsYTF3TkFkNmJrdmFPMjdfTE9KVzFqOUkyOGtEX2dyaUZfb1JMN1U3dmNQQXh2alZsNnJ6S2JwTG1jUQ?oc=5",
+          "published": "2026-12-08T23:27:32+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
           "title": "삼성전자, 19조 '역대 최대 M&A' 베팅…AI 데이터센터 냉각 본격 공략 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YQ2tydWQ3LUh4OEZENHpqNUxmQndKZkMxbklLcVZSUkV3UkoySlhqOU1weDZRaTRlY19QbnB5bTJWS1FQd2RtYzdkS2xRVXRCNUdEc0FGSXdaWE9JRkQzZnk2S3diOFFLb3lqONIBckFVX3lxTE9kZFY5c0xiNFlLc004MXN1T3hxZUo0MlFZdEVrb1lZa25QQ1NGenMyN2hhVnRJTHNsYTF3TkFkNmJrdmFPMjdfTE9KVzFqOUkyOGtEX2dyaUZfb1JMN1U3dmNQQXh2alZsNnJ6S2JwTG1jUQ?oc=5",
           "published": "2026-12-08T23:27:32+00:00",
@@ -2044,12 +2150,28 @@
           "first_seen_at": "2026-12-09T00:00:30+00:00"
         },
         {
+          "title": "삼성전자, 美모덱서스 19조에 품고 AI 냉각시장 영토 확장 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1maUtJdnNTb2RMa3dKdmhfZWJlREFvNFRKQjBBR09wLUZPakpmaGtVRzBwcXExdXY1bkJzdnozYXdqM3pXcXZFTHBlZi1jZnFIWGpmNU9BYUk1OUpVTk9OaHhueDVpQXR4WEVORNIBckFVX3lxTE9xLUk0NEV1cUtHYmVOb0prSERKc2tvdExUSlQxNHdDdlNXQ2NXMVVndFN4empMdFhzOW1mZW5kdnp6a0s4SnRkckdhdDJsdl9ZMXlseVNUcm1XTmhfZTUyLUU0cHRUdUlZeDR1dDVRNnZ2UQ?oc=5",
+          "published": "2026-12-08T23:10:37+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
+        },
+        {
           "title": "삼성전자, '19조' 역대 최대 빅딜…美 모덱서스 품고 AI 냉각 영토 확장 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1maUtJdnNTb2RMa3dKdmhfZWJlREFvNFRKQjBBR09wLUZPakpmaGtVRzBwcXExdXY1bkJzdnozYXdqM3pXcXZFTHBlZi1jZnFIWGpmNU9BYUk1OUpVTk9OaHhueDVpQXR4WEVORNIBckFVX3lxTE9xLUk0NEV1cUtHYmVOb0prSERKc2tvdExUSlQxNHdDdlNXQ2NXMVVndFN4empMdFhzOW1mZW5kdnp6a0s4SnRkckdhdDJsdl9ZMXlseVNUcm1XTmhfZTUyLUU0cHRUdUlZeDR1dDVRNnZ2UQ?oc=5",
           "published": "2026-12-08T23:10:37+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-09T00:00:30+00:00"
+        },
+        {
+          "title": "[2보] 삼성전자, 미국 냉각업체 모덱서스 지분 100% 19조원에 인수 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZWc5SUlaN1ZWajBXZDBhX0ZaSk5pLUJNdnMwS3RWVU11cW16OHlPZzdDTllFOHdmSnRfdTBGVWt0cUF6QnhjNnBmU1Z4dW40dFBGRmlUVjViNlXSAWBBVV95cUxOeW9qUXJZdTVueGpTN1FBOWljZXM3T0E0cXNxSUFwTXdxdk5WOGZsaTFGV1BzLUdyM2UwVWpNcHhNSFJBUTBrMXJyVnM0Q2s1bFNITmZtSHlMdnNfT3VMOS0?oc=5",
+          "published": "2026-12-08T23:03:31+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
         },
         {
           "title": "[2보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수 - 연합뉴스",
@@ -2076,14 +2198,6 @@
           "first_seen_at": "2026-12-09T00:00:30+00:00"
         },
         {
-          "title": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\" - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
-          "published": "2026-12-08T07:50:00+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-08T13:03:53+00:00"
-        },
-        {
           "title": "델 \"내년은 AI 에이전트 거버넌스 시대\"…삼성전자·IBK 사례 주목 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrU0NTanQzeVVHa2NfMk9QUGZ2aHpLY29CQUR5Um5sWnExMVVCYm82TXhBRVpvcVp3ZWdIb1JJazRVRE1VOXJaMldYY2VKNWJ0UnNGTGlIVTNZZ1BfNF84MVRBY09nekXSAWxBVV95cUxOSE5XX2RYdy1zSDB5a2FiVy1zSHV3bDhrcUNfcWJjWF9GdEFXdGxHUjZJOGtlb0tJSE1hYzFIOXMtOWEyOURDcElBTWpNLUtkQ3Y3YzJRTHVDOFVzS0NfQlFwcVdOV0diN2ExWVI?oc=5",
           "published": "2026-12-08T07:00:00+00:00",
@@ -2106,93 +2220,22 @@
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-08T01:48:18+00:00"
-        },
-        {
-          "title": "삼성전자는 보급형·LG전자는 초고가로 프리미엄TV 성장 견인 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvSWoxRHREUld3N0dfMGw3VmxPeXZNdFFCZzVVQUFXM3BlSW56Zk1xYW9nV242aE02TmQtTkxkVnVVeHJPODctMURVbHZKd2Nsa0R6VWZLSThLaG_SAWBBVV95cUxOcm15eUVMRzU3VUlWOGZmTkFIWGtscjhPOElJTVdsb2pCRjNjU2hWM3VHcGRubTFJNThpSVNseE5VWjg5YWhNb2NUb3RIM2lXTm5BSFNna3pUSzZ5UjlGNE8?oc=5",
-          "published": "2026-12-08T00:47:35+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-08T01:48:18+00:00"
-        },
-        {
-          "title": "중동·아프리카 스마트폰 3대 중 1대는 삼성전자…점유율 상승 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OS1RRVXZlVWltOTFkTVd2VjRnNGt3X3liVWVWbUxXb3lzSGF5MjFYQUl2TzZDXzJZRkFMSU9FSTRGZklEblFmTU5hcXVuSlJ5TzMtZkdzYlFyalnSAWBBVV95cUxNVmU1R25YRnZlYm9oYzZBb0ZVMER2a3I5OExkeTJiVlJPeFJLdFFocDh2b01Bc3E5UTJ1SXpJVF9aR0FrMHp4eUtXUnl6eFprbWpkUVl4TkUyQVpMQlFTS3E?oc=5",
-          "published": "2026-12-07T07:37:05+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-07T11:20:15+00:00"
-        },
-        {
-          "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
-          "published": "2026-12-06T09:30:31+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-05T10:29:52+00:00"
-        },
-        {
-          "title": "삼성전자·LG CNS 등 中企 AI전환 지원...\"과제당 최대 18억원\" - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yWjc4RUQzSEdqRzVOVnBSWjlBSDFfTUtqQUsyai1kYkNBUHJidnpqb3c3YTUwd280NUtTODJfUGxjckdpUi1TTGhDVmgxWXk1MU5VREhzSHg0Q1ExM1VDWXRWQjFIR2tJSkHSAW9BVV95cUxPaWdPUk5CNnNHQ2p4UGp4OUNySFJac3FUTGlhSEU1NnY3bloxbTl5SkgxUHE3QmloZUd4S0VWQmRzLUt5RkFyd3Nsb01aUGdHM2sxbEZ5MnkydUtkakdFZmEyNURzYUkwV0tNU3dvbFk?oc=5",
-          "published": "2026-12-06T04:44:25+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-06T10:13:00+00:00"
-        },
-        {
-          "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrM2N6bnFfeEhFZ3FvOW5nLWEwdmE2RmJSeTgwRDBWaEpMaEYxSGd0ZmZyZ2RsVnFiNDFFeHQtU3FnRkl1OWhWUnpHdXpXSjdWNzlYNkpfQjRiWTTSAWBBVV95cUxOUkxHR0FXaXhDWl96bGVTWGNFWERjdjdNcy1MMXdwbHVVbHNLMVJjX21wS2p4OGJKUHhWZEhhaHUzU0MtRzQwc2I5Q2RRZkttNXYyTG8wUzdsRHg1bFJnUEc?oc=5",
-          "published": "2026-12-05T21:13:00+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-06T01:36:40+00:00"
-        },
-        {
-          "title": "삼성전자, 20조원 '빅딜' 초읽기…데이터센터 냉각업체 현금 인수 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
-          "published": "2026-12-04T23:13:00+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-05T01:41:51+00:00"
-        },
-        {
-          "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 막바지\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSmNYWGlpMExlOGlHd1R6WWJRRDJSbGo5Y3FRZE5QMWZwYjhxNVBHR3JicFFUVXNOS3c5R1lCdjlBTkR5dW1ZQ3hWRmlxTDBGM3pOMUhzYUE1YmPSAWBBVV95cUxNVk0xMUw0bk1NQXVvVmVhLXNCR2w2WXFueHJaOWttT25RcE9rTTA1MmNnUjNrQnM5TFAtTFJ6eDltNlA5RHdYU2NtSE43a0RsUGVSVWxmSnZFc2g1c2FQSWs?oc=5",
-          "published": "2026-12-04T22:16:45+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-05T10:29:52+00:00"
-        },
-        {
-          "title": "\"삼성전자, 美 냉각업체 모덱서스 20조원 인수 막바지\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSmNYWGlpMExlOGlHd1R6WWJRRDJSbGo5Y3FRZE5QMWZwYjhxNVBHR3JicFFUVXNOS3c5R1lCdjlBTkR5dW1ZQ3hWRmlxTDBGM3pOMUhzYUE1YmPSAWBBVV95cUxNVk0xMUw0bk1NQXVvVmVhLXNCR2w2WXFueHJaOWttT25RcE9rTTA1MmNnUjNrQnM5TFAtTFJ6eDltNlA5RHdYU2NtSE43a0RsUGVSVWxmSnZFc2g1c2FQSWs?oc=5",
-          "published": "2026-12-04T22:16:45+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-05T01:41:51+00:00"
-        },
-        {
-          "title": "무협·산업부, 수출 1조 달러 기념식…삼성전자, 첫 '2000억 달러 탑' - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82d3lvODlYNm1zb2FzbWxDdzRUc1ExV3RIeGhwamI3Xzl0V0dkdkNQaklXNDhMWEFJZHFCcjVfSWROSWhsQzFqWVphVkF2b3djUGxSb2QzMGNzVnFZUk1XX2ZoWlpfN0N0SHBYV9IBckFVX3lxTE9jSk9LbnJ4d24zekNraE9kRFNOVUExNWZjYmZZeU4wem8xQVJJU1JRRVNFT1pYRENoaGVZZUd0TE16cElPRDVaZGktUlNrelNnNlR4aEhsUTM5aEt2eTVmbW9VNFJ0VXppb3V0R3E3YlE5Zw?oc=5",
-          "published": "2026-12-04T01:16:40+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-04T09:36:09+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:58+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:44+00:00",
+      "news_status": "partial"
     },
     "000660": {
       "code": "000660",
       "name": "SK하이닉스",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 11,
+      "news_count": 10,
       "news_reasons": [
-        "주의:철회",
-        "급등"
+        "주의:철회"
       ],
       "news": [
         {
@@ -2274,19 +2317,13 @@
           "source": "연합뉴스",
           "source_group": "연합뉴스",
           "first_seen_at": "2026-12-03T11:32:20+00:00"
-        },
-        {
-          "title": "[특징주] 삼성전자, 장 초반 3.1% 급등…SK하이닉스는 5.1% 껑충 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6LTNSVnVlaXNIT21hZThKNEh6ZjV2WHFMWDlhNW5EWW9IbWlsZXM5S095bDlwX0tuTUVLSXB6b3VBNXhrb3NLbWM1U01JdkZSQTh5LTZNc19sM2PSAWBBVV95cUxNWmsxYnY3MjNxOEF5Q0pHZEltS0VJX08zdGFiaWw0ZG1kcUlUM1daeEhnTmhsOVVPVnhjdWdmb2x5eGNwcnFaaVZNOFAxTGR0dGNrdXBEYnl4aFE3OHZMWUk?oc=5",
-          "published": "2026-12-02T00:22:41+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-02T11:57:59+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:05+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:50+00:00",
+      "news_status": "partial"
     },
     "019170": {
       "code": "019170",
@@ -2329,9 +2366,11 @@
           "first_seen_at": "2026-12-08T03:08:49+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:23+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:08+00:00",
+      "news_status": "partial"
     },
     "010140": {
       "code": "010140",
@@ -2388,9 +2427,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:00+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:46+00:00",
+      "news_status": "error"
     },
     "012210": {
       "code": "012210",
@@ -2412,18 +2453,36 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:35+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:21+00:00",
+      "news_status": "error"
     },
     "012330": {
       "code": "012330",
       "name": "현대모비스",
-      "news_score": 0,
+      "news_score": 1,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 3,
       "news_reasons": [],
       "news": [
+        {
+          "title": "[특징주] 현대모비스, CES 앞두고 피지컬AI 기대감에 9%↑(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zamZYRFVndW96RGRiNXBudHlRVHQ1RndJSU5Cbk4td3pidlpreVppRVBlSWExVTZqdXZ0WlRuT0h4VWhFR0ZWRkRVM092dUI1SkNKQ0w1SWNmSkU?oc=5",
+          "published": "2026-12-09T06:57:38+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:54+00:00"
+        },
+        {
+          "title": "[특징주] 현대모비스, CES 앞두고 피지컬AI 기대감에 장중 10%↑ - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUXpqMW5SMEdVOEFkeERPVjlVbzVHN25NVzY0eFFBZTlodXpVci1BcmlFeDkycjdaREcxSERVNHlkWVFEbkJpY1pqMWpBM1pVYkZsSFhvWWxvX2ZaRWlKUNIBYEFVX3lxTE1iUXpqMW5SMEdVOEFkeERPVjlVbzVHN25NVzY0eFFBZTlodXpVci1BcmlFeDkycjdaREcxSERVNHlkWVFEbkJpY1pqMWpBM1pVYkZsSFhvWWxvX2ZaRWlKUA?oc=5",
+          "published": "2026-12-09T01:30:07+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:54+00:00"
+        },
         {
           "title": "현대모비스, CES서 로봇손 선보인다…로보틱스 사업전략 발표 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rd05EQ2doVHpselZObUlXR3Nub184cGN6S1dRUVRob2RSZ0tkbmNENmxIckhnZnczekpYNS1OQmFKdXlfSXRsRE03bWgta2VKWmg3a0FnNEw5UFnSAWBBVV95cUxOMG1pRVNTQzBVX2FjdG5XdkV6T0pZYlgwUWVMWkVqUERrRXNJRVBQRGJoSHB5Y0twdm5fX0xOUXBnU3BpWFlUMTB5bk95RTNXSEE5R0hnWk93WWt4c2lTT0w?oc=5",
@@ -2433,9 +2492,11 @@
           "first_seen_at": "2026-12-03T11:32:23+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:08+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:54+00:00",
+      "news_status": "partial"
     },
     "098460": {
       "code": "098460",
@@ -2485,11 +2546,53 @@
     "042660": {
       "code": "042660",
       "name": "한화오션",
-      "news_score": 1,
-      "news_label": "약함",
-      "news_count": 3,
-      "news_reasons": [],
+      "news_score": 10,
+      "news_label": "강함",
+      "news_count": 8,
+      "news_reasons": [
+        "수주"
+      ],
       "news": [
+        {
+          "title": "[특징주] 한화오션, 3.2조 대형 수주에 1.5%↑…상승폭은 줄어(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSXFnRXhaQkJIdWVxR09DNWh3aVhkOU1hVTdWUGR6cUNpNWQ4TG81SmZ6MXoxQTFPR1htRFpDOWdSV0VISUl0cE5zZUdSSmFkM2VKUFlILXczUy0zX1MtUmV0dXFqU1JKT0JPa0NYQnVCNHN0dENjX2lRQVNycVNfSXY3OWdtQQ?oc=5",
+          "published": "2026-12-09T06:48:22+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:53+00:00"
+        },
+        {
+          "title": "[특징주] 한화오션, 3.2조원 대형 수주 발표에 장 초반 강세 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdXo3TEpWZXRNbG9lMGxTYVN0Z3dHaE50aXdkNVQwMW5QRndRTkpiSEVaazhJVzJobGk2SE1tblNBVTJLRGR6R2dLQUhOQWdQUU5RZFVVQ0JmbmvSAWBBVV95cUxNS1dONXhmdHhmZ0tobHRoMHRsZDFlVEtJR0tvV1h6SzB2VU1nMTU3dVllMnRrbVFOMkw4ODNQOU5WMC1YSnNfYWozc0RkdFhvanNfbXpJaUp0Y21UNlA3V1Y?oc=5",
+          "published": "2026-12-09T01:14:19+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:53+00:00"
+        },
+        {
+          "title": "한화오션, 3.2조원 규모 LNG운반선 10척 수주…창사 이래 최대 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Jd25NRkpmUEdBQjNXdHhPTENGaUgxcmMtejliVFRsZGZSWFh1M1dBN2F2bkxuQ0hsQ01TdDBVQUpIamVVQllCSmRGZk5nRWx5T2NWMDNvNlBEdTJJNXZFbWRwM1VmbXRrRHZNQdIBckFVX3lxTFBWSER2UXctZVY1dFRabVBiR2dTUm5vbVlGbGtQcWo3VWpVTk5NR2RRaGUyQkVkVVVJTWhQQ2ZqU1B3elhUdVpFWkUtMU9aUHNqcGl6Q1JrVnNSV0lDU1JpTjEzZHZxTEd6eWhQQzNBV2lTUQ?oc=5",
+          "published": "2026-12-09T00:47:07+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:53+00:00"
+        },
+        {
+          "title": "[공시] 한화오션 '3조원 규모' LNG운반선 10척 수주 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWkszNmdmRVlYc0pPQVJrYWlSbmQtd1lkSFlSclBHRTFyMjdZRXF1RHU2bEVoM1hHZTY2N1JORHE2Tmp2dHBwcWV2X3J6ZUVMWHRYeU5oZ20tM3RzeWhLYXRCaERPZ0pTbTFxSNIBckFVX3lxTE95dDBjQ3o2bl8zUko2RGxaRFBmeDF2SzM5QUszaDZsMkMwM0FmZlp2UzFsdUNxWTBGSEFLS05LRUtOa2FWZHFneGNMNnZuOTdZSlNfUk5Fcno5MFRpNkN5bTJKNjM0YjhqelhCVE1QUmItdw?oc=5",
+          "published": "2026-12-09T00:38:26+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:53+00:00"
+        },
+        {
+          "title": "한화오션, 3.2조원 LNG운반선 10척 수주…최대 상선 단일계약 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xVFN5OFVsQzdCbmhrdnNHUFZHb3pFMXRpd29WMHRwdUwybGN0bkdTQjVob2tsTk8wRWdfeVJ1bFBHSFgxUTJvVlY0U1ZhQWZENkh5UWJwY2VGRjDSAWBBVV95cUxOSkJ6ZTQtYjlmLW1ZNF9xVzd5UHlRRFhIYkNZUm1zVVRraVVSOTUya1VPYUQzYmI5aU1kWDYzaW1KWUM3c21pOU5oRU4ySnEzQzltT2lnV3RtT0Fia1M2ZWw?oc=5",
+          "published": "2026-12-09T00:36:02+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:01:53+00:00"
+        },
         {
           "title": "한화오션 하청노조, 9일 파업 유보…\"정규직노조 총회보고 결정\" - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NNnZyR2k3Mmhfa2JmLTRtYU80d3Eyc2lNV005dDYxMzRENHRPUXg5czExXzltXzNzVHRrVEVnSENERXpLNDBNcHFFZndEVXd4cUJFN1V0MURQTG95emoxONIBYEFVX3lxTE9NNnZyR2k3Mmhfa2JmLTRtYU80d3Eyc2lNV005dDYxMzRENHRPUXg5czExXzltXzNzVHRrVEVnSENERXpLNDBNcHFFZndEVXd4cUJFN1V0MURQTG95emoxOA?oc=5",
@@ -2515,9 +2618,11 @@
           "first_seen_at": "2026-12-07T11:20:24+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:07+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:53+00:00",
+      "news_status": "partial"
     },
     "050890": {
       "code": "050890",
@@ -2536,7 +2641,7 @@
       "name": "현대백화점",
       "news_score": 1,
       "news_label": "약함",
-      "news_count": 7,
+      "news_count": 6,
       "news_reasons": [
         "주의:급락"
       ],
@@ -2588,19 +2693,13 @@
           "source": "연합뉴스",
           "source_group": "연합뉴스",
           "first_seen_at": "2026-12-03T11:32:22+00:00"
-        },
-        {
-          "title": "아웃백, 현대백화점 킨텍스점 8층 입점…\"쇼핑·외식 한번에\" - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02Smd4Tk1uNTNITFJNNllFNjA5WFpnOTRvb3I4SThwMF9GUjlCaUlMaGNoRGEwelZOSEM5MnNDT3dnT2xsb1Jkdzh6VGZPSG1fRUxWSDMtNXJUMVB0QldQcTZGdVJWYlcteXfSAW9BVV95cUxNZ1k5bGtCbzJ6Ykh4c09ENURVQkplU1ViVklIYXFuV2NySXJUZ0hCbnE3QW11cEVnSzlJXzdPbkJ5emc3QnVzMTJSY2M4UVJsaXB6eklRbk03TmVjMGlLWV9TMUlHdjNiMlhscDBxRmc?oc=5",
-          "published": "2026-12-02T01:36:23+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-02T11:58:01+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:07+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:52+00:00",
+      "news_status": "partial"
     },
     "041960": {
       "code": "041960",
@@ -2738,9 +2837,11 @@
           "first_seen_at": "2026-12-04T09:36:48+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:46+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:32+00:00",
+      "news_status": "partial"
     },
     "064350": {
       "code": "064350",
@@ -2750,9 +2851,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:04+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:50+00:00",
+      "news_status": "error"
     },
     "095700": {
       "code": "095700",
@@ -2774,9 +2877,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:12+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:58+00:00",
+      "news_status": "error"
     },
     "072950": {
       "code": "072950",
@@ -2795,9 +2900,11 @@
           "first_seen_at": "2026-12-08T03:08:50+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:24+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:09+00:00",
+      "news_status": "partial"
     },
     "065530": {
       "code": "065530",
@@ -2843,9 +2950,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:58+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:43+00:00",
+      "news_status": "error"
     },
     "097800": {
       "code": "097800",
@@ -2961,9 +3070,11 @@
           "first_seen_at": "2026-12-04T09:36:08+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:16:57+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:43+00:00",
+      "news_status": "partial"
     },
     "036540": {
       "code": "036540",
@@ -3018,9 +3129,11 @@
           "first_seen_at": "2026-12-09T00:17:16+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:16+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:02+00:00",
+      "news_status": "partial"
     },
     "003580": {
       "code": "003580",
@@ -3051,9 +3164,17 @@
       "name": "가온전선",
       "news_score": 1,
       "news_label": "약함",
-      "news_count": 2,
+      "news_count": 3,
       "news_reasons": [],
       "news": [
+        {
+          "title": "가온전선, 미국 대형 AI데이터센터에 1천340억원 버스덕트 공급 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FWmxydFhBUUR0ckRKT2hiT0V5XzB1WmhybXJDOFppUTRnQUpTd3d4UVJRVUNmRFE5bEo2NDdDUmNReTQ5aFdGV2o3UzNUX1M5eWI5RzJVcUtkajTSAWBBVV95cUxOWUlqQmRjZUxFYzhmdE5NWnNRa240U1ZNOG1ZV1RFZURSM294TndJMzJCdGhfbzB6T0p1OVVwcFNsdlk5TkdEYlVKWXFobjAzRWFZamhMenpYTTJpeGkwV24?oc=5",
+          "published": "2026-12-09T00:45:49+00:00",
+          "source": "연합뉴스",
+          "source_group": "연합뉴스",
+          "first_seen_at": "2026-12-09T11:02:13+00:00"
+        },
         {
           "title": "2026 전기 산업의 날…가온전선 정현 대표 은탑산업훈장 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdUp2YkxFMHB5MS1vRHJuM3MyLVFJM1l1OE5TMnhqa214RU02LUFOZW51bmFTVTV4TWhZRGJaT0tyQ1lKdFJUbGxfaHhHaVJNZzlmNXF2dHhCbkXSAWBBVV95cUxNai1UcmVYdXgtTlAtTFc2LVVLclFLMWFMM0JOTzNXSFoxU1phdEFWQnFzV3R5cHRkdjUta2NzYW1uUzRGV0daWDR4QVRxUWtJWFk0WEF2akpzd3BpVXRWalU?oc=5",
@@ -3071,9 +3192,11 @@
           "first_seen_at": "2026-12-03T16:01:45+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:27+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:13+00:00",
+      "news_status": "partial"
     },
     "0161M0": {
       "code": "0161M0",
@@ -3083,9 +3206,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:00+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:45+00:00",
+      "news_status": "error"
     },
     "028050": {
       "code": "028050",
@@ -3112,9 +3237,11 @@
           "first_seen_at": "2026-12-04T09:36:21+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:10+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:56+00:00",
+      "news_status": "partial"
     },
     "180640": {
       "code": "180640",
@@ -3124,9 +3251,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:36+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:22+00:00",
+      "news_status": "error"
     },
     "950260": {
       "code": "950260",
@@ -3136,9 +3265,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:37+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:23+00:00",
+      "news_status": "error"
     },
     "192820": {
       "code": "192820",
@@ -3148,9 +3279,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:36+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:22+00:00",
+      "news_status": "error"
     },
     "307950": {
       "code": "307950",
@@ -3171,9 +3304,11 @@
           "first_seen_at": "2026-12-04T09:36:38+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:35+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:21+00:00",
+      "news_status": "partial"
     },
     "108490": {
       "code": "108490",
@@ -3192,9 +3327,11 @@
           "first_seen_at": "2026-12-04T09:36:36+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:34+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:20+00:00",
+      "news_status": "partial"
     },
     "232680": {
       "code": "232680",
@@ -3204,9 +3341,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:37+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:23+00:00",
+      "news_status": "error"
     },
     "397030": {
       "code": "397030",
@@ -3216,9 +3355,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:33+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:19+00:00",
+      "news_status": "error"
     },
     "476830": {
       "code": "476830",
@@ -3228,9 +3369,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:38+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:24+00:00",
+      "news_status": "error"
     },
     "439090": {
       "code": "439090",
@@ -3249,9 +3392,11 @@
           "first_seen_at": "2026-12-05T10:30:24+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:38+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:24+00:00",
+      "news_status": "partial"
     },
     "078600": {
       "code": "078600",
@@ -3270,9 +3415,11 @@
           "first_seen_at": "2026-12-09T00:01:01+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:15+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:01+00:00",
+      "news_status": "partial"
     },
     "073490": {
       "code": "073490",
@@ -3282,9 +3429,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:14+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:00+00:00",
+      "news_status": "error"
     },
     "319400": {
       "code": "319400",
@@ -3294,9 +3443,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:39+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:25+00:00",
+      "news_status": "error"
     },
     "160190": {
       "code": "160190",
@@ -3306,9 +3457,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:39+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:25+00:00",
+      "news_status": "error"
     },
     "281820": {
       "code": "281820",
@@ -3318,9 +3471,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:40+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:26+00:00",
+      "news_status": "error"
     },
     "058610": {
       "code": "058610",
@@ -3330,9 +3485,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:40+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:26+00:00",
+      "news_status": "error"
     },
     "388210": {
       "code": "388210",
@@ -3342,9 +3499,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:41+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:27+00:00",
+      "news_status": "error"
     },
     "491000": {
       "code": "491000",
@@ -3354,9 +3513,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:41+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:27+00:00",
+      "news_status": "error"
     },
     "121600": {
       "code": "121600",
@@ -3366,9 +3527,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:42+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:28+00:00",
+      "news_status": "error"
     },
     "278470": {
       "code": "278470",
@@ -3387,9 +3550,11 @@
           "first_seen_at": "2026-12-03T11:32:46+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:26+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:11+00:00",
+      "news_status": "partial"
     },
     "041510": {
       "code": "041510",
@@ -3399,9 +3564,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:43+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:29+00:00",
+      "news_status": "error"
     },
     "293490": {
       "code": "293490",
@@ -3411,9 +3578,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:44+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:29+00:00",
+      "news_status": "error"
     },
     "138080": {
       "code": "138080",
@@ -3432,9 +3601,11 @@
           "first_seen_at": "2026-12-04T09:36:46+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:44+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:30+00:00",
+      "news_status": "partial"
     },
     "473980": {
       "code": "473980",
@@ -3444,9 +3615,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:45+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:30+00:00",
+      "news_status": "error"
     },
     "020120": {
       "code": "020120",
@@ -3456,9 +3629,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:45+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:31+00:00",
+      "news_status": "error"
     },
     "067630": {
       "code": "067630",
@@ -3468,9 +3643,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:46+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:31+00:00",
+      "news_status": "error"
     },
     "0035S0": {
       "code": "0035S0",
@@ -3480,9 +3657,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:47+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:32+00:00",
+      "news_status": "error"
     },
     "100090": {
       "code": "100090",
@@ -3492,9 +3671,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:48+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:33+00:00",
+      "news_status": "error"
     },
     "468670": {
       "code": "468670",
@@ -3504,9 +3685,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:49+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:35+00:00",
+      "news_status": "error"
     },
     "059090": {
       "code": "059090",
@@ -3527,9 +3710,11 @@
           "first_seen_at": "2026-12-08T01:49:01+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:49+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:35+00:00",
+      "news_status": "partial"
     },
     "190510": {
       "code": "190510",
@@ -3539,9 +3724,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:50+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:36+00:00",
+      "news_status": "error"
     },
     "037270": {
       "code": "037270",
@@ -3551,9 +3738,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:50+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:36+00:00",
+      "news_status": "error"
     },
     "241710": {
       "code": "241710",
@@ -3563,9 +3752,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:51+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:37+00:00",
+      "news_status": "error"
     },
     "007810": {
       "code": "007810",
@@ -3575,9 +3766,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:51+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:37+00:00",
+      "news_status": "error"
     },
     "086450": {
       "code": "086450",
@@ -3596,9 +3789,11 @@
           "first_seen_at": "2026-12-02T11:58:30+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:52+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:38+00:00",
+      "news_status": "error"
     },
     "003010": {
       "code": "003010",
@@ -3608,16 +3803,18 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:33+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:19+00:00",
+      "news_status": "error"
     },
     "039490": {
       "code": "039490",
       "name": "키움증권",
-      "news_score": 3,
+      "news_score": 2,
       "news_label": "형성중",
-      "news_count": 5,
+      "news_count": 4,
       "news_reasons": [
         "강세"
       ],
@@ -3653,19 +3850,13 @@
           "source": "연합뉴스",
           "source_group": "연합뉴스",
           "first_seen_at": "2026-12-03T11:32:37+00:00"
-        },
-        {
-          "title": "키움증권, 'Npay 스타트업' 통해 벤처펀드에 10억원 출자 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wX1BDUzc1aW9FbG5hSkJUTHgxR2ptUmJEWkZUb1NtVjJmaW9CNUoweHdmbzRPcWJPcExVS3cwZEVwQnFIUmZFdnRLTzlTX2JzeGZpX1VKbm9uYlViWHlacmUzYUxmcDAyS2pGLU1B0gFuQVVfeXFMTzBfUENTNzVpb0VsbmFKQlRMeDFHam1SYkRaRlRvU21WMmZpb0I1SjB4d2ZvNE9xYk9wTFVLdzBkRXBCcUhSZkV2dEtPOVNfYnN4ZmlfVUpub25iVWJYeVpyZTNhTGZwMDJLakYtTUE?oc=5",
-          "published": "2026-12-02T00:56:33+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-02T11:58:11+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:34+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:20+00:00",
+      "news_status": "partial"
     },
     "161580": {
       "code": "161580",
@@ -3675,9 +3866,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:31+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:17+00:00",
+      "news_status": "error"
     },
     "0158S0": {
       "code": "0158S0",
@@ -3687,9 +3880,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:31+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:17+00:00",
+      "news_status": "error"
     },
     "328130": {
       "code": "328130",
@@ -3716,9 +3911,11 @@
           "first_seen_at": "2026-12-03T11:32:35+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:32+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:18+00:00",
+      "news_status": "partial"
     },
     "047810": {
       "code": "047810",
@@ -3728,9 +3925,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:28+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:14+00:00",
+      "news_status": "error"
     },
     "264850": {
       "code": "264850",
@@ -3740,9 +3939,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:29+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:15+00:00",
+      "news_status": "error"
     },
     "059120": {
       "code": "059120",
@@ -3752,9 +3953,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:29+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:15+00:00",
+      "news_status": "error"
     },
     "009150": {
       "code": "009150",
@@ -3764,9 +3967,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:30+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:16+00:00",
+      "news_status": "error"
     },
     "018260": {
       "code": "018260",
@@ -3785,9 +3990,11 @@
           "first_seen_at": "2026-12-09T00:01:00+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:15+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:01+00:00",
+      "news_status": "partial"
     },
     "062040": {
       "code": "062040",
@@ -3808,9 +4015,11 @@
           "first_seen_at": "2026-12-02T11:58:07+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:30+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:16+00:00",
+      "news_status": "error"
     },
     "295310": {
       "code": "295310",
@@ -3820,9 +4029,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:10+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:56+00:00",
+      "news_status": "error"
     },
     "274090": {
       "code": "274090",
@@ -3832,9 +4043,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:11+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:57+00:00",
+      "news_status": "error"
     },
     "209640": {
       "code": "209640",
@@ -3844,9 +4057,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:11+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:57+00:00",
+      "news_status": "error"
     },
     "272290": {
       "code": "272290",
@@ -3856,9 +4071,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:12+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:58+00:00",
+      "news_status": "error"
     },
     "271160": {
       "code": "271160",
@@ -3879,9 +4096,11 @@
           "first_seen_at": "2026-12-03T11:32:28+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:13+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:59+00:00",
+      "news_status": "error"
     },
     "417010": {
       "code": "417010",
@@ -3891,9 +4110,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:13+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:01:59+00:00",
+      "news_status": "error"
     },
     "417970": {
       "code": "417970",
@@ -3903,19 +4124,19 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:14+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:00+00:00",
+      "news_status": "error"
     },
     "0053F0": {
       "code": "0053F0",
       "name": "티앤이코리아",
-      "news_score": 1,
+      "news_score": 0,
       "news_label": "약함",
-      "news_count": 2,
-      "news_reasons": [
-        "급등"
-      ],
+      "news_count": 1,
+      "news_reasons": [],
       "news": [
         {
           "title": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? - 머니투데이",
@@ -3924,19 +4145,13 @@
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-03T16:01:44+00:00"
-        },
-        {
-          "title": "블룸에너지, 스페이스X에 연료 공급… 티앤이코리아 25%대 급등 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82UmZFNUNkUDRCLXNhZllCZjdkUHZ3cWkyMFVpNmdTSlRpS0RORnBjRGstNS01NUE1bU96NzZjVy1wQmtKRmJWbjNEem1nUFcxUHRYdnZITXlDd2xHd05LblNBc3JtX3lY0gFuQVVfeXFMUERkVEkwUmxoa3o3QnNrckhJTnV0bXd6cXdjM1FUazYycEloUmF1OG1xN0tWWGV0N0oxTFQ0TnBwV3BPQzdqN3U2MWFldlMxUlhhdFNrSE9Lc0dNODVHQjlYTnN5LThqSDBQWDZPX0E?oc=5",
-          "published": "2026-12-02T00:23:44+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-03T16:01:44+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:26+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:12+00:00",
+      "news_status": "partial"
     },
     "089890": {
       "code": "089890",
@@ -3955,9 +4170,11 @@
           "first_seen_at": "2026-12-03T16:01:44+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:27+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:12+00:00",
+      "news_status": "partial"
     },
     "017670": {
       "code": "017670",
@@ -3976,9 +4193,11 @@
           "first_seen_at": "2026-12-03T16:01:45+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:28+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:13+00:00",
+      "news_status": "partial"
     },
     "119850": {
       "code": "119850",
@@ -3997,9 +4216,11 @@
           "first_seen_at": "2026-12-04T21:36:09+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:25+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:10+00:00",
+      "news_status": "partial"
     },
     "298040": {
       "code": "298040",
@@ -4026,9 +4247,11 @@
           "first_seen_at": "2026-12-08T03:08:44+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:18+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:04+00:00",
+      "news_status": "partial"
     },
     "041460": {
       "code": "041460",
@@ -4047,9 +4270,11 @@
           "first_seen_at": "2026-12-08T03:08:45+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:19+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:05+00:00",
+      "news_status": "partial"
     },
     "368770": {
       "code": "368770",
@@ -4062,15 +4287,17 @@
         {
           "title": "[여의도 투자본부 2부] 케이씨에스 vs 한빛레이저 vs 파이버프로 vs 쿠콘, 공략법은? - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SWMyYnBFV3ZRczhnQldHTURaeWlrc3R0SFhkYzdJSjV0OUdIRU5rdFJtZnEtb0RnUDZtY2RQZ05PcmtOV1N3NEEzbzR3TzFNQWc3cTBNOXA4Ylp1YVVJUHN1NWdtOUZw0gFuQVVfeXFMUDFOclNRSlZNVXlhb3l1dmpCeFpoWk1HZk92Z1pxaUY4N3RnSjA4UGhSYXJoczlINlB2TnRFWWl3SU5rdFNuUXIyQXY3V3c4aWltczhWTXVFOFJweTRuLVlkZkIxdldnNlRMQmxDdUE?oc=5",
-          "published": "2026-12-07T21:44:00+00:00",
+          "published": "2026-12-09T03:48:36+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-08T03:08:46+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:20+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:05+00:00",
+      "news_status": "partial"
     },
     "294570": {
       "code": "294570",
@@ -4083,15 +4310,17 @@
         {
           "title": "[여의도 투자본부 2부] 케이씨에스 vs 한빛레이저 vs 파이버프로 vs 쿠콘, 공략법은? - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SWMyYnBFV3ZRczhnQldHTURaeWlrc3R0SFhkYzdJSjV0OUdIRU5rdFJtZnEtb0RnUDZtY2RQZ05PcmtOV1N3NEEzbzR3TzFNQWc3cTBNOXA4Ylp1YVVJUHN1NWdtOUZw0gFuQVVfeXFMUDFOclNRSlZNVXlhb3l1dmpCeFpoWk1HZk92Z1pxaUY4N3RnSjA4UGhSYXJoczlINlB2TnRFWWl3SU5rdFNuUXIyQXY3V3c4aWltczhWTXVFOFJweTRuLVlkZkIxdldnNlRMQmxDdUE?oc=5",
-          "published": "2026-12-07T21:44:00+00:00",
+          "published": "2026-12-09T03:48:36+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-08T03:08:46+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:20+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:06+00:00",
+      "news_status": "partial"
     },
     "115500": {
       "code": "115500",
@@ -4104,15 +4333,17 @@
         {
           "title": "[여의도 투자본부 2부] 케이씨에스 vs 한빛레이저 vs 파이버프로 vs 쿠콘, 공략법은? - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SWMyYnBFV3ZRczhnQldHTURaeWlrc3R0SFhkYzdJSjV0OUdIRU5rdFJtZnEtb0RnUDZtY2RQZ05PcmtOV1N3NEEzbzR3TzFNQWc3cTBNOXA4Ylp1YVVJUHN1NWdtOUZw0gFuQVVfeXFMUDFOclNRSlZNVXlhb3l1dmpCeFpoWk1HZk92Z1pxaUY4N3RnSjA4UGhSYXJoczlINlB2TnRFWWl3SU5rdFNuUXIyQXY3V3c4aWltczhWTXVFOFJweTRuLVlkZkIxdldnNlRMQmxDdUE?oc=5",
-          "published": "2026-12-07T21:44:00+00:00",
+          "published": "2026-12-09T03:48:36+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-08T03:08:47+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:21+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:06+00:00",
+      "news_status": "partial"
     },
     "000720": {
       "code": "000720",
@@ -4157,9 +4388,11 @@
           "first_seen_at": "2026-12-08T03:08:47+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:21+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:07+00:00",
+      "news_status": "partial"
     },
     "195870": {
       "code": "195870",
@@ -4178,9 +4411,11 @@
           "first_seen_at": "2026-12-08T03:08:48+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:22+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:07+00:00",
+      "news_status": "partial"
     },
     "950140": {
       "code": "950140",
@@ -4199,9 +4434,11 @@
           "first_seen_at": "2026-12-08T03:08:48+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:22+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:08+00:00",
+      "news_status": "partial"
     },
     "232830": {
       "code": "232830",
@@ -4220,9 +4457,11 @@
           "first_seen_at": "2026-12-08T03:08:49+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:23+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:09+00:00",
+      "news_status": "partial"
     },
     "402030": {
       "code": "402030",
@@ -4241,9 +4480,11 @@
           "first_seen_at": "2026-12-09T00:17:16+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:16+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:02+00:00",
+      "news_status": "partial"
     },
     "091580": {
       "code": "091580",
@@ -4262,9 +4503,11 @@
           "first_seen_at": "2026-12-09T00:17:17+00:00"
         }
       ],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:17+00:00",
-      "news_status": "ok"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:03+00:00",
+      "news_status": "partial"
     },
     "003550": {
       "code": "003550",
@@ -4274,9 +4517,11 @@
       "news_count": 0,
       "news_reasons": [],
       "news": [],
-      "errors": [],
-      "checked_at": "2026-12-09T00:17:18+00:00",
-      "news_status": "no_articles"
+      "errors": [
+        "머니투데이: HTTP Error 429: Too Many Requests"
+      ],
+      "checked_at": "2026-12-09T11:02:03+00:00",
+      "news_status": "error"
     }
   },
   "input_generated_at": "2026-10-07T09:24:44+09:00",
@@ -7407,8 +7652,8 @@
     }
   ],
   "theme_method": "최근 7일 기사·공시 제목 기반. 기업 업종 및 직접 수혜 확정 아님.",
-  "watch_checked_at": "2026-12-09T00:17:52+00:00",
+  "watch_checked_at": "2026-12-09T11:02:38+00:00",
   "manual_updated_at": null,
   "manual_updated_codes": [],
-  "watch_generated_at": "2026-12-09T00:17:52+00:00"
+  "watch_generated_at": "2026-12-09T11:02:38+00:00"
 }
