@@ -5,13 +5,104 @@
     "part1": "https://www.mtn.co.kr/program/588/replay",
     "part2": "https://www.mtn.co.kr/program/589/replay"
   },
-  "generated_at": "2026-12-09T00:15:59+00:00",
+  "generated_at": "2026-12-10T04:27:53+00:00",
   "collection_status": "partial",
   "errors": [
-    "6천선 향해가는 코스피...업종 순환매 적극 활용? 2026-12-04: 종목코드 확인 불가",
-    "레이크머티리얼즈 vs에이비엘바이오: 종목코드 확인 불가"
+    "6천선 향해가는 코스피...업종 순환매 적극 활용? 2026-12-04: 종목코드 확인 불가"
   ],
   "stocks": [
+    {
+      "code": "007810",
+      "name": "코리아써키트",
+      "market": "코스피",
+      "theme": "semiconductor",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-09",
+      "mentions": 2,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c612073c-a1e8-17d0-81a1-e9a419df000e",
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 코리아써키트 vs 스카이랩스 vs 나무가 vs 티에프이, 공략법은? 2026-12-09",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+    },
+    {
+      "code": "190510",
+      "name": "나무가",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-09",
+      "mentions": 2,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c612199d-a1ed-1198-81a1-ef2914040043",
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 코리아써키트 vs 스카이랩스 vs 나무가 vs 티에프이, 공략법은? 2026-12-09",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+    },
+    {
+      "code": "004310",
+      "name": "현대약품",
+      "market": "코스피",
+      "theme": "robot",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121e60-a259-1e28-81a2-5b65f5cc0058"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '현대약품, 에스투더블유' 명예의 전당 갈 종목 2026-12-09",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121e60-a259-1e28-81a2-5b65f5cc0058"
+    },
+    {
+      "code": "425420",
+      "name": "티에프이",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 코리아써키트 vs 스카이랩스 vs 나무가 vs 티에프이, 공략법은? 2026-12-09",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+    },
+    {
+      "code": "488280",
+      "name": "에스투더블유",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121e60-a259-1e28-81a2-5b65f5cc0058"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '현대약품, 에스투더블유' 명예의 전당 갈 종목 2026-12-09",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121e60-a259-1e28-81a2-5b65f5cc0058"
+    },
+    {
+      "code": "386380",
+      "name": "스카이랩스",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 코리아써키트 vs 스카이랩스 vs 나무가 vs 티에프이, 공략법은? 2026-12-09",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
+    },
     {
       "code": "078600",
       "name": "대주전자재료",
@@ -1105,21 +1196,6 @@
       "latest_url": "https://www.mtn.co.kr/program/589/replay/c612199d-a1ed-1198-81a1-ef2ae1f60044"
     },
     {
-      "code": "190510",
-      "name": "나무가",
-      "market": "코스닥",
-      "theme": "robot",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "mentions": 1,
-      "episodes": [
-        "1부|https://www.mtn.co.kr/program/588/replay/c612199d-a1ed-1198-81a1-ef2914040043"
-      ],
-      "latest_part": "1부",
-      "latest_episode": "[여의도 투자본부 1부] '에스엠, 나무가' 명예의 전당 갈 종목은? 2026-11-18",
-      "latest_url": "https://www.mtn.co.kr/program/588/replay/c612199d-a1ed-1198-81a1-ef2914040043"
-    },
-    {
       "code": "037270",
       "name": "YG PLUS",
       "market": "코스피",
@@ -1138,21 +1214,6 @@
       "code": "241710",
       "name": "코스메카코리아",
       "market": "코스닥",
-      "theme": "semiconductor",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-17",
-      "mentions": 1,
-      "episodes": [
-        "2부|https://www.mtn.co.kr/program/589/replay/c612073c-a1e8-17d0-81a1-e9a419df000e"
-      ],
-      "latest_part": "2부",
-      "latest_episode": "[여의도 투자본부 2부] RFHIC vs 코리아써키트 vs 코스메카코리아 vs 동국제약, 공략법은? 2026-11-17",
-      "latest_url": "https://www.mtn.co.kr/program/589/replay/c612073c-a1e8-17d0-81a1-e9a419df000e"
-    },
-    {
-      "code": "007810",
-      "name": "코리아써키트",
-      "market": "코스피",
       "theme": "semiconductor",
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
