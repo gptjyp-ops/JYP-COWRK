@@ -74,7 +74,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:58+00:00",
+      "checked_at": "2026-12-11T06:46:38+00:00",
       "news_status": "no_articles"
     },
     "105740": {
@@ -86,7 +86,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:24+00:00",
+      "checked_at": "2026-12-11T06:46:03+00:00",
       "news_status": "no_articles"
     },
     "107640": {
@@ -98,7 +98,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:32+00:00",
+      "checked_at": "2026-12-11T06:46:10+00:00",
       "news_status": "no_articles"
     },
     "109820": {
@@ -122,7 +122,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:39+00:00",
+      "checked_at": "2026-12-11T06:46:17+00:00",
       "news_status": "no_articles"
     },
     "115440": {
@@ -158,7 +158,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:38+00:00",
+      "checked_at": "2026-12-11T06:46:16+00:00",
       "news_status": "no_articles"
     },
     "125020": {
@@ -284,7 +284,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:28+00:00",
+      "checked_at": "2026-12-11T06:46:06+00:00",
       "news_status": "ok"
     },
     "189330": {
@@ -296,7 +296,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:35+00:00",
+      "checked_at": "2026-12-11T06:46:13+00:00",
       "news_status": "no_articles"
     },
     "200350": {
@@ -316,12 +316,21 @@
       "name": "드림시큐리티",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 0,
+      "news_count": 1,
       "news_reasons": [],
-      "news": [],
+      "news": [
+        {
+          "title": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03UFozenhIODFwRktNR0ZCUXNMN1lQdlQ2Ylk5UThnSFVWMlB6aHBEMUtBZktQSjhoRlBUOWd2ckk1ZjUzQ1ZYMUlSc2pxSHJTNGo4OTlhX185MXBxTC1kSFFKYXViVGJS0gFuQVVfeXFMUFZQY2lOUzc3RVlkZWZsMFFpTUtzSG9EalE3SVRNNS12YkM0ZU5pNi02WkJqMXZsSzEyMm91NW9MdThYdDJWX3VZbk0xRkkxWmo1RkVHMGJxTnVBTDdYcnFaYUVrWEwtMkctTUgxLVE?oc=5",
+          "published": "2026-12-10T22:09:20+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:23+00:00"
+        }
+      ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:05+00:00",
-      "news_status": "no_articles"
+      "checked_at": "2026-12-11T06:46:23+00:00",
+      "news_status": "ok"
     },
     "204270": {
       "code": "204270",
@@ -344,7 +353,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:28+00:00",
+      "checked_at": "2026-12-11T06:46:07+00:00",
       "news_status": "no_articles"
     },
     "215790": {
@@ -364,21 +373,12 @@
       "name": "티엠씨",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[여의도 투자본부 1부] '지엔씨에너지, 티엠씨' 명예의 전당 갈 종목은? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQjIzaXJZM181ekdCM0hTeXNPcDZtYnBkak1PeW5FeTFpQzlzUmdLZWdIcUlvd2pGek12UVpWOTVKUU1XS0lINFdQYmh0WjBoU1ZDNkxuWUxON3hFRTJtdVBfcnhoWFot0gFuQVVfeXFMTm0zVDlUWlp5Z000QlduWnBITlhlbENUcE40U2t0ckxZaDJIOVhLQ2l3RjBiaS15c3QyS2tfQ21Tdk5FdkRzNmZqb3pXVnhwTlAwcEhtdnJrc2RTSjFGYTFzdE1wbzJKYUJZYkhGQ3c?oc=5",
-          "published": "2026-12-03T22:51:08+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-04T21:36:08+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:56+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:37+00:00",
+      "news_status": "no_articles"
     },
     "218410": {
       "code": "218410",
@@ -389,7 +389,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:26+00:00",
+      "checked_at": "2026-12-11T06:46:04+00:00",
       "news_status": "no_articles"
     },
     "224060": {
@@ -413,7 +413,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:20+00:00",
+      "checked_at": "2026-12-11T06:47:01+00:00",
       "news_status": "no_articles"
     },
     "253840": {
@@ -548,7 +548,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:36+00:00",
+      "checked_at": "2026-12-11T06:46:14+00:00",
       "news_status": "no_articles"
     },
     "307750": {
@@ -647,7 +647,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:25+00:00",
+      "checked_at": "2026-12-11T06:46:03+00:00",
       "news_status": "ok"
     },
     "348030": {
@@ -671,7 +671,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:19+00:00",
+      "checked_at": "2026-12-11T06:47:00+00:00",
       "news_status": "no_articles"
     },
     "356680": {
@@ -731,7 +731,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:30+00:00",
+      "checked_at": "2026-12-11T06:46:08+00:00",
       "news_status": "no_articles"
     },
     "402340": {
@@ -743,7 +743,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:31+00:00",
+      "checked_at": "2026-12-11T06:46:09+00:00",
       "news_status": "no_articles"
     },
     "403870": {
@@ -755,7 +755,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:15+00:00",
+      "checked_at": "2026-12-11T06:46:55+00:00",
       "news_status": "no_articles"
     },
     "406820": {
@@ -858,7 +858,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:33+00:00",
+      "checked_at": "2026-12-11T06:46:11+00:00",
       "news_status": "no_articles"
     },
     "448900": {
@@ -870,7 +870,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:33+00:00",
+      "checked_at": "2026-12-11T06:46:11+00:00",
       "news_status": "no_articles"
     },
     "452190": {
@@ -891,7 +891,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:51+00:00",
+      "checked_at": "2026-12-11T06:46:32+00:00",
       "news_status": "ok"
     },
     "456010": {
@@ -924,17 +924,25 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:32+00:00",
+      "checked_at": "2026-12-11T06:46:10+00:00",
       "news_status": "no_articles"
     },
     "488280": {
       "code": "488280",
       "name": "에스투더블유",
-      "news_score": 0,
+      "news_score": 1,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 2,
       "news_reasons": [],
       "news": [
+        {
+          "title": "[여의도 투자본부 1부] '씨어스, 에스투더블유' 명예의 전당 갈 종목은? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zQXpULUphSjJhbWQ3QkNMbnhWMGwxMmVBS3p2THhFcmpSYW9wMm15N2dKcGxfcFE0YV9ld2hNNTNONkl3b01Ea3MzWFlEVFVPcDJ3Y09MNmFXVmtJODJpZGx0MU95N3Fh0gFuQVVfeXFMT3E4UWdsNFdDX3BFT1pTVloyVWNkZEFXRHBkdGNrRUlIemFua3FEYWlsUGo2bXBDbHZyS1UxQzNtbG94aWRmQWd5MUFMc0ZPdE41dVM2ZmgxMmlFNnZESENoMjU5RVJRZFZTUXl0ZHc?oc=5",
+          "published": "2026-12-10T22:08:44+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:23+00:00"
+        },
         {
           "title": "[여의도 투자본부 1부] '현대약품, 에스투더블유' 명예의 전당 갈 종목은? - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwREgtS3pHX2padDItNUdRZ2Exd19iY2NEUVcwdHpvVXFUMFNyWlNVS295dkV2eTlLNzZjdkluNEEzZTFRT2RObVBxSFhkdk1CbWxlTkliR0JPODlkQjJpbWtUOG5sQzM40gFuQVVfeXFMTUxhVlZQX2t6dlZfT0FVTHRTb1lPcnk4ZUJRc09xa2d2Z05PU1JuTFJ5ZHhTRENqMGtFVmpkLWJybHF3VXRYTUFmVzQ3b0hrQ1diMWVWUlY5ZnpMdkhBOGIwN2pPTXYwbG5yUzhXWHc?oc=5",
@@ -945,7 +953,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:46+00:00",
+      "checked_at": "2026-12-11T06:46:23+00:00",
       "news_status": "ok"
     },
     "490470": {
@@ -969,7 +977,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:38+00:00",
+      "checked_at": "2026-12-11T06:46:16+00:00",
       "news_status": "no_articles"
     },
     "028670": {
@@ -1574,7 +1582,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:45+00:00",
+      "checked_at": "2026-12-11T06:46:27+00:00",
       "news_status": "ok"
     },
     "034020": {
@@ -1836,7 +1844,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:35+00:00",
+      "checked_at": "2026-12-11T06:46:13+00:00",
       "news_status": "no_articles"
     },
     "041190": {
@@ -1848,7 +1856,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:30+00:00",
+      "checked_at": "2026-12-11T06:46:09+00:00",
       "news_status": "no_articles"
     },
     "011700": {
@@ -1884,7 +1892,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:25+00:00",
+      "checked_at": "2026-12-11T06:46:04+00:00",
       "news_status": "no_articles"
     },
     "003220": {
@@ -1979,10 +1987,18 @@
         {
           "title": "'19조 빅딜' 삼성전자-모덱서스 M&A…무산되면 위약금만 7000억 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wTnVPcldLQ2hfTGhXdmRaajJXM1JUOHBmM2ZkU1I5bmN1MU5EREcwUU9fUG5IZ21QSVVzMTlialIyN1BTNHQ4NkFON0RPekZ4eDVVODJPc3VRMHNod2NrTXNtYkFGekdhR2xVMdIBckFVX3lxTE9MVVJKQmxadjFkNUtQcTdVRHoxZEREY2ZpaEhQc0NCWDBrZVJ6NllrMDBHQk5kZjFpcEhBQjVCT01yNkhmV3JyQzFHZmJuVW5ZY3k2NzlEVFFTcVdwZUFsNlRIUkE5d1BpcFp2VHdVZFh4QQ?oc=5",
-          "published": "2026-12-10T06:47:34+00:00",
+          "published": "2026-12-11T01:28:15+00:00",
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-10T16:44:27+00:00"
+        },
+        {
+          "title": "삼성전자, 美모덱서스 19조에 품고 AI 냉각시장 영토 확장 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1maUtJdnNTb2RMa3dKdmhfZWJlREFvNFRKQjBBR09wLUZPakpmaGtVRzBwcXExdXY1bkJzdnozYXdqM3pXcXZFTHBlZi1jZnFIWGpmNU9BYUk1OUpVTk9OaHhueDVpQXR4WEVORNIBckFVX3lxTE9xLUk0NEV1cUtHYmVOb0prSERKc2tvdExUSlQxNHdDdlNXQ2NXMVVndFN4empMdFhzOW1mZW5kdnp6a0s4SnRkckdhdDJsdl9ZMXlseVNUcm1XTmhfZTUyLUU0cHRUdUlZeDR1dDVRNnZ2UQ?oc=5",
+          "published": "2026-12-10T10:10:17+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-09T11:01:44+00:00"
         },
         {
           "title": "AI 안경 '인텔리전트 아이웨어' 오픈런…삼성전자·구글·젠틀몬스터 협업 - 연합뉴스",
@@ -2007,14 +2023,6 @@
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-09T00:16:58+00:00"
-        },
-        {
-          "title": "삼성전자, 美모덱서스 19조에 품고 AI 냉각시장 영토 확장 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1maUtJdnNTb2RMa3dKdmhfZWJlREFvNFRKQjBBR09wLUZPakpmaGtVRzBwcXExdXY1bkJzdnozYXdqM3pXcXZFTHBlZi1jZnFIWGpmNU9BYUk1OUpVTk9OaHhueDVpQXR4WEVORNIBckFVX3lxTE9xLUk0NEV1cUtHYmVOb0prSERKc2tvdExUSlQxNHdDdlNXQ2NXMVVndFN4empMdFhzOW1mZW5kdnp6a0s4SnRkckdhdDJsdl9ZMXlseVNUcm1XTmhfZTUyLUU0cHRUdUlZeDR1dDVRNnZ2UQ?oc=5",
-          "published": "2026-12-09T22:36:20+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-09T11:01:44+00:00"
         },
         {
           "title": "AI 열풍 올라탄 삼성전자, 열 잡는데 19조 베팅…냉각시장 뛰어든 이유는 - 머니투데이",
@@ -2138,7 +2146,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:27+00:00",
+      "checked_at": "2026-12-11T06:46:06+00:00",
       "news_status": "ok"
     },
     "000660": {
@@ -2152,19 +2160,19 @@
       ],
       "news": [
         {
+          "title": "삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYy01aHVRWTFCYzVyWTRMNV9Db2NMTDBmWnV2T0t4UFV2NkE4a3lRd1VEVWNPZDllVVRpXzYtWXNkbFlqLXMwLXRWcW1fUXluVnhkZFFTSWgyLUZuZ00tWnN2ZWNZWVVhSHZB0gFwQVVfeXFMTllLVFg5cVN4XzRvMDh0Tm1qbjZ2Ym5YVTZxM3lMbndOa3hPZFZMVG5OWDM3eVgwTkxldWdBZjRJeTl4cTYxTVlEQnRoRU5NWWNrblMyQmVlZ3RqN3BQdEdoTVlZdjktdUc0Q1ROOWpVZA?oc=5",
+          "published": "2026-12-11T01:24:11+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-10T16:44:34+00:00"
+        },
+        {
           "title": "SK하이닉스, 日도쿄대서 첫 테크세미나…韓日 첨단기술교류 확대 - 연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tYlRnd0FndWJwYUlDVG1NR29peGRpby1sZVBYMk9aU3VSaDBLU082aU5kNkpIdTdLRUw3Rjgza3FnVU51SmgyZ2FlZnJIRzM4SklQLWhadTNNNEXSAWBBVV95cUxONzJ5eUplMUFxNjBwb28tRGg0ODB5THZ4YWp3RGRnQTR4NTZGaFc0TS01dThYaDlQSDlrdzlWY1Z1dnhPWUt1Z0VscU9CUDNKY1c3ZDJBUEpBQ1RZb2NkMnE?oc=5",
           "published": "2026-12-10T04:25:20+00:00",
           "source": "연합뉴스",
           "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-10T16:44:34+00:00"
-        },
-        {
-          "title": "삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYy01aHVRWTFCYzVyWTRMNV9Db2NMTDBmWnV2T0t4UFV2NkE4a3lRd1VEVWNPZDllVVRpXzYtWXNkbFlqLXMwLXRWcW1fUXluVnhkZFFTSWgyLUZuZ00tWnN2ZWNZWVVhSHZB0gFwQVVfeXFMTllLVFg5cVN4XzRvMDh0Tm1qbjZ2Ym5YVTZxM3lMbndOa3hPZFZMVG5OWDM3eVgwTkxldWdBZjRJeTl4cTYxTVlEQnRoRU5NWWNrblMyQmVlZ3RqN3BQdEdoTVlZdjktdUc0Q1ROOWpVZA?oc=5",
-          "published": "2026-12-10T03:00:00+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
           "first_seen_at": "2026-12-10T16:44:34+00:00"
         },
         {
@@ -2217,7 +2225,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:34+00:00",
+      "checked_at": "2026-12-11T06:46:12+00:00",
       "news_status": "ok"
     },
     "019170": {
@@ -2262,7 +2270,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:55+00:00",
+      "checked_at": "2026-12-11T06:46:36+00:00",
       "news_status": "ok"
     },
     "010140": {
@@ -2321,7 +2329,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:29+00:00",
+      "checked_at": "2026-12-11T06:46:08+00:00",
       "news_status": "no_articles"
     },
     "012210": {
@@ -2345,7 +2353,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:07+00:00",
+      "checked_at": "2026-12-11T06:46:47+00:00",
       "news_status": "no_articles"
     },
     "012330": {
@@ -2384,7 +2392,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:37+00:00",
+      "checked_at": "2026-12-11T06:46:15+00:00",
       "news_status": "ok"
     },
     "098460": {
@@ -2532,7 +2540,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:37+00:00",
+      "checked_at": "2026-12-11T06:46:15+00:00",
       "news_status": "ok"
     },
     "050890": {
@@ -2589,7 +2597,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:36+00:00",
+      "checked_at": "2026-12-11T06:46:14+00:00",
       "news_status": "ok"
     },
     "041960": {
@@ -2716,21 +2724,12 @@
       "name": "성호전자",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[고래사냥] '성호전자·태성·애경케미칼'! 내일장 고래 종목은?! - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54cHhMMmdTVGM2QzNHdzVoTS1BUnRmZURWcWFXeXpLS2txdjE5X2ZVcTZ4UWVhRDZhb0dZVmhrelFSVTFMaDhFQlA1dzFfd3JPX2dBcGZaNmkwcDVsa2RMUDNEUVFzdDlp0gFuQVVfeXFMUFNsZzZMMW1na0oxeXVabnI4MkpYZVhPWFNTUkxlNFFmYVVTMWRIWnJVZ0ZKWUdZaVpISERyaVBSRkpsYU5HTE5xVVhNUHdpcUNHMVAxVWxtdGhUQlhDVnF6eTRzVFRYV2tIWFRxeHc?oc=5",
-          "published": "2026-12-03T22:50:39+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-04T09:36:48+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:18+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:59+00:00",
+      "news_status": "no_articles"
     },
     "064350": {
       "code": "064350",
@@ -2741,7 +2740,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:34+00:00",
+      "checked_at": "2026-12-11T06:46:12+00:00",
       "news_status": "no_articles"
     },
     "095700": {
@@ -2765,7 +2764,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:42+00:00",
+      "checked_at": "2026-12-11T06:46:20+00:00",
       "news_status": "no_articles"
     },
     "072950": {
@@ -2786,7 +2785,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:56+00:00",
+      "checked_at": "2026-12-11T06:46:37+00:00",
       "news_status": "ok"
     },
     "065530": {
@@ -2834,7 +2833,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:27+00:00",
+      "checked_at": "2026-12-11T06:46:05+00:00",
       "news_status": "no_articles"
     },
     "097800": {
@@ -2939,21 +2938,12 @@
       "name": "케이엠더블유",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[적중! 대박 예감] '푸른로보틱스, KODEX 미국AI광통신네트워크, 케이엠더블유' 내일장 예감 좋은 대박 종목? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XWnQxcHdFWDAtY2lXZkU0ckpybEhHVkI3WTRrUVhERnlkTXI1VDJuTk5SRmdoTWJwOU9KU0VuY2xyMVBKb1ZXRzJzTTQzMjN1bkJ5OVp4cnpVeFJ1RG9wNVlVX2ZhcnZ5ZTd3NHNB0gFuQVVfeXFMTVdadDFwd0VYMC1jaVdmRTRySnJsSEdWQjdZNGtRWERGeWRNcjVUMm5OTlJGZ2hNYnA5T0pTRW5jbHIxUEpvVldHMnNNNDMyM3VuQnk5WnhyelV4UnVEb3A1WVVfZmFydnllN3c0c0E?oc=5",
-          "published": "2026-12-04T03:23:09+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-04T09:36:08+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:26+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:05+00:00",
+      "news_status": "no_articles"
     },
     "036540": {
       "code": "036540",
@@ -3009,7 +2999,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:48+00:00",
+      "checked_at": "2026-12-11T06:46:29+00:00",
       "news_status": "ok"
     },
     "003580": {
@@ -3041,7 +3031,7 @@
       "name": "가온전선",
       "news_score": 1,
       "news_label": "약함",
-      "news_count": 3,
+      "news_count": 2,
       "news_reasons": [],
       "news": [
         {
@@ -3059,18 +3049,10 @@
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-10T01:25:52+00:00"
-        },
-        {
-          "title": "2026 전기 산업의 날…가온전선 정현 대표 은탑산업훈장 - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdUp2YkxFMHB5MS1vRHJuM3MyLVFJM1l1OE5TMnhqa214RU02LUFOZW51bmFTVTV4TWhZRGJaT0tyQ1lKdFJUbGxfaHhHaVJNZzlmNXF2dHhCbkXSAWBBVV95cUxNai1UcmVYdXgtTlAtTFc2LVVLclFLMWFMM0JOTzNXSFoxU1phdEFWQnFzV3R5cHRkdjUta2NzYW1uUzRGV0daWDR4QVRxUWtJWFk0WEF2akpzd3BpVXRWalU?oc=5",
-          "published": "2026-12-03T21:00:11+00:00",
-          "source": "연합뉴스",
-          "source_group": "연합뉴스",
-          "first_seen_at": "2026-12-04T09:36:28+00:00"
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:00+00:00",
+      "checked_at": "2026-12-11T06:46:40+00:00",
       "news_status": "ok"
     },
     "0161M0": {
@@ -3082,7 +3064,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:29+00:00",
+      "checked_at": "2026-12-11T06:46:07+00:00",
       "news_status": "no_articles"
     },
     "028050": {
@@ -3103,7 +3085,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:39+00:00",
+      "checked_at": "2026-12-11T06:46:17+00:00",
       "news_status": "ok"
     },
     "180640": {
@@ -3115,7 +3097,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:08+00:00",
+      "checked_at": "2026-12-11T06:46:48+00:00",
       "news_status": "no_articles"
     },
     "950260": {
@@ -3127,7 +3109,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:09+00:00",
+      "checked_at": "2026-12-11T06:46:49+00:00",
       "news_status": "no_articles"
     },
     "192820": {
@@ -3139,7 +3121,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:09+00:00",
+      "checked_at": "2026-12-11T06:46:49+00:00",
       "news_status": "no_articles"
     },
     "307950": {
@@ -3162,7 +3144,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:08+00:00",
+      "checked_at": "2026-12-11T06:46:48+00:00",
       "news_status": "ok"
     },
     "108490": {
@@ -3170,21 +3152,12 @@
       "name": "로보티즈",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "사람의 움직임이 '로봇 교과서'로…무빈·로보티즈 '맞손' - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJY3ZwNVV5c0pqd3FLYzYtNEVWb19KZXdvODJvamt3UEZieURtc0RsclBxa0I2X3UyemRsS2djeGFXY25Bc2JnNFk2NGx6OTlydklrVkhRMW8wR2VwS29meERjc0xfbnhpX2fSAW9BVV95cUxPUmlQSGR1a0p2V3JmVnJ4ZUZKWWZXR09IQ3E1S2liMVozWWhTUDV4eTByUTN6eFlZb3p6bEhMdURrVjZST0NndUNWTVRDYzJtbzRtZkhOZjBRUGVQSjRSc3B5ejZycnRDN1pYU0hkaG8?oc=5",
-          "published": "2026-12-04T05:00:00+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-04T09:36:36+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:07+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:47+00:00",
+      "news_status": "no_articles"
     },
     "232680": {
       "code": "232680",
@@ -3195,7 +3168,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:10+00:00",
+      "checked_at": "2026-12-11T06:46:50+00:00",
       "news_status": "no_articles"
     },
     "397030": {
@@ -3203,12 +3176,21 @@
       "name": "에이프릴바이오",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 0,
+      "news_count": 1,
       "news_reasons": [],
-      "news": [],
+      "news": [
+        {
+          "title": "온코크로스, 에이프릴바이오-오믹스AI와 이중표적 ADC 공동개발 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wd2l1RFZzVmhMSFZtWWJxVklhcXlQVksyaW1PanQzd1BubEQ3cktmYUVmbEhQekZWR3YzcjhGQ094Nkstc2YtOFNvUXBmTWRyRHJSX2M1Um4tTjNSdmdGcGtBNjVYUEpGOUHSAW9BVV95cUxPSnJaREdpRDhsdlBZenVGSXhjZzF0OHk0TXNlTThFWUV0b0d6TFhzdU1maThTZElPOXlyRFFJS1ItWGMyQk1vVnVVVTFyOEdaazhzY0g5NldvMm9zM3M5UHlIV1dmWlA0aDA5Sjg3WFE?oc=5",
+          "published": "2026-12-11T01:36:14+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:45+00:00"
+        }
+      ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:05+00:00",
-      "news_status": "no_articles"
+      "checked_at": "2026-12-11T06:46:45+00:00",
+      "news_status": "ok"
     },
     "476830": {
       "code": "476830",
@@ -3219,7 +3201,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:10+00:00",
+      "checked_at": "2026-12-11T06:46:50+00:00",
       "news_status": "no_articles"
     },
     "439090": {
@@ -3240,7 +3222,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:11+00:00",
+      "checked_at": "2026-12-11T06:46:51+00:00",
       "news_status": "ok"
     },
     "078600": {
@@ -3261,7 +3243,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:47+00:00",
+      "checked_at": "2026-12-11T06:46:28+00:00",
       "news_status": "ok"
     },
     "073490": {
@@ -3273,7 +3255,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:44+00:00",
+      "checked_at": "2026-12-11T06:46:22+00:00",
       "news_status": "no_articles"
     },
     "319400": {
@@ -3285,7 +3267,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:11+00:00",
+      "checked_at": "2026-12-11T06:46:52+00:00",
       "news_status": "no_articles"
     },
     "160190": {
@@ -3297,7 +3279,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:12+00:00",
+      "checked_at": "2026-12-11T06:46:52+00:00",
       "news_status": "no_articles"
     },
     "281820": {
@@ -3309,7 +3291,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:12+00:00",
+      "checked_at": "2026-12-11T06:46:53+00:00",
       "news_status": "no_articles"
     },
     "058610": {
@@ -3321,7 +3303,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:13+00:00",
+      "checked_at": "2026-12-11T06:46:53+00:00",
       "news_status": "no_articles"
     },
     "388210": {
@@ -3333,7 +3315,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:13+00:00",
+      "checked_at": "2026-12-11T06:46:54+00:00",
       "news_status": "no_articles"
     },
     "491000": {
@@ -3345,7 +3327,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:14+00:00",
+      "checked_at": "2026-12-11T06:46:54+00:00",
       "news_status": "no_articles"
     },
     "121600": {
@@ -3357,7 +3339,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:14+00:00",
+      "checked_at": "2026-12-11T06:46:55+00:00",
       "news_status": "no_articles"
     },
     "278470": {
@@ -3365,21 +3347,12 @@
       "name": "에이피알",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0V3YtNV8zMFlvdlpWS0hXMXNfUUgwVUZFUzlGcjlzaURXNkpwQlJoM29WSXU3eVUwWF9PQUUyOTRwc3Y5NnIzanZBYU1YQWJQc1Y4TTlyYjd3SWI0TmRlbDMzSUlRNVA50gFuQVVfeXFMUFp4M0lOMU52dHN0aUJtY2pGTHVySkZFTndWODNZMXZ3T21SNWRxSlB4eUNOQ2pzMmd2eEtnS1M4RTJSdXlDc0NGdlFIZGJUd3h0MWJlaGRZVG0zQTBRVC1oQThZV0VlRlVhdFQyZlE?oc=5",
-          "published": "2026-12-04T03:13:14+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-03T11:32:46+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:58+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:39+00:00",
+      "news_status": "no_articles"
     },
     "041510": {
       "code": "041510",
@@ -3390,7 +3363,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:15+00:00",
+      "checked_at": "2026-12-11T06:46:56+00:00",
       "news_status": "no_articles"
     },
     "293490": {
@@ -3402,7 +3375,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:16+00:00",
+      "checked_at": "2026-12-11T06:46:56+00:00",
       "news_status": "no_articles"
     },
     "138080": {
@@ -3423,7 +3396,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:16+00:00",
+      "checked_at": "2026-12-11T06:46:57+00:00",
       "news_status": "ok"
     },
     "473980": {
@@ -3435,7 +3408,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:17+00:00",
+      "checked_at": "2026-12-11T06:46:57+00:00",
       "news_status": "no_articles"
     },
     "020120": {
@@ -3447,7 +3420,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:17+00:00",
+      "checked_at": "2026-12-11T06:46:58+00:00",
       "news_status": "no_articles"
     },
     "067630": {
@@ -3459,7 +3432,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:18+00:00",
+      "checked_at": "2026-12-11T06:46:58+00:00",
       "news_status": "no_articles"
     },
     "0035S0": {
@@ -3471,7 +3444,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:19+00:00",
+      "checked_at": "2026-12-11T06:46:59+00:00",
       "news_status": "no_articles"
     },
     "100090": {
@@ -3483,7 +3456,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:20+00:00",
+      "checked_at": "2026-12-11T06:47:00+00:00",
       "news_status": "no_articles"
     },
     "468670": {
@@ -3495,7 +3468,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:21+00:00",
+      "checked_at": "2026-12-11T06:47:01+00:00",
       "news_status": "no_articles"
     },
     "059090": {
@@ -3518,7 +3491,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:21+00:00",
+      "checked_at": "2026-12-11T06:47:02+00:00",
       "news_status": "ok"
     },
     "190510": {
@@ -3539,7 +3512,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:45+00:00",
+      "checked_at": "2026-12-11T06:46:26+00:00",
       "news_status": "ok"
     },
     "037270": {
@@ -3551,7 +3524,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:22+00:00",
+      "checked_at": "2026-12-11T06:47:02+00:00",
       "news_status": "no_articles"
     },
     "241710": {
@@ -3563,7 +3536,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:22+00:00",
+      "checked_at": "2026-12-11T06:47:03+00:00",
       "news_status": "no_articles"
     },
     "007810": {
@@ -3584,7 +3557,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:44+00:00",
+      "checked_at": "2026-12-11T06:46:26+00:00",
       "news_status": "ok"
     },
     "086450": {
@@ -3605,7 +3578,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:23+00:00",
+      "checked_at": "2026-12-11T06:47:03+00:00",
       "news_status": "ok"
     },
     "003010": {
@@ -3617,7 +3590,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:06+00:00",
+      "checked_at": "2026-12-11T06:46:46+00:00",
       "news_status": "no_articles"
     },
     "039490": {
@@ -3648,7 +3621,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:06+00:00",
+      "checked_at": "2026-12-11T06:46:46+00:00",
       "news_status": "ok"
     },
     "161580": {
@@ -3660,7 +3633,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:03+00:00",
+      "checked_at": "2026-12-11T06:46:44+00:00",
       "news_status": "no_articles"
     },
     "0158S0": {
@@ -3672,15 +3645,15 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:04+00:00",
+      "checked_at": "2026-12-11T06:46:44+00:00",
       "news_status": "no_articles"
     },
     "328130": {
       "code": "328130",
       "name": "루닛",
-      "news_score": 3,
+      "news_score": 2,
       "news_label": "형성중",
-      "news_count": 2,
+      "news_count": 1,
       "news_reasons": [
         "허가"
       ],
@@ -3692,18 +3665,10 @@
           "source": "연합뉴스",
           "source_group": "연합뉴스",
           "first_seen_at": "2026-12-10T01:25:56+00:00"
-        },
-        {
-          "title": "[오늘 이 종목] AI 패키징 고성장 '피에스케이홀딩스' · MS 마켓 진출 '루닛' - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLcXZ0SUJUcWV0enlfZzNaek9KMlgzOWR2RmREU0VJRVBrM2VoSi11MlB2bTJpeEdvSFBFNjlGM3c2dnFJQVczMjZMYUstcEUwbFJyMmxSeHlfb20xLUU5OTY0WmdTY1BDb0ZZNXZn0gFuQVVfeXFMUEtxdnRJQlRxZXR6eV9nM1p6T0oyWDM5ZHZGZERTRUlFUGszZWhKLXUyUHZtMml4R29IUEU2OUYzdzZ2cUlBVzMyNkxhSy1wRTBsUnIybFJ4eV9vbTEtRTk5NjRaZ1NjUENvRlk1dmc?oc=5",
-          "published": "2026-12-04T02:29:46+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-04T21:36:17+00:00"
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:04+00:00",
+      "checked_at": "2026-12-11T06:46:45+00:00",
       "news_status": "ok"
     },
     "047810": {
@@ -3715,7 +3680,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:01+00:00",
+      "checked_at": "2026-12-11T06:46:41+00:00",
       "news_status": "no_articles"
     },
     "264850": {
@@ -3727,7 +3692,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:01+00:00",
+      "checked_at": "2026-12-11T06:46:42+00:00",
       "news_status": "no_articles"
     },
     "059120": {
@@ -3739,7 +3704,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:02+00:00",
+      "checked_at": "2026-12-11T06:46:42+00:00",
       "news_status": "no_articles"
     },
     "009150": {
@@ -3751,7 +3716,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:02+00:00",
+      "checked_at": "2026-12-11T06:46:43+00:00",
       "news_status": "no_articles"
     },
     "018260": {
@@ -3772,7 +3737,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:48+00:00",
+      "checked_at": "2026-12-11T06:46:29+00:00",
       "news_status": "ok"
     },
     "062040": {
@@ -3784,7 +3749,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:03+00:00",
+      "checked_at": "2026-12-11T06:46:43+00:00",
       "news_status": "no_articles"
     },
     "295310": {
@@ -3796,7 +3761,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:40+00:00",
+      "checked_at": "2026-12-11T06:46:18+00:00",
       "news_status": "no_articles"
     },
     "274090": {
@@ -3808,7 +3773,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:40+00:00",
+      "checked_at": "2026-12-11T06:46:18+00:00",
       "news_status": "no_articles"
     },
     "209640": {
@@ -3820,7 +3785,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:41+00:00",
+      "checked_at": "2026-12-11T06:46:19+00:00",
       "news_status": "no_articles"
     },
     "272290": {
@@ -3832,7 +3797,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:41+00:00",
+      "checked_at": "2026-12-11T06:46:19+00:00",
       "news_status": "no_articles"
     },
     "271160": {
@@ -3844,7 +3809,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:42+00:00",
+      "checked_at": "2026-12-11T06:46:21+00:00",
       "news_status": "no_articles"
     },
     "417010": {
@@ -3856,7 +3821,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:43+00:00",
+      "checked_at": "2026-12-11T06:46:21+00:00",
       "news_status": "no_articles"
     },
     "417970": {
@@ -3868,7 +3833,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:43+00:00",
+      "checked_at": "2026-12-11T06:46:22+00:00",
       "news_status": "no_articles"
     },
     "0053F0": {
@@ -3876,91 +3841,55 @@
       "name": "티앤이코리아",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0V3YtNV8zMFlvdlpWS0hXMXNfUUgwVUZFUzlGcjlzaURXNkpwQlJoM29WSXU3eVUwWF9PQUUyOTRwc3Y5NnIzanZBYU1YQWJQc1Y4TTlyYjd3SWI0TmRlbDMzSUlRNVA50gFuQVVfeXFMUFp4M0lOMU52dHN0aUJtY2pGTHVySkZFTndWODNZMXZ3T21SNWRxSlB4eUNOQ2pzMmd2eEtnS1M4RTJSdXlDc0NGdlFIZGJUd3h0MWJlaGRZVG0zQTBRVC1oQThZV0VlRlVhdFQyZlE?oc=5",
-          "published": "2026-12-04T03:13:14+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-03T16:01:44+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:59+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:39+00:00",
+      "news_status": "no_articles"
     },
     "089890": {
       "code": "089890",
       "name": "코세스",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0V3YtNV8zMFlvdlpWS0hXMXNfUUgwVUZFUzlGcjlzaURXNkpwQlJoM29WSXU3eVUwWF9PQUUyOTRwc3Y5NnIzanZBYU1YQWJQc1Y4TTlyYjd3SWI0TmRlbDMzSUlRNVA50gFuQVVfeXFMUFp4M0lOMU52dHN0aUJtY2pGTHVySkZFTndWODNZMXZ3T21SNWRxSlB4eUNOQ2pzMmd2eEtnS1M4RTJSdXlDc0NGdlFIZGJUd3h0MWJlaGRZVG0zQTBRVC1oQThZV0VlRlVhdFQyZlE?oc=5",
-          "published": "2026-12-04T03:13:14+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-03T16:01:44+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:59+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:40+00:00",
+      "news_status": "no_articles"
     },
     "017670": {
       "code": "017670",
       "name": "SK텔레콤",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0V3YtNV8zMFlvdlpWS0hXMXNfUUgwVUZFUzlGcjlzaURXNkpwQlJoM29WSXU3eVUwWF9PQUUyOTRwc3Y5NnIzanZBYU1YQWJQc1Y4TTlyYjd3SWI0TmRlbDMzSUlRNVA50gFuQVVfeXFMUFp4M0lOMU52dHN0aUJtY2pGTHVySkZFTndWODNZMXZ3T21SNWRxSlB4eUNOQ2pzMmd2eEtnS1M4RTJSdXlDc0NGdlFIZGJUd3h0MWJlaGRZVG0zQTBRVC1oQThZV0VlRlVhdFQyZlE?oc=5",
-          "published": "2026-12-04T03:13:14+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-03T16:01:45+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:45:00+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:41+00:00",
+      "news_status": "no_articles"
     },
     "119850": {
       "code": "119850",
       "name": "지엔씨에너지",
       "news_score": 0,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 0,
       "news_reasons": [],
-      "news": [
-        {
-          "title": "[여의도 투자본부 1부] '지엔씨에너지, 티엠씨' 명예의 전당 갈 종목은? - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQjIzaXJZM181ekdCM0hTeXNPcDZtYnBkak1PeW5FeTFpQzlzUmdLZWdIcUlvd2pGek12UVpWOTVKUU1XS0lINFdQYmh0WjBoU1ZDNkxuWUxON3hFRTJtdVBfcnhoWFot0gFuQVVfeXFMTm0zVDlUWlp5Z000QlduWnBITlhlbENUcE40U2t0ckxZaDJIOVhLQ2l3RjBiaS15c3QyS2tfQ21Tdk5FdkRzNmZqb3pXVnhwTlAwcEhtdnJrc2RTSjFGYTFzdE1wbzJKYUJZYkhGQ3c?oc=5",
-          "published": "2026-12-03T22:51:08+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-04T21:36:09+00:00"
-        }
-      ],
+      "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:57+00:00",
-      "news_status": "ok"
+      "checked_at": "2026-12-11T06:46:38+00:00",
+      "news_status": "no_articles"
     },
     "298040": {
       "code": "298040",
       "name": "효성중공업",
-      "news_score": 1,
+      "news_score": 0,
       "news_label": "약함",
-      "news_count": 2,
+      "news_count": 1,
       "news_reasons": [],
       "news": [
         {
@@ -3970,18 +3899,10 @@
           "source": "머니투데이",
           "source_group": "머니투데이",
           "first_seen_at": "2026-12-08T03:08:44+00:00"
-        },
-        {
-          "title": "효성티앤씨 '10억달러 수출의 탑'…효성중공업 석탑산업훈장 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUnJDY05kRWlpa0RhMTNXd3c0RlJvMGFwZjBta3c1bWdOb3NFamZicHpyU0FyeVdZYnY0Y3FFUU1ERU5JMko3RE5vQXNaaURyMUEwdjZwRG1fRUlTUDVUd1VwdEhfVE50WjhrY9IBckFVX3lxTE5raTRTUHN5UkNwbXdsSC13QWhXbUhTeVhCaHhLM2FzTUs5SGtOOFdtQ3VNVmlLSDk1ZW9scW12bWJFNUZyYk5NREphT0xWRmRCQkxqaE1GUDdJa1lCbXBMQW5jY3hibXBWUDdsT2k3OVp3QQ?oc=5",
-          "published": "2026-12-04T05:56:51+00:00",
-          "source": "머니투데이",
-          "source_group": "머니투데이",
-          "first_seen_at": "2026-12-08T03:08:44+00:00"
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:50+00:00",
+      "checked_at": "2026-12-11T06:46:31+00:00",
       "news_status": "ok"
     },
     "041460": {
@@ -4002,7 +3923,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:51+00:00",
+      "checked_at": "2026-12-11T06:46:32+00:00",
       "news_status": "ok"
     },
     "368770": {
@@ -4023,7 +3944,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:52+00:00",
+      "checked_at": "2026-12-11T06:46:33+00:00",
       "news_status": "ok"
     },
     "294570": {
@@ -4044,7 +3965,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:52+00:00",
+      "checked_at": "2026-12-11T06:46:33+00:00",
       "news_status": "ok"
     },
     "115500": {
@@ -4065,19 +3986,27 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:53+00:00",
+      "checked_at": "2026-12-11T06:46:34+00:00",
       "news_status": "ok"
     },
     "000720": {
       "code": "000720",
       "name": "현대건설",
-      "news_score": 2,
+      "news_score": 3,
       "news_label": "형성중",
-      "news_count": 4,
+      "news_count": 5,
       "news_reasons": [
         "수주"
       ],
       "news": [
+        {
+          "title": "현대건설, 평택 반도체 벨트에 '힐스테이트 고덕엘리스트' 분양 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmejI2b0JBak12Snd5TDBLbFUtQm1kd0c5SzZaekt6RlNCamlxVU8tT0hId0pPeTRzZU1zSW9lQm9Sd0NoLW9Lb1RJc0VHU0hpQ3dhc0xQWE5BcmFUUWJENFdFc2lqa0RZa0HSAW9BVV95cUxPMVB4VHZqcWNEdnNPWEh4cUxHZDY4YlUySjV3WUJUWDFaUV9SVEI0YzZiYVBjV2o0UTJXNHg2Z1VMSmlPd1VmVndPMHY5QmwzNGpjbmdSNUNlYnpKVlhIeTl3LW9PSGxIQTk5UFNSejg?oc=5",
+          "published": "2026-12-11T06:27:57+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:34+00:00"
+        },
         {
           "title": "현대건설, '1.1조' 마천5구역 재개발 수주 - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MckUxb3RUXzMtUU1IcDlkS3I0YnhyRVVyX0tULUg2WHFMX0szSkl3SE1vUE5OZmY5Rk9MRHpRdzlTQnZQcTZ0cE1oWFhtUy1WSVdSUmJKeWpHUjQwTGdDUGtoUVMtcl81cGfSAW9BVV95cUxNOTdLVHpPd3VXX0R2WVdMbE55eXlHX2YySGdYa3hIUHp2aGNxd3ZmN3I3WWVkTjdZNlBCbVVnbGRBQXQ0dWljdVNhVnc2T2t4ZjVKWkt0SmpYcmE4MXhRX3Z6YWVNWEFObUEwVl8wVU0?oc=5",
@@ -4112,7 +4041,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:53+00:00",
+      "checked_at": "2026-12-11T06:46:34+00:00",
       "news_status": "ok"
     },
     "195870": {
@@ -4133,7 +4062,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:54+00:00",
+      "checked_at": "2026-12-11T06:46:35+00:00",
       "news_status": "ok"
     },
     "950140": {
@@ -4154,17 +4083,25 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:54+00:00",
+      "checked_at": "2026-12-11T06:46:35+00:00",
       "news_status": "ok"
     },
     "232830": {
       "code": "232830",
       "name": "아이티센피엔에스",
-      "news_score": 0,
+      "news_score": 1,
       "news_label": "약함",
-      "news_count": 1,
+      "news_count": 2,
       "news_reasons": [],
       "news": [
+        {
+          "title": "[더벨]아이티센피엔에스, AI·양자 시대 통합 보안 사업 강화 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFbHoyWkptdnBGUmpsS2tfVDVyN2R1aWNLZ3MxMGp4NlBELW9Hbk41bmlkMHlJNHhlTnNkTl9xQnRtaFBKdnZXTkJlTzJsYWZWSXJveEhZaXZ1WUs3ckVJTnFScERweHBs0gFuQVVfeXFMTVQwNkZKcXRBdW9SLUUzQTNqcFRFd1hCSF8wLXFSbGZWLUxDU3ZtOWZsdzVSVnRxMkI2MVFsU2MtbVQ3dmVNUjhtQWlSeUw5c3lpVkxpSDNkMmpCMzAzblZwMURrT3FUc19PdHRaTFE?oc=5",
+          "published": "2026-12-10T00:49:11+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:36+00:00"
+        },
         {
           "title": "[여의도 투자본부 2부] 우리로 vs 현대건설 vs 해성디에스 vs 아이티센피엔에스, 공략법은? - 머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TV2ZNSW4zVHh4VFFJTHR5Q3ZtWHg0LWFZeFVFSlhVb2hUX3VhTXA5Q3hQTzdFOEJ0TTZ3Zl9PU0FoUVNzZThERVVlRXluUWxYZUpkRG50MmVodnRlUkNxNVZiaE9rWGx50gFuQVVfeXFMTnA2MGUzM3NRaU9UVEhIVXFMVE1MdmlCdUt5Si1RWnJIbFI2SHUyQ3Z4RmY4cWZjVG5sR1NMYlpxSWR2RnRaV0h2czNiaUxEcS1aY2c4OXpOcEVBU29RN0xBRjRhUm04MjRybEVMOFE?oc=5",
@@ -4175,7 +4112,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:55+00:00",
+      "checked_at": "2026-12-11T06:46:36+00:00",
       "news_status": "ok"
     },
     "402030": {
@@ -4196,7 +4133,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:49+00:00",
+      "checked_at": "2026-12-11T06:46:30+00:00",
       "news_status": "ok"
     },
     "091580": {
@@ -4217,7 +4154,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:49+00:00",
+      "checked_at": "2026-12-11T06:46:30+00:00",
       "news_status": "ok"
     },
     "003550": {
@@ -4229,7 +4166,7 @@
       "news_reasons": [],
       "news": [],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:50+00:00",
+      "checked_at": "2026-12-11T06:46:31+00:00",
       "news_status": "no_articles"
     },
     "425420": {
@@ -4250,7 +4187,7 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:46+00:00",
+      "checked_at": "2026-12-11T06:46:27+00:00",
       "news_status": "ok"
     },
     "386380": {
@@ -4271,15 +4208,141 @@
         }
       ],
       "errors": [],
-      "checked_at": "2026-12-10T16:44:47+00:00",
+      "checked_at": "2026-12-11T06:46:28+00:00",
+      "news_status": "ok"
+    },
+    "086280": {
+      "code": "086280",
+      "name": "현대글로비스",
+      "news_score": 0,
+      "news_label": "약함",
+      "news_count": 1,
+      "news_reasons": [],
+      "news": [
+        {
+          "title": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03UFozenhIODFwRktNR0ZCUXNMN1lQdlQ2Ylk5UThnSFVWMlB6aHBEMUtBZktQSjhoRlBUOWd2ckk1ZjUzQ1ZYMUlSc2pxSHJTNGo4OTlhX185MXBxTC1kSFFKYXViVGJS0gFuQVVfeXFMUFZQY2lOUzc3RVlkZWZsMFFpTUtzSG9EalE3SVRNNS12YkM0ZU5pNi02WkJqMXZsSzEyMm91NW9MdThYdDJWX3VZbk0xRkkxWmo1RkVHMGJxTnVBTDdYcnFaYUVrWEwtMkctTUgxLVE?oc=5",
+          "published": "2026-12-10T22:09:20+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:24+00:00"
+        }
+      ],
+      "errors": [],
+      "checked_at": "2026-12-11T06:46:24+00:00",
+      "news_status": "ok"
+    },
+    "049070": {
+      "code": "049070",
+      "name": "인탑스",
+      "news_score": 0,
+      "news_label": "약함",
+      "news_count": 1,
+      "news_reasons": [],
+      "news": [
+        {
+          "title": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03UFozenhIODFwRktNR0ZCUXNMN1lQdlQ2Ylk5UThnSFVWMlB6aHBEMUtBZktQSjhoRlBUOWd2ckk1ZjUzQ1ZYMUlSc2pxSHJTNGo4OTlhX185MXBxTC1kSFFKYXViVGJS0gFuQVVfeXFMUFZQY2lOUzc3RVlkZWZsMFFpTUtzSG9EalE3SVRNNS12YkM0ZU5pNi02WkJqMXZsSzEyMm91NW9MdThYdDJWX3VZbk0xRkkxWmo1RkVHMGJxTnVBTDdYcnFaYUVrWEwtMkctTUgxLVE?oc=5",
+          "published": "2026-12-10T22:09:20+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:24+00:00"
+        }
+      ],
+      "errors": [],
+      "checked_at": "2026-12-11T06:46:24+00:00",
+      "news_status": "ok"
+    },
+    "458870": {
+      "code": "458870",
+      "name": "씨어스",
+      "news_score": 2,
+      "news_label": "형성중",
+      "news_count": 5,
+      "news_reasons": [
+        "허가"
+      ],
+      "news": [
+        {
+          "title": "[더벨]씨어스, 의료 AI '성과 보상' 전환에 수가·임상 근거로 대응 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RTnIzM3JBUzBWSkR3VWR6N1VpeWVGaXUxajRrcjdyYk92R3BQUkY3d0h2NjNBTGZiVHM1OXVsbG1GdGhnRnBnVXJaLUVWbDVFT2EwYlRDRElyVG9pVUJlUnF3Ymx1SnpU0gFuQVVfeXFMUElrckwxLVVWSXFCZURRZ2VaQ0E4dHNNUllQd0hReTlLcDY0WE9sUmhBeW9xN0hSY3dPOWJ3WW04Mm9KdEdYUEZBdHpJdEZUQ0xsWGFnWjQyaURrcTZDc05mQy13VThiSWxmS3M4SGc?oc=5",
+          "published": "2026-12-11T05:51:24+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:25+00:00"
+        },
+        {
+          "title": "[여의도 투자본부 1부] '씨어스, 에스투더블유' 명예의 전당 갈 종목은? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zQXpULUphSjJhbWQ3QkNMbnhWMGwxMmVBS3p2THhFcmpSYW9wMm15N2dKcGxfcFE0YV9ld2hNNTNONkl3b01Ea3MzWFlEVFVPcDJ3Y09MNmFXVmtJODJpZGx0MU95N3Fh0gFuQVVfeXFMT3E4UWdsNFdDX3BFT1pTVloyVWNkZEFXRHBkdGNrRUlIemFua3FEYWlsUGo2bXBDbHZyS1UxQzNtbG94aWRmQWd5MUFMc0ZPdE41dVM2ZmgxMmlFNnZESENoMjU5RVJRZFZTUXl0ZHc?oc=5",
+          "published": "2026-12-10T22:08:44+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:25+00:00"
+        },
+        {
+          "title": "씨어스, 외부 AI 의료기기와 협업 확대…\"사업영역 확장+매출 성장\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xUWEzSWtwUmlqNWNwVDhpazJReVNpTVZNNDZ0MDVCcU9waXNhM3FBX0tFdVhxUXd0SWNuemFrcS1DbFlGVDVPM3haUURlRXkyM1kwOWd1enc2ZDEzeDZkLXVzVUpnbFFSZWfSAW9BVV95cUxPLS1PUXh3ajJqNmNwWDZGLTVJS0k4UExVSDMwZ3JPSjBSTFFIekhGZDd3NDBsZEJaS1N4TG9jVG5mWXJNR0ZUMFkzU3BrS2hndldoeUZEYzlEb1ZLOW1OTnIxOWRweG4xVHBqY1l4Tzg?oc=5",
+          "published": "2026-12-10T00:23:41+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:25+00:00"
+        },
+        {
+          "title": "씨어스, '모비케어' 美·캐나다 이어 호주 허가…해외 상용화 \"속도\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQjY3MkxoQlpZSG9FZkhxaFlvUk5rZWs2VDU4T0U3dDFnLU83cXJ5RTZTWnBsTEI3NDh2Z0JxWmd2UEpGRzF2YkxGaElFQkl1Z2lLanN3ZHRTaURtQkl6SjZIZkdxamk5YkHSAW9BVV95cUxOM2dFS1JiTEszV2k3eXBiZVF4WXktQk9reXhEZlNzOVZlamtxOHNwZzI0NGtJbkxTbUI5OTdjaWxuaGgwY001RFdWb3haUU56aVFfdkVvVk5UcFBZT2JMS1ltZVZiZG1Hb3U0ZXB4eVU?oc=5",
+          "published": "2026-12-08T00:56:56+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:25+00:00"
+        },
+        {
+          "title": "씨어스, 의료 AI 에이전트 개발 추진…\"병원 AI 플랫폼 사업 확장\" - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nTEI2YWFEWG5MS0ZtbDd0ajBLSkl4VVRubmxITlFFV01HMlo4OHhvcEd2S2JLMlpEY3g3Vmw5czQ4Z3dDRXoyQkh6ZlNXazl2VS0tdlRvNXg3ZHgwMHNtVGJLWDY4YXA2VFHSAW9BVV95cUxQSXg5ZXBfckRmVWdhbno5bkRIN3UxanRBX0hWNFg1Nlh3UHVVeGN5RHZfNk94bjkzOVZwN3lTTnpCb3Rla2pnbTZOa01TS3RweGI5Y19UMzJwQVU3bS13bU1jQkhNeXVXT0I5b2MySHM?oc=5",
+          "published": "2026-12-07T01:48:28+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:25+00:00"
+        }
+      ],
+      "errors": [],
+      "checked_at": "2026-12-11T06:46:25+00:00",
+      "news_status": "ok"
+    },
+    "399720": {
+      "code": "399720",
+      "name": "가온칩스",
+      "news_score": 1,
+      "news_label": "약함",
+      "news_count": 2,
+      "news_reasons": [],
+      "news": [
+        {
+          "title": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03UFozenhIODFwRktNR0ZCUXNMN1lQdlQ2Ylk5UThnSFVWMlB6aHBEMUtBZktQSjhoRlBUOWd2ckk1ZjUzQ1ZYMUlSc2pxSHJTNGo4OTlhX185MXBxTC1kSFFKYXViVGJS0gFuQVVfeXFMUFZQY2lOUzc3RVlkZWZsMFFpTUtzSG9EalE3SVRNNS12YkM0ZU5pNi02WkJqMXZsSzEyMm91NW9MdThYdDJWX3VZbk0xRkkxWmo1RkVHMGJxTnVBTDdYcnFaYUVrWEwtMkctTUgxLVE?oc=5",
+          "published": "2026-12-10T22:09:20+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:25+00:00"
+        },
+        {
+          "title": "KAI, 수퍼게이트·가온칩스와 방산 AI 반도체 개발 MOU 체결 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LM3diZTNOSE55bkxXMktTTmxHZXZOS3lDQVhqckdZVWF2eVdWOVNMUUpqeUFFcnBudmp4Y3BhZzdraTA0bmZ0RGxVbEF2NW8tYzhrUHdRTmUyUnY3clo4SjBYMWdYSW9iUWJjWNIBckFVX3lxTFBZT0o0cm4tMG93eGhkQVN0MFBldVdQdlp0eTFDZS10SW1hSm9uOHpWNWFDc29OdVVEaEdCaHNhd1hKOEJHOUFGWk1IMkU4SGc0dnY5ODNwcTBqZVFGVEF5Q0ZhRklrTTVkT05fSXo2ZTIxdw?oc=5",
+          "published": "2026-12-10T02:20:45+00:00",
+          "source": "머니투데이",
+          "source_group": "머니투데이",
+          "first_seen_at": "2026-12-11T06:46:25+00:00"
+        }
+      ],
+      "errors": [],
+      "checked_at": "2026-12-11T06:46:25+00:00",
       "news_status": "ok"
     }
   },
   "input_generated_at": "2026-10-07T09:24:44+09:00",
   "matching_revision": "company-boundary-v2",
   "collection_status": "ok",
-  "successful_queries": 232,
-  "attempted_queries": 232,
+  "successful_queries": 240,
+  "attempted_queries": 240,
   "themes": [
     {
       "id": "gold",
@@ -7403,8 +7466,8 @@
     }
   ],
   "theme_method": "최근 7일 기사·공시 제목 기반. 기업 업종 및 직접 수혜 확정 아님.",
-  "watch_checked_at": "2026-12-10T16:45:23+00:00",
+  "watch_checked_at": "2026-12-11T06:47:03+00:00",
   "manual_updated_at": null,
   "manual_updated_codes": [],
-  "watch_generated_at": "2026-12-10T16:45:23+00:00"
+  "watch_generated_at": "2026-12-11T06:47:03+00:00"
 }

@@ -5,12 +5,104 @@
     "part1": "https://www.mtn.co.kr/program/588/replay",
     "part2": "https://www.mtn.co.kr/program/589/replay"
   },
-  "generated_at": "2026-12-10T04:27:53+00:00",
+  "generated_at": "2026-12-11T06:45:22+00:00",
   "collection_status": "partial",
   "errors": [
     "6천선 향해가는 코스피...업종 순환매 적극 활용? 2026-12-04: 종목코드 확인 불가"
   ],
   "stocks": [
+    {
+      "code": "488280",
+      "name": "에스투더블유",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "mentions": 2,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121e60-a259-1e28-81a2-5b65f5cc0058",
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121fe6-a25e-1865-81a2-6063def2003d"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '씨어스, 에스투더블유' 명예의 전당 갈 종목은? 2026-12-10",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121fe6-a25e-1865-81a2-6063def2003d"
+    },
+    {
+      "code": "203650",
+      "name": "드림시큐리티",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-10",
+      "mentions": 2,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6120a7f-a22b-1bf8-81a2-2d8260b50012",
+        "2부|https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? 2026-12-10",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+    },
+    {
+      "code": "086280",
+      "name": "현대글로비스",
+      "market": "코스피",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? 2026-12-10",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+    },
+    {
+      "code": "049070",
+      "name": "인탑스",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? 2026-12-10",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+    },
+    {
+      "code": "458870",
+      "name": "씨어스",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121fe6-a25e-1865-81a2-6063def2003d"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '씨어스, 에스투더블유' 명예의 전당 갈 종목은? 2026-12-10",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121fe6-a25e-1865-81a2-6063def2003d"
+    },
+    {
+      "code": "399720",
+      "name": "가온칩스",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? 2026-12-10",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
+    },
     {
       "code": "007810",
       "name": "코리아써키트",
@@ -72,21 +164,6 @@
       "latest_part": "2부",
       "latest_episode": "[여의도 투자본부 2부] 코리아써키트 vs 스카이랩스 vs 나무가 vs 티에프이, 공략법은? 2026-12-09",
       "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121e60-a259-1e28-81a2-5b6fcba70059"
-    },
-    {
-      "code": "488280",
-      "name": "에스투더블유",
-      "market": "코스닥",
-      "theme": "robot",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "mentions": 1,
-      "episodes": [
-        "1부|https://www.mtn.co.kr/program/588/replay/c6121e60-a259-1e28-81a2-5b65f5cc0058"
-      ],
-      "latest_part": "1부",
-      "latest_episode": "[여의도 투자본부 1부] '현대약품, 에스투더블유' 명예의 전당 갈 종목 2026-12-09",
-      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121e60-a259-1e28-81a2-5b65f5cc0058"
     },
     {
       "code": "386380",
@@ -632,21 +709,6 @@
       "latest_part": "2부",
       "latest_episode": "[여의도 투자본부 2부] 엘리스 vs 케이엠더블유 vs 루닛 vs 대주전자재료, 공략법은? 2026-11-30",
       "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121cab-a22b-1a14-81a2-2d82f5a30010"
-    },
-    {
-      "code": "203650",
-      "name": "드림시큐리티",
-      "market": "코스닥",
-      "theme": "robot",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "mentions": 1,
-      "episodes": [
-        "1부|https://www.mtn.co.kr/program/588/replay/c6120a7f-a22b-1bf8-81a2-2d8260b50012"
-      ],
-      "latest_part": "1부",
-      "latest_episode": "[여의도 투자본부 1부] '필옵틱스, 드림시큐리티' 명예의 전당 갈 종목은? 2026-11-30",
-      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6120a7f-a22b-1bf8-81a2-2d8260b50012"
     },
     {
       "code": "397030",
