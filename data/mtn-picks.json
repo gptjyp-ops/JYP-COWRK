@@ -5,10 +5,102 @@
     "part1": "https://www.mtn.co.kr/program/588/replay",
     "part2": "https://www.mtn.co.kr/program/589/replay"
   },
-  "generated_at": "2026-12-16T21:53:27+00:00",
+  "generated_at": "2026-12-17T18:35:08+00:00",
   "collection_status": "ok",
   "errors": [],
   "stocks": [
+    {
+      "code": "0162D0",
+      "name": "동원파츠",
+      "market": "코스닥",
+      "theme": "bio",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "mentions": 2,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6120f74-a278-1e4c-81a2-7efd44b9011c",
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 우리넷 vs 동원파츠 vs 가온칩스 vs 티엘비, 공략법은? 2026-12-17",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+    },
+    {
+      "code": "399720",
+      "name": "가온칩스",
+      "market": "코스닥",
+      "theme": "semiconductor",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-17",
+      "mentions": 2,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035",
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 우리넷 vs 동원파츠 vs 가온칩스 vs 티엘비, 공략법은? 2026-12-17",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+    },
+    {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "코스닥",
+      "theme": "bio",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 우리넷 vs 동원파츠 vs 가온칩스 vs 티엘비, 공략법은? 2026-12-17",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+    },
+    {
+      "code": "115440",
+      "name": "우리넷",
+      "market": "코스닥",
+      "theme": "bio",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "mentions": 1,
+      "episodes": [
+        "2부|https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+      ],
+      "latest_part": "2부",
+      "latest_episode": "[여의도 투자본부 2부] 우리넷 vs 동원파츠 vs 가온칩스 vs 티엘비, 공략법은? 2026-12-17",
+      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6121b46-a283-1412-81a2-8442eca7000b"
+    },
+    {
+      "code": "295310",
+      "name": "에이치브이엠",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121b46-a283-1412-81a2-84428702000a"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '에이치브이엠, SV인베스트먼트' 명예의 전당 갈 종목은? 2026-12-17",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121b46-a283-1412-81a2-84428702000a"
+    },
+    {
+      "code": "289080",
+      "name": "SV인베스트먼트",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6121b46-a283-1412-81a2-84428702000a"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '에이치브이엠, SV인베스트먼트' 명예의 전당 갈 종목은? 2026-12-17",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121b46-a283-1412-81a2-84428702000a"
+    },
     {
       "code": "0158S0",
       "name": "엘리스",
@@ -42,6 +134,21 @@
       "latest_url": "https://www.mtn.co.kr/program/589/replay/c6120f74-a278-1e4c-81a2-7efd44b9011c"
     },
     {
+      "code": "112040",
+      "name": "위메이드",
+      "market": "코스닥",
+      "theme": "robot",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "mentions": 1,
+      "episodes": [
+        "1부|https://www.mtn.co.kr/program/588/replay/c6120d53-a278-1c70-81a2-7efbec15010b"
+      ],
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '미래에셋벤처투자, 위메이드' 명예의 전당 갈 종목은? 2026-12-16",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6120d53-a278-1c70-81a2-7efbec15010b"
+    },
+    {
       "code": "005935",
       "name": "삼성전자우",
       "market": "코스피",
@@ -57,19 +164,19 @@
       "latest_url": "https://www.mtn.co.kr/program/589/replay/c6120f74-a278-1e4c-81a2-7efd44b9011c"
     },
     {
-      "code": "0162D0",
-      "name": "동원파츠",
+      "code": "100790",
+      "name": "미래에셋벤처투자",
       "market": "코스닥",
-      "theme": "bio",
+      "theme": "robot",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "mentions": 1,
       "episodes": [
-        "2부|https://www.mtn.co.kr/program/589/replay/c6120f74-a278-1e4c-81a2-7efd44b9011c"
+        "1부|https://www.mtn.co.kr/program/588/replay/c6120d53-a278-1c70-81a2-7efbec15010b"
       ],
-      "latest_part": "2부",
-      "latest_episode": "[여의도 투자본부 2부] 엘리스 vs 디앤디파마텍 vs 삼성전자우 vs 동원파츠, 공략법은? 2026-12-16",
-      "latest_url": "https://www.mtn.co.kr/program/589/replay/c6120f74-a278-1e4c-81a2-7efd44b9011c"
+      "latest_part": "1부",
+      "latest_episode": "[여의도 투자본부 1부] '미래에셋벤처투자, 위메이드' 명예의 전당 갈 종목은? 2026-12-16",
+      "latest_url": "https://www.mtn.co.kr/program/588/replay/c6120d53-a278-1c70-81a2-7efbec15010b"
     },
     {
       "code": "328130",
@@ -394,21 +501,6 @@
       "latest_part": "1부",
       "latest_episode": "[여의도 투자본부 1부] '씨어스, 에스투더블유' 명예의 전당 갈 종목은? 2026-12-10",
       "latest_url": "https://www.mtn.co.kr/program/588/replay/c6121fe6-a25e-1865-81a2-6063def2003d"
-    },
-    {
-      "code": "399720",
-      "name": "가온칩스",
-      "market": "코스닥",
-      "theme": "semiconductor",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "mentions": 1,
-      "episodes": [
-        "2부|https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
-      ],
-      "latest_part": "2부",
-      "latest_episode": "[여의도 투자본부 2부] 드림시큐리티 vs 인탑스 vs 현대글로비스 vs 가온칩스, 공략법은? 2026-12-10",
-      "latest_url": "https://www.mtn.co.kr/program/589/replay/c612214e-a25e-1a34-81a2-606637450035"
     },
     {
       "code": "007810",
