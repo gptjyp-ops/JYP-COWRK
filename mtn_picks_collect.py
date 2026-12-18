@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+import html as html_lib
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
@@ -109,6 +110,87 @@ def page_plain_text(page_html: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text)).strip()
 
 
+def extract_article_text(page_html: str) -> str:
+    """Return a compact article/body candidate without navigation or ad markup."""
+    # JSON-LD articleBody is the cleanest source when available.
+    for pattern in (
+        r'"articleBody"\s*:\s*"((?:\\.|[^"\\])*)"',
+        r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:description|description)["\']',
+    ):
+        match = re.search(pattern, page_html, re.I | re.S)
+        if not match:
+            continue
+        value = match.group(1)
+        try:
+            if "articleBody" in pattern:
+                value = bytes(value, "utf-8").decode("unicode_escape")
+        except Exception:
+            pass
+        value = html_lib.unescape(value)
+        value = re.sub(r"\\[nrt]", " ", value)
+        value = re.sub(r"\s+", " ", value).strip()
+        if len(value) >= 80:
+            return value
+
+    # Fallback: strip scripts/styles/tags and common MTN navigation/ad fragments.
+    text = page_plain_text(page_html)
+    noise = (
+        "로그인", "회원가입", "전체메뉴", "편성표", "다시보기", "광고문의", "제보", "이용약관",
+        "개인정보처리방침", "저작권", "무단전재", "재배포", "머니투데이방송", "MTN",
+        "관련기사", "많이 본 뉴스", "실시간 뉴스", "추천뉴스", "Copyright",
+    )
+    parts = re.split(r"(?<=[.!?。]|다\.)\s+", text)
+    kept = []
+    for part in parts:
+        p = re.sub(r"\s+", " ", part).strip()
+        if len(p) < 25 or any(word in p for word in noise):
+            continue
+        kept.append(p)
+    return " ".join(kept)
+
+
+def stock_summary(article_text: str, stock_name: str, title: str, limit: int = 620) -> str:
+    """Build a short source-grounded, ad-free excerpt for one stock."""
+    text = re.sub(r"\s+", " ", article_text or "").strip()
+    if not text:
+        return re.sub(r"\s+20\d{2}-\d{2}-\d{2}\s*$", "", title).strip()
+
+    sentences = re.split(r"(?<=[.!?。]|다\.)\s+", text)
+    sentences = [re.sub(r"\s+", " ", x).strip() for x in sentences if len(x.strip()) >= 20]
+    chosen = []
+    seen = set()
+
+    # Prefer sentences that directly mention the stock.
+    for sentence in sentences:
+        if stock_name in sentence and sentence not in seen:
+            chosen.append(sentence)
+            seen.add(sentence)
+        if len(chosen) >= 3:
+            break
+
+    # Add nearby/fallback factual sentences if direct mentions are sparse.
+    if len(chosen) < 3:
+        keywords = ("실적", "수주", "매출", "영업이익", "목표가", "전망", "로봇", "반도체", "바이오",
+                    "화장품", "자동차", "방산", "전력", "배터리", "AI", "기관", "외국인", "상승", "하락")
+        for sentence in sentences:
+            if sentence in seen:
+                continue
+            if any(k in sentence for k in keywords):
+                chosen.append(sentence)
+                seen.add(sentence)
+            if len(chosen) >= 4:
+                break
+
+    if not chosen:
+        chosen = sentences[:3]
+
+    summary = " ".join(chosen)
+    if len(summary) > limit:
+        summary = summary[:limit].rsplit(" ", 1)[0].rstrip(" ,.;") + "…"
+    return summary
+
+
 def infer_theme(text: str) -> str:
     for theme, pattern in THEME_RULES:
         if pattern.search(text):
@@ -181,7 +263,7 @@ def collect_episodes() -> list[dict]:
             try:
                 detail_html = fetch_text(url)
                 date = published_date(detail_html)
-                detail_text = page_plain_text(detail_html)
+                detail_text = extract_article_text(detail_html)
             except Exception:
                 date = None
                 detail_text = title
@@ -252,6 +334,11 @@ def main():
                 row["latest_part"] = episode["part"]
                 row["latest_episode"] = episode["title"]
                 row["latest_url"] = episode["url"]
+                row["latest_summary"] = stock_summary(
+                    episode.get("context") or "",
+                    row["name"],
+                    episode["title"],
+                )
             by_code[code] = row
             by_name[row["name"]] = code
 
