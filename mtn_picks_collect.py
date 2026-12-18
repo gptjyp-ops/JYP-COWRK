@@ -124,7 +124,7 @@ def extract_article_text(page_html: str) -> str:
         value = match.group(1)
         try:
             if "articleBody" in pattern:
-                value = bytes(value, "utf-8").decode("unicode_escape")
+                value = json.loads('"' + value + '"')
         except Exception:
             pass
         value = html_lib.unescape(value)
