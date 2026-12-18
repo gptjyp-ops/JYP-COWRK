@@ -136,10 +136,13 @@ def one_stock_naver(item: dict) -> dict:
 
 def one_stock(item: dict) -> dict:
     code = str(item["code"])
+    # 한국 장 종가와 당일 일봉은 네이버 공개 일봉을 우선 사용합니다.
+    # Yahoo는 일부 종목에서 장 마감 후에도 하루 늦게 반영되는 경우가 있어 fallback으로만 둡니다.
     try:
-        symbol, frame = fetch_symbol(code)
-    except Exception:
         return one_stock_naver(item)
+    except Exception:
+        pass
+    symbol, frame = fetch_symbol(code)
     frame = frame.tail(70)
     close = frame["Close"].astype(float)
     open_s = frame["Open"].astype(float)
@@ -216,8 +219,8 @@ def main():
     payload = {
         "generated_at": datetime.now(KST).isoformat(timespec="seconds"),
         "version": "stock-miner-watch-market-v1",
-        "source": "Yahoo Finance + 네이버 증권 fallback",
-        "note": "관심종목 가격·OHLC·일봉 차트 보조 데이터. Yahoo 미지원 종목은 네이버 공개 일봉으로 대체. 키움 수급·발굴 데이터와 별도.",
+        "source": "네이버 증권 공개 일봉 + Yahoo Finance fallback",
+        "note": "관심종목 가격·OHLC·일봉 차트 보조 데이터. 한국 장 종가는 네이버 공개 일봉을 우선 사용하고 실패 시 Yahoo Finance로 대체. 키움 수급·발굴 데이터와 별도.",
         "count": len(stocks),
         "watch_count": len(watch),
         "errors": errors,
