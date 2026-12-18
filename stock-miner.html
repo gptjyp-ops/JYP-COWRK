@@ -725,7 +725,7 @@ th{font-weight:700!important}
 }
 #newsFirst .nfFlow{
   display:grid;
-  grid-template-columns:1fr 1fr;
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:8px;
   margin:14px 0 13px;
 }
@@ -1478,7 +1478,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
  if(legacy)legacy.hidden=true;
 
  const get=async p=>{try{const r=await fetch('data/'+p+'?t='+Date.now(),{cache:'no-store'});return r.ok?await r.json():{}}catch{return {}}};
- let w={},n={},f={},biz={},mtn={};
+ let w={},n={},f={},biz={},mtn={},marketMeta={};
  let list=[],mtnByCode={},fixedCodes=new Set(),activeScope='saved',searchQuery='';
 
  const themeDefs=[
@@ -1588,6 +1588,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
   el('nfStatusBar').innerHTML=
    '<span class="nfStatusItem"><b>관심종목 뉴스</b> '+shortDate(newsAt)+' <span class="nfState '+ns.cls+'">'+ns.label+'</span></span>'+
    '<span class="nfStatusItem"><b>관심종목 수급</b> '+shortDate(flowAt)+' <span class="nfState '+fs.cls+'">'+fs.label+'</span></span>'+
+   '<span class="nfStatusItem"><b>종가 파일</b> '+shortDate(marketMeta.generated_at)+' <span class="nfState '+freshness(marketMeta.generated_at).cls+'">'+freshness(marketMeta.generated_at).label+'</span></span>'+
    (manualCodes.length?'<span class="nfStatusItem"><b>개별 보정</b> '+shortDate(manualAt)+' <span class="nfState '+manualState.cls+'">'+manualState.label+'</span> · '+escapeHtml(manualNames.join(' / '))+'</span>':'')+
    '<span class="nfStatusItem"><b>모니터링</b> '+list.length+'개</span>'+
    '<span class="nfStatusItem"><b>MTN PICK</b> '+Object.keys(mtnByCode).length+'개</span>';
@@ -1598,7 +1599,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
    :'';
  }
  function cardHtml(stock){
-  const code=String(stock.code),flow=f.stocks?.[code],articles=stockNews(stock),isMtnView=activeScope==='mtn';
+  const code=String(stock.code),flow=f.stocks?.[code],market=marketMeta.stocks?.[code],articles=stockNews(stock),isMtnView=activeScope==='mtn';
   const first=articles.slice(0,3),rest=articles.slice(3,8);
   const renderNewsItem=a=>isMtnView
    ?'<span class="nfNewsText">'+escapeHtml(a.title||'제목 없음')+'</span><small>'+escapeHtml((a.source||'')+' '+(a.published||''))+'</small>'
@@ -1615,7 +1616,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
   const mtnSummary=mp&&isMtnView?'<div class="nfMtnSummary"><b>광고 없는 핵심 내용</b>'+escapeHtml(mp.latest_summary||'핵심 내용 수집 대기')+'</div>':'';
   const links=isMtnView?'':'<div class="nfLinks"><a href="https://finance.naver.com/item/frgn.naver?code='+encodeURIComponent(code)+'" target="_blank" rel="noopener noreferrer">수급 원문</a><a href="https://news.google.com/search?q='+encodeURIComponent(stock.name)+'&hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener noreferrer">최신 뉴스 검색</a><a href="https://dart.fss.or.kr/" target="_blank" rel="noopener noreferrer">DART 공시</a></div>';
   return '<article class="nfCard"><div class="nfCardHead"><div><h3>'+escapeHtml(stock.name)+'</h3><span class="nfCode">'+escapeHtml(code)+'</span>'+mtnBadge+'</div>'+deleteButton+'</div>'+episode+mtnSummary+spacexInfo+
-   '<div class="nfFlow"><div class="nfMetric"><small>외국인 5일</small><b class="'+flowClass(flow?.foreign5)+'">'+fmt(flow?.foreign5)+'</b></div><div class="nfMetric"><small>기관 5일</small><b class="'+flowClass(flow?.inst5)+'">'+fmt(flow?.inst5)+'</b></div></div>'+
+   '<div class="nfFlow"><div class="nfMetric"><small>최근 종가 '+escapeHtml(market?.quote_date?String(market.quote_date).replace(/^(\\d{4})(\\d{2})(\\d{2})$/,'$1.$2.$3'):'미수집')+'</small><b>'+((market&&Number.isFinite(Number(market.close)))?Number(market.close).toLocaleString('ko-KR')+'원':'미수집')+'</b></div><div class="nfMetric"><small>외국인 5일</small><b class="'+flowClass(flow?.foreign5)+'">'+fmt(flow?.foreign5)+'</b></div><div class="nfMetric"><small>기관 5일</small><b class="'+flowClass(flow?.inst5)+'">'+fmt(flow?.inst5)+'</b></div></div>'+
    '<div class="nfNewsTitle">저장된 최신 뉴스</div><div class="nfNews">'+newsHtml+'</div>'+more+links+'</article>';
  }
  function escapeHtml(value){
@@ -1664,7 +1665,7 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
   document.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=()=>document.getElementById('nf-theme-'+btn.dataset.jump)?.scrollIntoView({behavior:'smooth',block:'start'}));
  }
  async function load(){
-  [w,n,f,biz,mtn]=await Promise.all(['stock-miner-watchlist.json','news-momentum.json','watch-investor-flow.json','stock-miner-business.json','mtn-picks.json'].map(get));
+  [w,n,f,biz,mtn,marketMeta]=await Promise.all(['stock-miner-watchlist.json','news-momentum.json','watch-investor-flow.json','stock-miner-business.json','mtn-picks.json','stock-miner-watch-market.json'].map(get));
   mtnByCode=Object.fromEntries((mtn.stocks||[]).map(x=>[String(x.code),x]));
   fixedCodes=new Set((w.stocks||[]).map(x=>String(x.code)));
   const custom=savedCustomList();
