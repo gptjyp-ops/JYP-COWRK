@@ -898,6 +898,19 @@ th{font-weight:700!important}
   border-radius:12px;
   color:#667085;
 }
+
+#newsFirst .nfNewsText{
+  display:block;
+  padding:8px 0;
+  color:#344054;
+  font-size:14px;
+  line-height:1.5;
+  font-weight:650;
+  overflow-wrap:anywhere;
+  border-top:1px solid #f2f4f7;
+}
+#newsFirst .nfNewsText:first-child{border-top:0}
+#newsFirst .nfMtnEpisode b{display:block;margin-bottom:3px;color:#9a3412;font-size:11px}
 </style></head>
 <body><canvas id="matrixRain" aria-hidden="true"></canvas><div class="wrap">
 <div class="top"><div><div class="matrixEyebrow">KOREA MARKET DASHBOARD</div><h1>Stock Miner<span class="matrixEdition">PERSONAL MARKET WORKSPACE</span></h1><p>관심종목 · 수급 · 뉴스 · 공시 · 발굴 후보를 한 화면에서 확인합니다.</p><div class="status" id="updated">데이터 불러오는 중...</div></div><div class="controls"><input id="q" placeholder="종목명 또는 코드 검색"><select id="grade"><option value="all">전체 점수</option><option value="80">기존 종합 80점 이상</option><option value="70">기존 종합 70점 이상</option></select><button class="primary" id="reloadBtn">지금 새로고침</button><span class="autoRefreshPill" title="페이지를 열어 둔 동안 데이터 파일을 자동으로 다시 확인합니다.">자동 갱신 5분</span><button class="install" id="installBtn">앱으로 설치</button><button type="button" class="matrixToggle" id="matrixToggle" aria-pressed="false" aria-controls="matrixRain">코드 효과 끄기</button></div></div>
@@ -1567,20 +1580,24 @@ if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serv
    :'';
  }
  function cardHtml(stock){
-  const code=String(stock.code),flow=f.stocks?.[code],articles=stockNews(stock);
+  const code=String(stock.code),flow=f.stocks?.[code],articles=stockNews(stock),isMtnView=activeScope==='mtn';
   const first=articles.slice(0,3),rest=articles.slice(3,8);
-  const newsHtml=first.length?first.map(a=>'<a href="'+safeUrl(a.link)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(a.title||'제목 없음')+'</a><small>'+escapeHtml((a.source||'')+' '+(a.published||''))+'</small>').join(''):'<div class="nfEmpty">저장된 기사 없음 또는 미수집</div>';
-  const more=rest.length?'<details><summary>뉴스 '+rest.length+'건 더 보기</summary><div class="nfNews">'+rest.map(a=>'<a href="'+safeUrl(a.link)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(a.title||'제목 없음')+'</a><small>'+escapeHtml((a.source||'')+' '+(a.published||''))+'</small>').join('')+'</div></details>':'';
+  const renderNewsItem=a=>isMtnView
+   ?'<span class="nfNewsText">'+escapeHtml(a.title||'제목 없음')+'</span><small>'+escapeHtml((a.source||'')+' '+(a.published||''))+'</small>'
+   :'<a href="'+safeUrl(a.link)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(a.title||'제목 없음')+'</a><small>'+escapeHtml((a.source||'')+' '+(a.published||''))+'</small>';
+  const newsHtml=first.length?first.map(renderNewsItem).join(''):'<div class="nfEmpty">저장된 기사 없음 또는 미수집</div>';
+  const more=rest.length?'<details><summary>뉴스 '+rest.length+'건 더 보기</summary><div class="nfNews">'+rest.map(renderNewsItem).join('')+'</div></details>':'';
   const mp=mtnByCode[code];
   const mtnBadge=mp?'<span class="nfMtnBadge"><b>MTN PICK</b> '+escapeHtml(mp.latest_part||'')+' · '+escapeHtml(mp.last_seen||'날짜 미확인')+' · '+Number(mp.mentions||1)+'회</span>':'';
   const canDelete=!fixedCodes.has(code)&&!mp;
   const deleteButton=canDelete?'<button class="nfDelete" type="button" data-delete="'+escapeHtml(code)+'">삭제</button>':'';
   const spacexInfo=stock.theme==='spacex'?'<div class="nfMtnEpisode"><b>'+escapeHtml(stock.spacex_stage||'관련 후보')+'</b> · '+escapeHtml(stock.spacex_product||'')+'</div>':'';
-  const episode=mp?'<div class="nfMtnEpisode">'+escapeHtml(mp.latest_episode||'여의도 투자본부 PICK')+(mp.latest_url?' · <a href="'+safeUrl(mp.latest_url)+'" target="_blank" rel="noopener noreferrer">방송 보기</a>':'')+'</div>':'';
+  const cleanEpisode=mp?String(mp.latest_episode||'여의도 투자본부 PICK').replace(/^\[여의도 투자본부 [12]부\]\s*/,'').replace(/\s+20\d{2}-\d{2}-\d{2}\s*$/,''):'';  
+  const episode=mp?'<div class="nfMtnEpisode"><b>방송 내용</b>'+escapeHtml(cleanEpisode)+'</div>':'';
+  const links=isMtnView?'':'<div class="nfLinks"><a href="https://finance.naver.com/item/frgn.naver?code='+encodeURIComponent(code)+'" target="_blank" rel="noopener noreferrer">수급 원문</a><a href="https://news.google.com/search?q='+encodeURIComponent(stock.name)+'&hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener noreferrer">최신 뉴스 검색</a><a href="https://dart.fss.or.kr/" target="_blank" rel="noopener noreferrer">DART 공시</a></div>';
   return '<article class="nfCard"><div class="nfCardHead"><div><h3>'+escapeHtml(stock.name)+'</h3><span class="nfCode">'+escapeHtml(code)+'</span>'+mtnBadge+'</div>'+deleteButton+'</div>'+episode+spacexInfo+
    '<div class="nfFlow"><div class="nfMetric"><small>외국인 5일</small><b class="'+flowClass(flow?.foreign5)+'">'+fmt(flow?.foreign5)+'</b></div><div class="nfMetric"><small>기관 5일</small><b class="'+flowClass(flow?.inst5)+'">'+fmt(flow?.inst5)+'</b></div></div>'+
-   '<div class="nfNewsTitle">저장된 최신 뉴스</div><div class="nfNews">'+newsHtml+'</div>'+more+
-   '<div class="nfLinks"><a href="https://finance.naver.com/item/frgn.naver?code='+encodeURIComponent(code)+'" target="_blank" rel="noopener noreferrer">수급 원문</a><a href="https://news.google.com/search?q='+encodeURIComponent(stock.name)+'&hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener noreferrer">최신 뉴스 검색</a><a href="https://dart.fss.or.kr/" target="_blank" rel="noopener noreferrer">DART 공시</a></div></article>';
+   '<div class="nfNewsTitle">저장된 최신 뉴스</div><div class="nfNews">'+newsHtml+'</div>'+more+links+'</article>';
  }
  function escapeHtml(value){
   return String(value??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
