@@ -1,49 +1,49 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-19T18:23:28.605491+00:00",
-  "updated_kst": "2026년 12월 20일 03:23",
+  "updated_at": "2026-12-19T22:05:42.548973+00:00",
+  "updated_kst": "2026년 12월 20일 07:05",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "티비",
+          "k": "부동산",
+          "m": "검색량 1000+"
+        },
+        {
+          "k": "라이언 와이스",
           "m": "검색량 100+"
         },
         {
-          "k": "리버풀 대 토트넘",
-          "m": "검색량 10000+"
+          "k": "와퍼",
+          "m": "검색량 100+"
         },
         {
-          "k": "레버쿠젠 대 아인트라흐트",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "남현희",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "엄지성",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "리즈 유나이티드 대 풀럼",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "노리치 시티 대 울브스",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "이영애",
+          "k": "saint-pierre milizac 대 psg",
           "m": "검색량 2000+"
         },
         {
-          "k": "듄: 파트 3",
+          "k": "김연경",
+          "m": "검색량 2000+"
+        },
+        {
+          "k": "barcelona vs real sociedad",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "프리미어리그 순위",
           "m": "검색량 100+"
         },
         {
-          "k": "맨 시티 대 헐 시티",
-          "m": "검색량 5000+"
+          "k": "맨시티 대 헐 시티",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "바르셀로나 대 레알 소시에다드",
+          "m": "검색량 2000+"
+        },
+        {
+          "k": "ลิเวอร์พูล พบ สเปอร์ส",
+          "m": "검색량 200+"
         }
       ]
     },
@@ -113,69 +113,69 @@
       ]
     },
     "daum": {
-      "updated": "2026-12-20T00:59:54.335+09:00",
+      "updated": "2026-12-20T07:01:05.893+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "문무 최예빈 첫 등장",
+          "k": "문무 최예빈 무조 첫 등장",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EC%B5%9C%EC%98%88%EB%B9%88%20%EC%B2%AB%20%EB%93%B1%EC%9E%A5"
-        },
-        {
-          "k": "측천무후",
-          "rank": 2,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
-        },
-        {
-          "k": "전참시 강주은 쇼호스트",
-          "rank": 3,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%A0%84%EC%B0%B8%EC%8B%9C%20%EA%B0%95%EC%A3%BC%EC%9D%80%20%EC%87%BC%ED%98%B8%EC%8A%A4%ED%8A%B8"
-        },
-        {
-          "k": "강소라 지구마불4 새 파트너 합류",
-          "rank": 4,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%95%EC%86%8C%EB%9D%BC%20%EC%A7%80%EA%B5%AC%EB%A7%88%EB%B6%884%20%EC%83%88%20%ED%8C%8C%ED%8A%B8%EB%84%88%20%ED%95%A9%EB%A5%98"
-        },
-        {
-          "k": "속풀이쇼 동치미 최홍림 이혼 위기",
-          "rank": 5,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%86%8D%ED%92%80%EC%9D%B4%EC%87%BC%20%EB%8F%99%EC%B9%98%EB%AF%B8%20%EC%B5%9C%ED%99%8D%EB%A6%BC%20%EC%9D%B4%ED%98%BC%20%EC%9C%84%EA%B8%B0"
-        },
-        {
-          "k": "골드 디거",
-          "rank": 6,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B3%A8%EB%93%9C%20%EB%94%94%EA%B1%B0"
-        },
-        {
-          "k": "전지적 참견 시점 이규한 솔비",
-          "rank": 7,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%A0%84%EC%A7%80%EC%A0%81%20%EC%B0%B8%EA%B2%AC%20%EC%8B%9C%EC%A0%90%20%EC%9D%B4%EA%B7%9C%ED%95%9C%20%EC%86%94%EB%B9%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EC%B5%9C%EC%98%88%EB%B9%88%20%EB%AC%B4%EC%A1%B0%20%EC%B2%AB%20%EB%93%B1%EC%9E%A5"
         },
         {
           "k": "1255회 로또 당첨 번호",
-          "rank": 8,
+          "rank": 2,
           "m": "다음 공식 실시간 트렌드",
           "url": "https://search.daum.net/search?w=tot&q=1255%ED%9A%8C%20%EB%A1%9C%EB%98%90%20%EB%8B%B9%EC%B2%A8%20%EB%B2%88%ED%98%B8"
         },
         {
-          "k": "그냥사람친구 김용건",
-          "rank": 9,
+          "k": "차정원 웨딩 화보 공개",
+          "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B7%B8%EB%83%A5%EC%82%AC%EB%9E%8C%EC%B9%9C%EA%B5%AC%20%EA%B9%80%EC%9A%A9%EA%B1%B4"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%B0%A8%EC%A0%95%EC%9B%90%20%EC%9B%A8%EB%94%A9%20%ED%99%94%EB%B3%B4%20%EA%B3%B5%EA%B0%9C"
         },
         {
-          "k": "동지",
+          "k": "한미 정상회담 이재명",
+          "rank": 4,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%9D%B4%EC%9E%AC%EB%AA%85"
+        },
+        {
+          "k": "도시여자대피소 태연",
+          "rank": 5,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EB%8F%84%EC%8B%9C%EC%97%AC%EC%9E%90%EB%8C%80%ED%94%BC%EC%86%8C%20%ED%83%9C%EC%97%B0"
+        },
+        {
+          "k": "한준호 행안부 장관 고발",
+          "rank": 6,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%95%88%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EA%B3%A0%EB%B0%9C"
+        },
+        {
+          "k": "김추월 윤나라 딸 공개",
+          "rank": 7,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%B6%94%EC%9B%94%20%EC%9C%A4%EB%82%98%EB%9D%BC%20%EB%94%B8%20%EA%B3%B5%EA%B0%9C"
+        },
+        {
+          "k": "속풀이쇼 동치미 최홍림",
+          "rank": 8,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EC%86%8D%ED%92%80%EC%9D%B4%EC%87%BC%20%EB%8F%99%EC%B9%98%EB%AF%B8%20%EC%B5%9C%ED%99%8D%EB%A6%BC"
+        },
+        {
+          "k": "놀면 뭐하니",
+          "rank": 9,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EB%86%80%EB%A9%B4%20%EB%AD%90%ED%95%98%EB%8B%88"
+        },
+        {
+          "k": "지구마불4 강소라 여행 파트너 합류",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%8F%99%EC%A7%80"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%A7%80%EA%B5%AC%EB%A7%88%EB%B6%884%20%EA%B0%95%EC%86%8C%EB%9D%BC%20%EC%97%AC%ED%96%89%20%ED%8C%8C%ED%8A%B8%EB%84%88%20%ED%95%A9%EB%A5%98"
         }
       ]
     },
@@ -227,44 +227,44 @@
   },
   "items": [
     {
-      "k": "티비",
+      "k": "부동산",
+      "m": "검색량 1000+"
+    },
+    {
+      "k": "라이언 와이스",
       "m": "검색량 100+"
     },
     {
-      "k": "리버풀 대 토트넘",
-      "m": "검색량 10000+"
+      "k": "와퍼",
+      "m": "검색량 100+"
     },
     {
-      "k": "레버쿠젠 대 아인트라흐트",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "남현희",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "엄지성",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "리즈 유나이티드 대 풀럼",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "노리치 시티 대 울브스",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "이영애",
+      "k": "saint-pierre milizac 대 psg",
       "m": "검색량 2000+"
     },
     {
-      "k": "듄: 파트 3",
+      "k": "김연경",
+      "m": "검색량 2000+"
+    },
+    {
+      "k": "barcelona vs real sociedad",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "프리미어리그 순위",
       "m": "검색량 100+"
     },
     {
-      "k": "맨 시티 대 헐 시티",
-      "m": "검색량 5000+"
+      "k": "맨시티 대 헐 시티",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "바르셀로나 대 레알 소시에다드",
+      "m": "검색량 2000+"
+    },
+    {
+      "k": "ลิเวอร์พูล พบ สเปอร์ส",
+      "m": "검색량 200+"
     }
   ]
 }
