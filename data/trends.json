@@ -1,54 +1,54 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-24T02:36:12.647930+00:00",
-  "updated_kst": "2026년 12월 24일 11:36",
+  "updated_at": "2026-12-24T10:18:35.917269+00:00",
+  "updated_kst": "2026년 12월 24일 19:18",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "혼외자",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "도둑",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "스페이스x",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "삼성카드",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "진성",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "신현송",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "우리",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "필라데피아 대 휴스턴",
+          "k": "시위",
           "m": "검색량 500+"
         },
         {
-          "k": "대동",
+          "k": "나솔",
+          "m": "검색량 2000+"
+        },
+        {
+          "k": "고경표",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "kf-21 보라매",
           "m": "검색량 500+"
         },
         {
-          "k": "디즈니",
+          "k": "경찰",
+          "m": "검색량 5000+"
+        },
+        {
+          "k": "가비",
+          "m": "검색량 2000+"
+        },
+        {
+          "k": "당진시",
           "m": "검색량 100+"
+        },
+        {
+          "k": "고등법원 판사",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "대한민국의 전시작전권 전환",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "옌스 카스트로프",
+          "m": "검색량 500+"
         }
       ]
     },
     "shopping": {
-      "updated": "20261222",
+      "updated": "20261223",
       "items": [
         {
           "k": "치이카와맥도날드",
@@ -57,57 +57,57 @@
           "tag": "buy"
         },
         {
-          "k": "티슈",
-          "m": "생활용품 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%ED%8B%B0%EC%8A%88",
-          "tag": "buy"
-        },
-        {
-          "k": "건조과일",
-          "m": "농산물 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%EA%B1%B4%EC%A1%B0%EA%B3%BC%EC%9D%BC",
-          "tag": "buy"
-        },
-        {
-          "k": "유리잔",
-          "m": "주방용품 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%EC%9C%A0%EB%A6%AC%EC%9E%94",
-          "tag": "buy"
-        },
-        {
-          "k": "손목밴드",
-          "m": "보호용품 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%EC%86%90%EB%AA%A9%EB%B0%B4%EB%93%9C",
-          "tag": "buy"
-        },
-        {
           "k": "로이드어썸오벌시계",
-          "m": "시계 · 상승 2",
+          "m": "시계 · 상승 4",
           "url": "https://shopping.naver.com/ns/search?query=%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%96%B4%EC%8D%B8%EC%98%A4%EB%B2%8C%EC%8B%9C%EA%B3%84",
           "tag": "buy"
         },
         {
-          "k": "웨이스트백",
-          "m": "남성가방 · 하락 1",
-          "url": "https://shopping.naver.com/ns/search?query=%EC%9B%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8%EB%B0%B1",
+          "k": "슬라이스스톤",
+          "m": "DIY자재/용품 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8A%A4%EC%8A%A4%ED%86%A4",
           "tag": "buy"
         },
         {
-          "k": "요가레깅스",
-          "m": "요가/필라테스 · 하락 1",
-          "url": "https://shopping.naver.com/ns/search?query=%EC%9A%94%EA%B0%80%EB%A0%88%EA%B9%85%EC%8A%A4",
+          "k": "클로브후리스",
+          "m": "여성의류 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%A1%9C%EB%B8%8C%ED%9B%84%EB%A6%AC%EC%8A%A4",
           "tag": "buy"
         },
         {
-          "k": "학생가방",
-          "m": "남성가방 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%ED%95%99%EC%83%9D%EA%B0%80%EB%B0%A9",
+          "k": "fl플라워반팔",
+          "m": "여성의류 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=fl%ED%94%8C%EB%9D%BC%EC%9B%8C%EB%B0%98%ED%8C%94",
           "tag": "buy"
         },
         {
-          "k": "주방수납",
-          "m": "주방용품 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%EC%A3%BC%EB%B0%A9%EC%88%98%EB%82%A9",
+          "k": "핏타민",
+          "m": "건강식품 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%95%8F%ED%83%80%EB%AF%BC",
+          "tag": "buy"
+        },
+        {
+          "k": "엠세라드헤어팩",
+          "m": "헤어케어 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%EC%97%A0%EC%84%B8%EB%9D%BC%EB%93%9C%ED%97%A4%EC%96%B4%ED%8C%A9",
+          "tag": "buy"
+        },
+        {
+          "k": "코앤삼백초lhf618",
+          "m": "건강식품 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%EC%BD%94%EC%95%A4%EC%82%BC%EB%B0%B1%EC%B4%88lhf618",
+          "tag": "buy"
+        },
+        {
+          "k": "폴라라골프공",
+          "m": "골프 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%8F%B4%EB%9D%BC%EB%9D%BC%EA%B3%A8%ED%94%84%EA%B3%B5",
+          "tag": "buy"
+        },
+        {
+          "k": "해피히피목도리",
+          "m": "수예 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%95%B4%ED%94%BC%ED%9E%88%ED%94%BC%EB%AA%A9%EB%8F%84%EB%A6%AC",
           "tag": "buy"
         }
       ]
@@ -177,7 +177,9 @@
           "m": "다음 공식 실시간 트렌드",
           "url": "https://search.daum.net/search?w=tot&q=%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80"
         }
-      ]
+      ],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     "creator": {
       "updated": "2026년 12월 23일",
@@ -222,49 +224,51 @@
           "k": "12회 APAN Star Awards",
           "m": "실시간 인기 검색어"
         }
-      ]
+      ],
+      "stale": true,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     }
   },
   "items": [
     {
-      "k": "혼외자",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "도둑",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "스페이스x",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "삼성카드",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "진성",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "신현송",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "우리",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "필라데피아 대 휴스턴",
+      "k": "시위",
       "m": "검색량 500+"
     },
     {
-      "k": "대동",
+      "k": "나솔",
+      "m": "검색량 2000+"
+    },
+    {
+      "k": "고경표",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "kf-21 보라매",
       "m": "검색량 500+"
     },
     {
-      "k": "디즈니",
+      "k": "경찰",
+      "m": "검색량 5000+"
+    },
+    {
+      "k": "가비",
+      "m": "검색량 2000+"
+    },
+    {
+      "k": "당진시",
       "m": "검색량 100+"
+    },
+    {
+      "k": "고등법원 판사",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "대한민국의 전시작전권 전환",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "옌스 카스트로프",
+      "m": "검색량 500+"
     }
   ]
 }
