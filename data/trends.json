@@ -1,13 +1,41 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-25T17:44:20.898819+00:00",
-  "updated_kst": "2026년 12월 26일 02:44",
+  "updated_at": "2026-12-25T22:51:52.457977+00:00",
+  "updated_kst": "2026년 12월 26일 07:51",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "삼성전기",
+          "k": "한국경제tv",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "김혜성",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "노경필",
           "m": "검색량 100+"
+        },
+        {
+          "k": "nfl",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "재난지원금",
+          "m": "검색량 5000+"
+        },
+        {
+          "k": "nba",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "뉴욕 대 샌안토니오",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "삼성전기",
+          "m": "검색량 200+"
         },
         {
           "k": "이선민",
@@ -15,34 +43,6 @@
         },
         {
           "k": "대한민국",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "임혜인",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "배준호",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "시가총액",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "너의 그라운드",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "성시경",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "미디어오늘",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "전북 현대 모터스 fc",
           "m": "검색량 200+"
         }
       ]
@@ -113,7 +113,7 @@
       ]
     },
     "daum": {
-      "updated": "2026-12-25T19:18:32.589+09:00",
+      "updated": "2026-12-26T07:48:29.424+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
@@ -124,62 +124,60 @@
           "url": "https://search.daum.net/search?w=tot&q=%EB%84%88%EC%9D%98%20%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C"
         },
         {
-          "k": "송파구 빌라 화재",
+          "k": "손수조 한동훈 복귀 반대",
           "rank": 2,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%86%90%EC%88%98%EC%A1%B0%20%ED%95%9C%EB%8F%99%ED%9B%88%20%EB%B3%B5%EA%B7%80%20%EB%B0%98%EB%8C%80"
         },
         {
-          "k": "SBS 가요대전 코르티스",
+          "k": "민간인 군부대 경비",
           "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=SBS%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EC%BD%94%EB%A5%B4%ED%8B%B0%EC%8A%A4"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%AF%BC%EA%B0%84%EC%9D%B8%20%EA%B5%B0%EB%B6%80%EB%8C%80%20%EA%B2%BD%EB%B9%84"
         },
         {
-          "k": "드라마 도깨비",
+          "k": "이재명 성탄 메시지",
           "rank": 4,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%93%9C%EB%9D%BC%EB%A7%88%20%EB%8F%84%EA%B9%A8%EB%B9%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EC%84%B1%ED%83%84%20%EB%A9%94%EC%8B%9C%EC%A7%80"
         },
         {
-          "k": "엄마가 미쳤어요",
+          "k": "오은영 19KG 감량",
           "rank": 5,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%20%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%98%A4%EC%9D%80%EC%98%81%2019KG%20%EA%B0%90%EB%9F%89"
         },
         {
-          "k": "해운대 택시 사고",
+          "k": "이개호 발언",
           "rank": 6,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%95%B4%EC%9A%B4%EB%8C%80%20%ED%83%9D%EC%8B%9C%20%EC%82%AC%EA%B3%A0"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EA%B0%9C%ED%98%B8%20%EB%B0%9C%EC%96%B8"
         },
         {
-          "k": "중고생 교복 행진",
+          "k": "김소유 남편 공개",
           "rank": 7,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%A4%91%EA%B3%A0%EC%83%9D%20%EA%B5%90%EB%B3%B5%20%ED%96%89%EC%A7%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%86%8C%EC%9C%A0%20%EB%82%A8%ED%8E%B8%20%EA%B3%B5%EA%B0%9C"
         },
         {
-          "k": "크로스 2",
+          "k": "SBS 가요대전 샤이니",
           "rank": 8,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%81%AC%EB%A1%9C%EC%8A%A4%202"
+          "url": "https://search.daum.net/search?w=tot&q=SBS%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EC%83%A4%EC%9D%B4%EB%8B%88"
         },
         {
-          "k": "제주 날씨",
+          "k": "제주공항 운항정보",
           "rank": 9,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%A0%9C%EC%A3%BC%20%EB%82%A0%EC%94%A8"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%A0%9C%EC%A3%BC%EA%B3%B5%ED%95%AD%20%EC%9A%B4%ED%95%AD%EC%A0%95%EB%B3%B4"
         },
         {
-          "k": "가요대전 라인업",
+          "k": "김수민 일침일갈",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%88%98%EB%AF%BC%20%EC%9D%BC%EC%B9%A8%EC%9D%BC%EA%B0%88"
         }
-      ],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      ]
     },
     "creator": {
       "updated": "2026년 12월 24일",
@@ -229,8 +227,36 @@
   },
   "items": [
     {
-      "k": "삼성전기",
+      "k": "한국경제tv",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "김혜성",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "노경필",
       "m": "검색량 100+"
+    },
+    {
+      "k": "nfl",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "재난지원금",
+      "m": "검색량 5000+"
+    },
+    {
+      "k": "nba",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "뉴욕 대 샌안토니오",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "삼성전기",
+      "m": "검색량 200+"
     },
     {
       "k": "이선민",
@@ -238,34 +264,6 @@
     },
     {
       "k": "대한민국",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "임혜인",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "배준호",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "시가총액",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "너의 그라운드",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "성시경",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "미디어오늘",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "전북 현대 모터스 fc",
       "m": "검색량 200+"
     }
   ]
