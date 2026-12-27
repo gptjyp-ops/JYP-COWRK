@@ -1,49 +1,49 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-27T00:44:44.394296+00:00",
-  "updated_kst": "2026년 12월 27일 09:44",
+  "updated_at": "2026-12-27T07:11:35.320793+00:00",
+  "updated_kst": "2026년 12월 27일 16:11",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "lg이노텍",
+          "k": "사발렌카",
           "m": "검색량 100+"
         },
         {
-          "k": "부동산",
-          "m": "검색량 5000+"
-        },
-        {
-          "k": "kia 타이거즈",
-          "m": "검색량 2000+"
-        },
-        {
-          "k": "이재명",
+          "k": "최용수",
           "m": "검색량 1000+"
         },
         {
-          "k": "증여",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "xrp 레저",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "天气",
+          "k": "박지훈 두산",
           "m": "검색량 500+"
         },
         {
-          "k": "天気",
-          "m": "검색량 100+"
+          "k": "크리스 페덱",
+          "m": "검색량 1000+"
         },
         {
-          "k": "예금",
-          "m": "검색량 2000+"
+          "k": "서울 sk 대 울산 현대모비스",
+          "m": "검색량 500+"
         },
         {
-          "k": "김영철",
-          "m": "검색량 5000+"
+          "k": "장흥군",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "도루",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "철도",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "자녀",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "고속철도",
+          "m": "검색량 500+"
         }
       ]
     },
@@ -113,69 +113,69 @@
       ]
     },
     "daum": {
-      "updated": "2026-12-27T09:38:54.520+09:00",
+      "updated": "2026-12-27T16:10:27.298+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "대법원장 탄핵 규탄",
+          "k": "중고생 교복행진",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%A4%91%EA%B3%A0%EC%83%9D%20%EA%B5%90%EB%B3%B5%ED%96%89%EC%A7%84"
         },
         {
-          "k": "김설현 천강 차트 진입",
+          "k": "리사 루이비통 가방 선물",
           "rank": 2,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%84%A4%ED%98%84%20%EC%B2%9C%EA%B0%95%20%EC%B0%A8%ED%8A%B8%20%EC%A7%84%EC%9E%85"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%A6%AC%EC%82%AC%20%EB%A3%A8%EC%9D%B4%EB%B9%84%ED%86%B5%20%EA%B0%80%EB%B0%A9%20%EC%84%A0%EB%AC%BC"
         },
         {
-          "k": "이채민 류다인 사진 속 남성 포착",
+          "k": "이재명 소신",
           "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%B1%84%EB%AF%BC%20%EB%A5%98%EB%8B%A4%EC%9D%B8%20%EC%82%AC%EC%A7%84%20%EC%86%8D%20%EB%82%A8%EC%84%B1%20%ED%8F%AC%EC%B0%A9"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EC%86%8C%EC%8B%A0"
+        },
+        {
+          "k": "한기범 아내 이혼 요구",
+          "rank": 4,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%ED%95%9C%EA%B8%B0%EB%B2%94%20%EC%95%84%EB%82%B4%20%EC%9D%B4%ED%98%BC%20%EC%9A%94%EA%B5%AC"
         },
         {
           "k": "1256회 로또 당첨 번호",
-          "rank": 4,
+          "rank": 5,
           "m": "다음 공식 실시간 트렌드",
           "url": "https://search.daum.net/search?w=tot&q=1256%ED%9A%8C%20%EB%A1%9C%EB%98%90%20%EB%8B%B9%EC%B2%A8%20%EB%B2%88%ED%98%B8"
         },
         {
-          "k": "SK하이닉스 HBM4E 양산",
-          "rank": 5,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20HBM4E%20%EC%96%91%EC%82%B0"
-        },
-        {
-          "k": "말자쇼",
+          "k": "박지훈 LG 박동원 보상선수 지명",
           "rank": 6,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%A7%90%EC%9E%90%EC%87%BC"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%B0%95%EC%A7%80%ED%9B%88%20LG%20%EB%B0%95%EB%8F%99%EC%9B%90%20%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98%20%EC%A7%80%EB%AA%85"
         },
         {
-          "k": "허경환 예비신부 공개",
+          "k": "전지적 참견 시점 강소라",
           "rank": 7,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EA%B3%B5%EA%B0%9C"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%A0%84%EC%A7%80%EC%A0%81%20%EC%B0%B8%EA%B2%AC%20%EC%8B%9C%EC%A0%90%20%EA%B0%95%EC%86%8C%EB%9D%BC"
         },
         {
-          "k": "한은 지방이전 대응 TF",
+          "k": "이지현 서인영 결혼식",
           "rank": 8,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%95%9C%EC%9D%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%8C%80%EC%9D%91%20TF"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%A7%80%ED%98%84%20%EC%84%9C%EC%9D%B8%EC%98%81%20%EA%B2%B0%ED%98%BC%EC%8B%9D"
         },
         {
-          "k": "이재명 약속",
+          "k": "김다영 모유 수유 공개",
           "rank": 9,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EC%95%BD%EC%86%8D"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EB%8B%A4%EC%98%81%20%EB%AA%A8%EC%9C%A0%20%EC%88%98%EC%9C%A0%20%EA%B3%B5%EA%B0%9C"
         },
         {
-          "k": "정가네",
+          "k": "서울 눈",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%A0%95%EA%B0%80%EB%84%A4"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%84%9C%EC%9A%B8%20%EB%88%88"
         }
       ]
     },
@@ -227,44 +227,44 @@
   },
   "items": [
     {
-      "k": "lg이노텍",
+      "k": "사발렌카",
       "m": "검색량 100+"
     },
     {
-      "k": "부동산",
-      "m": "검색량 5000+"
-    },
-    {
-      "k": "kia 타이거즈",
-      "m": "검색량 2000+"
-    },
-    {
-      "k": "이재명",
+      "k": "최용수",
       "m": "검색량 1000+"
     },
     {
-      "k": "증여",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "xrp 레저",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "天气",
+      "k": "박지훈 두산",
       "m": "검색량 500+"
     },
     {
-      "k": "天気",
-      "m": "검색량 100+"
+      "k": "크리스 페덱",
+      "m": "검색량 1000+"
     },
     {
-      "k": "예금",
-      "m": "검색량 2000+"
+      "k": "서울 sk 대 울산 현대모비스",
+      "m": "검색량 500+"
     },
     {
-      "k": "김영철",
-      "m": "검색량 5000+"
+      "k": "장흥군",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "도루",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "철도",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "자녀",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "고속철도",
+      "m": "검색량 500+"
     }
   ]
 }
