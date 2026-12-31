@@ -1,71 +1,65 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-31T02:40:08.934274+00:00",
-  "updated_kst": "2026년 12월 31일 11:40",
+  "updated_at": "2026-12-31T10:50:33.544245+00:00",
+  "updated_kst": "2026년 12월 31일 19:50",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "연휴",
+          "k": "중대범죄수사청",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "1월1일",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "김흥국",
           "m": "검색량 1000+"
         },
         {
-          "k": "캄보디아",
-          "m": "검색량 500+"
-        },
-        {
-          "k": "차태현",
-          "m": "검색량 500+"
-        },
-        {
-          "k": "이상일",
+          "k": "sbs 연기대상",
           "m": "검색량 100+"
         },
         {
-          "k": "굿파트너",
-          "m": "검색량 10000+"
+          "k": "홍수",
+          "m": "검색량 1000+"
         },
         {
-          "k": "한경",
-          "m": "검색량 2000+"
-        },
-        {
-          "k": "북구",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "happy new year",
+          "k": "양띠",
           "m": "검색량 100+"
         },
         {
-          "k": "리그 오브 레전드 챔피언스 코리아",
+          "k": "international adoption",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "승리",
           "m": "검색량 2000+"
         },
         {
-          "k": "타일러 오스틴",
+          "k": "배스킨라빈스",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "경기일보",
           "m": "검색량 200+"
         }
       ]
     },
     "shopping": {
-      "updated": "20261229",
+      "updated": "20261230",
       "items": [
         {
-          "k": "티니핑미니폰",
-          "m": "완구/인형 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%ED%8B%B0%EB%8B%88%ED%95%91%EB%AF%B8%EB%8B%88%ED%8F%B0",
-          "tag": "buy"
-        },
-        {
           "k": "코앤삼백초lhf618",
-          "m": "건강식품 · 하락 1",
+          "m": "건강식품 · 상승 2",
           "url": "https://shopping.naver.com/ns/search?query=%EC%BD%94%EC%95%A4%EC%82%BC%EB%B0%B1%EC%B4%88lhf618",
           "tag": "buy"
         },
         {
-          "k": "클로브후리스",
-          "m": "여성의류 · 하락 1",
-          "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%A1%9C%EB%B8%8C%ED%9B%84%EB%A6%AC%EC%8A%A4",
+          "k": "티니핑미니폰",
+          "m": "완구/인형 · 하락 1",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%8B%B0%EB%8B%88%ED%95%91%EB%AF%B8%EB%8B%88%ED%8F%B0",
           "tag": "buy"
         },
         {
@@ -75,107 +69,113 @@
           "tag": "buy"
         },
         {
-          "k": "뮤즈핑피규어",
-          "m": "완구/인형 · 신규",
-          "url": "https://shopping.naver.com/ns/search?query=%EB%AE%A4%EC%A6%88%ED%95%91%ED%94%BC%EA%B7%9C%EC%96%B4",
-          "tag": "buy"
-        },
-        {
-          "k": "동양건강침대",
-          "m": "침실가구 · 하락 2",
-          "url": "https://shopping.naver.com/ns/search?query=%EB%8F%99%EC%96%91%EA%B1%B4%EA%B0%95%EC%B9%A8%EB%8C%80",
+          "k": "클로브후리스",
+          "m": "여성의류 · 하락 1",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%A1%9C%EB%B8%8C%ED%9B%84%EB%A6%AC%EC%8A%A4",
           "tag": "buy"
         },
         {
           "k": "배추도사무도사키링",
-          "m": "패션소품 · 유지",
+          "m": "패션소품 · 상승 3",
           "url": "https://shopping.naver.com/ns/search?query=%EB%B0%B0%EC%B6%94%EB%8F%84%EC%82%AC%EB%AC%B4%EB%8F%84%EC%82%AC%ED%82%A4%EB%A7%81",
           "tag": "buy"
         },
         {
           "k": "클래퍼보드",
-          "m": "문구/사무용품 · 하락 3",
+          "m": "문구/사무용품 · 상승 3",
           "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%9E%98%ED%8D%BC%EB%B3%B4%EB%93%9C",
           "tag": "buy"
         },
         {
+          "k": "동양건강침대",
+          "m": "침실가구 · 유지",
+          "url": "https://shopping.naver.com/ns/search?query=%EB%8F%99%EC%96%91%EA%B1%B4%EA%B0%95%EC%B9%A8%EB%8C%80",
+          "tag": "buy"
+        },
+        {
+          "k": "파인애플젤리",
+          "m": "젤리/사탕/초콜릿 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%8C%8C%EC%9D%B8%EC%95%A0%ED%94%8C%EC%A0%A4%EB%A6%AC",
+          "tag": "buy"
+        },
+        {
           "k": "2027스타벅스플래너",
-          "m": "문구/사무용품 · 인기",
+          "m": "문구/사무용품 · 상승 3",
           "url": "https://shopping.naver.com/ns/search?query=2027%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%ED%94%8C%EB%9E%98%EB%84%88",
           "tag": "buy"
         },
         {
-          "k": "살로몬스피드크로스3",
-          "m": "등산 · 하락 4",
-          "url": "https://shopping.naver.com/ns/search?query=%EC%82%B4%EB%A1%9C%EB%AA%AC%EC%8A%A4%ED%94%BC%EB%93%9C%ED%81%AC%EB%A1%9C%EC%8A%A43",
+          "k": "파로광채크림엠플",
+          "m": "스킨케어 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%8C%8C%EB%A1%9C%EA%B4%91%EC%B1%84%ED%81%AC%EB%A6%BC%EC%97%A0%ED%94%8C",
           "tag": "buy"
         }
       ]
     },
     "daum": {
-      "updated": "2026-12-31T11:29:04.913+09:00",
+      "updated": "2026-12-31T19:48:42.960+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "롯데웰푸드 가격 인상",
+          "k": "문상민 KBS 연기대상 진행",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C%20%EA%B0%80%EA%B2%A9%20%EC%9D%B8%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EC%83%81%EB%AF%BC%20KBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%A7%84%ED%96%89"
+        },
+        {
+          "k": "박철민 모친상",
+          "rank": 2,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EB%B0%95%EC%B2%A0%EB%AF%BC%20%EB%AA%A8%EC%B9%9C%EC%83%81"
+        },
+        {
+          "k": "여야 일몰법 처리 합의",
+          "rank": 3,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98"
+        },
+        {
+          "k": "휘발유 최고가격제 해제",
+          "rank": 4,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%EC%A0%9C%20%ED%95%B4%EC%A0%9C"
+        },
+        {
+          "k": "유재석 SBS 연예대상 대상",
+          "rank": 5,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9C%A0%EC%9E%AC%EC%84%9D%20SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EB%8C%80%EC%83%81"
+        },
+        {
+          "k": "문근영 SBS 여자 신인상",
+          "rank": 6,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EA%B7%BC%EC%98%81%20SBS%20%EC%97%AC%EC%9E%90%20%EC%8B%A0%EC%9D%B8%EC%83%81"
+        },
+        {
+          "k": "일출시간",
+          "rank": 7,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%BC%EC%B6%9C%EC%8B%9C%EA%B0%84"
+        },
+        {
+          "k": "약손명가",
+          "rank": 8,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%EC%95%BD%EC%86%90%EB%AA%85%EA%B0%80"
+        },
+        {
+          "k": "해뜨는 시간",
+          "rank": 9,
+          "m": "다음 공식 실시간 트렌드",
+          "url": "https://search.daum.net/search?w=tot&q=%ED%95%B4%EB%9C%A8%EB%8A%94%20%EC%8B%9C%EA%B0%84"
         },
         {
           "k": "MBC 연기대상",
-          "rank": 2,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=MBC%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
-        },
-        {
-          "k": "김진희 여군 최초 사단장 임명",
-          "rank": 3,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%A7%84%ED%9D%AC%20%EC%97%AC%EA%B5%B0%20%EC%B5%9C%EC%B4%88%20%EC%82%AC%EB%8B%A8%EC%9E%A5%20%EC%9E%84%EB%AA%85"
-        },
-        {
-          "k": "정용진 신년행사 참석",
-          "rank": 4,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%A0%95%EC%9A%A9%EC%A7%84%20%EC%8B%A0%EB%85%84%ED%96%89%EC%82%AC%20%EC%B0%B8%EC%84%9D"
-        },
-        {
-          "k": "인천 문학경기장 복합돔 선정",
-          "rank": 5,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B8%EC%B2%9C%20%EB%AC%B8%ED%95%99%EA%B2%BD%EA%B8%B0%EC%9E%A5%20%EB%B3%B5%ED%95%A9%EB%8F%94%20%EC%84%A0%EC%A0%95"
-        },
-        {
-          "k": "SBS 연예대상",
-          "rank": 6,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
-        },
-        {
-          "k": "송하예 조매력 임신 발표",
-          "rank": 7,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%86%A1%ED%95%98%EC%98%88%20%EC%A1%B0%EB%A7%A4%EB%A0%A5%20%EC%9E%84%EC%8B%A0%20%EB%B0%9C%ED%91%9C"
-        },
-        {
-          "k": "박종복 금융보안 고도화",
-          "rank": 8,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%B0%95%EC%A2%85%EB%B3%B5%20%EA%B8%88%EC%9C%B5%EB%B3%B4%EC%95%88%20%EA%B3%A0%EB%8F%84%ED%99%94"
-        },
-        {
-          "k": "고딩형사",
-          "rank": 9,
-          "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B3%A0%EB%94%A9%ED%98%95%EC%82%AC"
-        },
-        {
-          "k": "약수역",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%95%BD%EC%88%98%EC%97%AD"
+          "url": "https://search.daum.net/search?w=tot&q=MBC%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
         }
       ]
     },
@@ -227,43 +227,43 @@
   },
   "items": [
     {
-      "k": "연휴",
+      "k": "중대범죄수사청",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "1월1일",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "김흥국",
       "m": "검색량 1000+"
     },
     {
-      "k": "캄보디아",
-      "m": "검색량 500+"
-    },
-    {
-      "k": "차태현",
-      "m": "검색량 500+"
-    },
-    {
-      "k": "이상일",
+      "k": "sbs 연기대상",
       "m": "검색량 100+"
     },
     {
-      "k": "굿파트너",
-      "m": "검색량 10000+"
+      "k": "홍수",
+      "m": "검색량 1000+"
     },
     {
-      "k": "한경",
-      "m": "검색량 2000+"
-    },
-    {
-      "k": "북구",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "happy new year",
+      "k": "양띠",
       "m": "검색량 100+"
     },
     {
-      "k": "리그 오브 레전드 챔피언스 코리아",
+      "k": "international adoption",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "승리",
       "m": "검색량 2000+"
     },
     {
-      "k": "타일러 오스틴",
+      "k": "배스킨라빈스",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "경기일보",
       "m": "검색량 200+"
     }
   ]
