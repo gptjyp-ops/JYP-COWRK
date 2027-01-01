@@ -1,49 +1,49 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2027-01-01T00:32:14.910271+00:00",
-  "updated_kst": "2027년 01월 01일 09:32",
+  "updated_at": "2027-01-01T08:15:22.843865+00:00",
+  "updated_kst": "2027년 01월 01일 17:15",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "한화 이글스",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "철도",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "전북 현대 모터스 fc",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "맥도날드",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "버스",
+          "k": "울산 현대모비스 대 서울 sk",
           "m": "검색량 500+"
         },
         {
-          "k": "딘딘",
-          "m": "검색량 200+"
+          "k": "엘니뇨",
+          "m": "검색량 1000+"
         },
         {
-          "k": "화재",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "장나라",
+          "k": "사고",
           "m": "검색량 2000+"
         },
         {
-          "k": "강성형",
+          "k": "이승엽",
+          "m": "검색량 1000+"
+        },
+        {
+          "k": "청년문화패스",
           "m": "검색량 500+"
         },
         {
-          "k": "새해 첫날 인사",
-          "m": "검색량 500+"
+          "k": "유시은",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "에스컬레이터",
+          "m": "검색량 1000+"
+        },
+        {
+          "k": "다시보기",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "구리",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "김연경",
+          "m": "검색량 10000+"
         }
       ]
     },
@@ -113,69 +113,69 @@
       ]
     },
     "daum": {
-      "updated": "2027-01-01T09:30:50.834+09:00",
+      "updated": "2027-01-01T17:11:14.265+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "작년 수출 사상 최대",
+          "k": "김장훈 제주 기름 방제",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%91%EB%85%84%20%EC%88%98%EC%B6%9C%20%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%9E%A5%ED%9B%88%20%EC%A0%9C%EC%A3%BC%20%EA%B8%B0%EB%A6%84%20%EB%B0%A9%EC%A0%9C"
         },
         {
-          "k": "홍지선 주택공급 전격전",
+          "k": "윤경호 우수연기상 수상",
           "rank": 2,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%99%8D%EC%A7%80%EC%84%A0%20%EC%A3%BC%ED%83%9D%EA%B3%B5%EA%B8%89%20%EC%A0%84%EA%B2%A9%EC%A0%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9C%A4%EA%B2%BD%ED%98%B8%20%EC%9A%B0%EC%88%98%EC%97%B0%EA%B8%B0%EC%83%81%20%EC%88%98%EC%83%81"
         },
         {
-          "k": "디스패치",
+          "k": "최주환 키움 방출 요청",
           "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%B5%9C%EC%A3%BC%ED%99%98%20%ED%82%A4%EC%9B%80%20%EB%B0%A9%EC%B6%9C%20%EC%9A%94%EC%B2%AD"
         },
         {
-          "k": "이재명 대통령 현충원 참배",
+          "k": "DB LG 제압",
           "rank": 4,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%98%84%EC%B6%A9%EC%9B%90%20%EC%B0%B8%EB%B0%B0"
+          "url": "https://search.daum.net/search?w=tot&q=DB%20LG%20%EC%A0%9C%EC%95%95"
         },
         {
-          "k": "트럼프 캐나다 車 관세 인상",
+          "k": "장혁 KBS 대상 공동수상",
           "rank": 5,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BA%90%EB%82%98%EB%8B%A4%20%E8%BB%8A%20%EA%B4%80%EC%84%B8%20%EC%9D%B8%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%A5%ED%98%81%20KBS%20%EB%8C%80%EC%83%81%20%EA%B3%B5%EB%8F%99%EC%88%98%EC%83%81"
         },
         {
-          "k": "소지섭 SBS 연기대상 대상",
+          "k": "대한항공 삼성화재 승리",
           "rank": 6,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%86%8C%EC%A7%80%EC%84%AD%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EB%8C%80%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC%20%EC%8A%B9%EB%A6%AC"
         },
         {
-          "k": "대학가 탄핵 규탄",
+          "k": "이재명 지지율",
           "rank": 7,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%8C%80%ED%95%99%EA%B0%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EC%A7%80%EC%A7%80%EC%9C%A8"
         },
         {
-          "k": "고딩형사",
+          "k": "장동혁 임기 주장",
           "rank": 8,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B3%A0%EB%94%A9%ED%98%95%EC%82%AC"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%A5%EB%8F%99%ED%98%81%20%EC%9E%84%EA%B8%B0%20%EC%A3%BC%EC%9E%A5"
         },
         {
-          "k": "비 공연 진행",
+          "k": "대학가 최후통첩",
           "rank": 9,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%B9%84%20%EA%B3%B5%EC%97%B0%20%EC%A7%84%ED%96%89"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%8C%80%ED%95%99%EA%B0%80%20%EC%B5%9C%ED%9B%84%ED%86%B5%EC%B2%A9"
         },
         {
-          "k": "결혼의 완성",
+          "k": "김연경 작전판 사과",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B2%B0%ED%98%BC%EC%9D%98%20%EC%99%84%EC%84%B1"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%97%B0%EA%B2%BD%20%EC%9E%91%EC%A0%84%ED%8C%90%20%EC%82%AC%EA%B3%BC"
         }
       ]
     },
@@ -227,44 +227,44 @@
   },
   "items": [
     {
-      "k": "한화 이글스",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "철도",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "전북 현대 모터스 fc",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "맥도날드",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "버스",
+      "k": "울산 현대모비스 대 서울 sk",
       "m": "검색량 500+"
     },
     {
-      "k": "딘딘",
-      "m": "검색량 200+"
+      "k": "엘니뇨",
+      "m": "검색량 1000+"
     },
     {
-      "k": "화재",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "장나라",
+      "k": "사고",
       "m": "검색량 2000+"
     },
     {
-      "k": "강성형",
+      "k": "이승엽",
+      "m": "검색량 1000+"
+    },
+    {
+      "k": "청년문화패스",
       "m": "검색량 500+"
     },
     {
-      "k": "새해 첫날 인사",
-      "m": "검색량 500+"
+      "k": "유시은",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "에스컬레이터",
+      "m": "검색량 1000+"
+    },
+    {
+      "k": "다시보기",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "구리",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "김연경",
+      "m": "검색량 10000+"
     }
   ]
 }
