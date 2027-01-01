@@ -1,49 +1,49 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2026-12-31T18:43:46.236044+00:00",
-  "updated_kst": "2027년 01월 01일 03:43",
+  "updated_at": "2027-01-01T00:32:14.910271+00:00",
+  "updated_kst": "2027년 01월 01일 09:32",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "new year's day",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "새해 첫날",
-          "m": "검색량 200000+"
-        },
-        {
-          "k": "주가",
-          "m": "검색량 2000+"
-        },
-        {
-          "k": "멜론",
+          "k": "한화 이글스",
           "m": "검색량 200+"
         },
         {
-          "k": "이상미",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "이찬원",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "디스패치",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "오늘",
-          "m": "검색량 500+"
-        },
-        {
-          "k": "이도현",
+          "k": "철도",
           "m": "검색량 100+"
         },
         {
-          "k": "황정음",
+          "k": "전북 현대 모터스 fc",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "맥도날드",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "버스",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "딘딘",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "화재",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "장나라",
           "m": "검색량 2000+"
+        },
+        {
+          "k": "강성형",
+          "m": "검색량 500+"
+        },
+        {
+          "k": "새해 첫날 인사",
+          "m": "검색량 500+"
         }
       ]
     },
@@ -113,115 +113,113 @@
       ]
     },
     "daum": {
-      "updated": "2026-12-31T19:48:42.960+09:00",
+      "updated": "2027-01-01T09:30:50.834+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "문상민 KBS 연기대상 진행",
+          "k": "작년 수출 사상 최대",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EC%83%81%EB%AF%BC%20KBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%A7%84%ED%96%89"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%91%EB%85%84%20%EC%88%98%EC%B6%9C%20%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80"
         },
         {
-          "k": "박철민 모친상",
+          "k": "홍지선 주택공급 전격전",
           "rank": 2,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%B0%95%EC%B2%A0%EB%AF%BC%20%EB%AA%A8%EC%B9%9C%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%ED%99%8D%EC%A7%80%EC%84%A0%20%EC%A3%BC%ED%83%9D%EA%B3%B5%EA%B8%89%20%EC%A0%84%EA%B2%A9%EC%A0%84"
         },
         {
-          "k": "여야 일몰법 처리 합의",
+          "k": "디스패치",
           "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98"
         },
         {
-          "k": "휘발유 최고가격제 해제",
+          "k": "이재명 대통령 현충원 참배",
           "rank": 4,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%EC%A0%9C%20%ED%95%B4%EC%A0%9C"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%98%84%EC%B6%A9%EC%9B%90%20%EC%B0%B8%EB%B0%B0"
         },
         {
-          "k": "유재석 SBS 연예대상 대상",
+          "k": "트럼프 캐나다 車 관세 인상",
           "rank": 5,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9C%A0%EC%9E%AC%EC%84%9D%20SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EB%8C%80%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BA%90%EB%82%98%EB%8B%A4%20%E8%BB%8A%20%EA%B4%80%EC%84%B8%20%EC%9D%B8%EC%83%81"
         },
         {
-          "k": "문근영 SBS 여자 신인상",
+          "k": "소지섭 SBS 연기대상 대상",
           "rank": 6,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EA%B7%BC%EC%98%81%20SBS%20%EC%97%AC%EC%9E%90%20%EC%8B%A0%EC%9D%B8%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%86%8C%EC%A7%80%EC%84%AD%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EB%8C%80%EC%83%81"
         },
         {
-          "k": "일출시간",
+          "k": "대학가 탄핵 규탄",
           "rank": 7,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%BC%EC%B6%9C%EC%8B%9C%EA%B0%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%8C%80%ED%95%99%EA%B0%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84"
         },
         {
-          "k": "약손명가",
+          "k": "고딩형사",
           "rank": 8,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%95%BD%EC%86%90%EB%AA%85%EA%B0%80"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B3%A0%EB%94%A9%ED%98%95%EC%82%AC"
         },
         {
-          "k": "해뜨는 시간",
+          "k": "비 공연 진행",
           "rank": 9,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%ED%95%B4%EB%9C%A8%EB%8A%94%20%EC%8B%9C%EA%B0%84"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%B9%84%20%EA%B3%B5%EC%97%B0%20%EC%A7%84%ED%96%89"
         },
         {
-          "k": "MBC 연기대상",
+          "k": "결혼의 완성",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=MBC%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B2%B0%ED%98%BC%EC%9D%98%20%EC%99%84%EC%84%B1"
         }
-      ],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      ]
     },
     "creator": {
-      "updated": "2026년 12월 30일",
+      "updated": "2026년 12월 31일",
       "items": [
         {
-          "k": "김연경 연예대상 수상",
+          "k": "제천 약혼남 살해 신상공개",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "한서희 투약 후회",
+          "k": "2026 MBC 연기대상 개최",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "박나래 갑질 무혐의",
+          "k": "새해인사",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "김경화 딸 수시 6관왕",
+          "k": "정승원 작별 선언, 고재현 유력",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "13기 옥순 아침상",
+          "k": "소희 둘째 임신",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "11기 순자 임신",
+          "k": "2026 MBC 연기대상 수상 결과",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "나는솔로 35기 직업",
+          "k": "제천 약혼남 살해",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "MBC 연예대상 김연경 수상",
+          "k": "흥국생명 도수빈 보상선수 지명",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "김민수 사인 앤 트레이드 롯데 이적설",
+          "k": "정승원",
           "m": "실시간 인기 검색어"
         },
         {
-          "k": "경북대 총회 연설 화제",
+          "k": "유재석 22번째 대상",
           "m": "실시간 인기 검색어"
         }
       ]
@@ -229,44 +227,44 @@
   },
   "items": [
     {
-      "k": "new year's day",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "새해 첫날",
-      "m": "검색량 200000+"
-    },
-    {
-      "k": "주가",
-      "m": "검색량 2000+"
-    },
-    {
-      "k": "멜론",
+      "k": "한화 이글스",
       "m": "검색량 200+"
     },
     {
-      "k": "이상미",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "이찬원",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "디스패치",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "오늘",
-      "m": "검색량 500+"
-    },
-    {
-      "k": "이도현",
+      "k": "철도",
       "m": "검색량 100+"
     },
     {
-      "k": "황정음",
+      "k": "전북 현대 모터스 fc",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "맥도날드",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "버스",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "딘딘",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "화재",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "장나라",
       "m": "검색량 2000+"
+    },
+    {
+      "k": "강성형",
+      "m": "검색량 500+"
+    },
+    {
+      "k": "새해 첫날 인사",
+      "m": "검색량 500+"
     }
   ]
 }
