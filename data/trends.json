@@ -1,181 +1,181 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2027-01-01T08:15:22.843865+00:00",
-  "updated_kst": "2027년 01월 01일 17:15",
+  "updated_at": "2027-01-01T16:44:08.254616+00:00",
+  "updated_kst": "2027년 01월 02일 01:44",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "울산 현대모비스 대 서울 sk",
+          "k": "배준호",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "챔피언십",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "브리스틀 시티 대 웨스트 햄",
           "m": "검색량 500+"
         },
         {
-          "k": "엘니뇨",
+          "k": "네옴 sc 대 알아흘리 사우디",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "스완지 시티 대 찰턴",
           "m": "검색량 1000+"
         },
         {
-          "k": "사고",
+          "k": "임세령",
           "m": "검색량 2000+"
         },
         {
-          "k": "이승엽",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "청년문화패스",
-          "m": "검색량 500+"
-        },
-        {
-          "k": "유시은",
+          "k": "도심",
           "m": "검색량 200+"
         },
         {
-          "k": "에스컬레이터",
-          "m": "검색량 1000+"
+          "k": "현금",
+          "m": "검색량 50000+"
         },
         {
-          "k": "다시보기",
+          "k": "김신영",
           "m": "검색량 200+"
         },
         {
-          "k": "구리",
-          "m": "검색량 100+"
-        },
-        {
-          "k": "김연경",
-          "m": "검색량 10000+"
+          "k": "ai 데이터 센터",
+          "m": "검색량 200+"
         }
       ]
     },
     "shopping": {
-      "updated": "20261230",
+      "updated": "20261231",
       "items": [
         {
-          "k": "코앤삼백초lhf618",
-          "m": "건강식품 · 상승 2",
-          "url": "https://shopping.naver.com/ns/search?query=%EC%BD%94%EC%95%A4%EC%82%BC%EB%B0%B1%EC%B4%88lhf618",
-          "tag": "buy"
-        },
-        {
-          "k": "티니핑미니폰",
-          "m": "완구/인형 · 하락 1",
-          "url": "https://shopping.naver.com/ns/search?query=%ED%8B%B0%EB%8B%88%ED%95%91%EB%AF%B8%EB%8B%88%ED%8F%B0",
-          "tag": "buy"
-        },
-        {
           "k": "쥬베시스",
-          "m": "스킨케어 · 상승 2",
+          "m": "스킨케어 · 유지",
           "url": "https://shopping.naver.com/ns/search?query=%EC%A5%AC%EB%B2%A0%EC%8B%9C%EC%8A%A4",
           "tag": "buy"
         },
         {
-          "k": "클로브후리스",
-          "m": "여성의류 · 하락 1",
-          "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%A1%9C%EB%B8%8C%ED%9B%84%EB%A6%AC%EC%8A%A4",
+          "k": "코앤삼백초lhf618",
+          "m": "건강식품 · 하락 4",
+          "url": "https://shopping.naver.com/ns/search?query=%EC%BD%94%EC%95%A4%EC%82%BC%EB%B0%B1%EC%B4%88lhf618",
           "tag": "buy"
         },
         {
           "k": "배추도사무도사키링",
-          "m": "패션소품 · 상승 3",
+          "m": "패션소품 · 유지",
           "url": "https://shopping.naver.com/ns/search?query=%EB%B0%B0%EC%B6%94%EB%8F%84%EC%82%AC%EB%AC%B4%EB%8F%84%EC%82%AC%ED%82%A4%EB%A7%81",
           "tag": "buy"
         },
         {
-          "k": "클래퍼보드",
-          "m": "문구/사무용품 · 상승 3",
-          "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%9E%98%ED%8D%BC%EB%B3%B4%EB%93%9C",
-          "tag": "buy"
-        },
-        {
-          "k": "동양건강침대",
-          "m": "침실가구 · 유지",
-          "url": "https://shopping.naver.com/ns/search?query=%EB%8F%99%EC%96%91%EA%B1%B4%EA%B0%95%EC%B9%A8%EB%8C%80",
+          "k": "2027연하장",
+          "m": "문구/사무용품 · 인기",
+          "url": "https://shopping.naver.com/ns/search?query=2027%EC%97%B0%ED%95%98%EC%9E%A5",
           "tag": "buy"
         },
         {
           "k": "파인애플젤리",
-          "m": "젤리/사탕/초콜릿 · 인기",
+          "m": "젤리/사탕/초콜릿 · 상승 1",
           "url": "https://shopping.naver.com/ns/search?query=%ED%8C%8C%EC%9D%B8%EC%95%A0%ED%94%8C%EC%A0%A4%EB%A6%AC",
           "tag": "buy"
         },
         {
+          "k": "클로브후리스",
+          "m": "여성의류 · 하락 4",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%A1%9C%EB%B8%8C%ED%9B%84%EB%A6%AC%EC%8A%A4",
+          "tag": "buy"
+        },
+        {
+          "k": "클래퍼보드",
+          "m": "문구/사무용품 · 하락 3",
+          "url": "https://shopping.naver.com/ns/search?query=%ED%81%B4%EB%9E%98%ED%8D%BC%EB%B3%B4%EB%93%9C",
+          "tag": "buy"
+        },
+        {
           "k": "2027스타벅스플래너",
-          "m": "문구/사무용품 · 상승 3",
+          "m": "문구/사무용품 · 하락 1",
           "url": "https://shopping.naver.com/ns/search?query=2027%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4%ED%94%8C%EB%9E%98%EB%84%88",
           "tag": "buy"
         },
         {
           "k": "파로광채크림엠플",
-          "m": "스킨케어 · 인기",
+          "m": "스킨케어 · 하락 2",
           "url": "https://shopping.naver.com/ns/search?query=%ED%8C%8C%EB%A1%9C%EA%B4%91%EC%B1%84%ED%81%AC%EB%A6%BC%EC%97%A0%ED%94%8C",
+          "tag": "buy"
+        },
+        {
+          "k": "동양건강침대",
+          "m": "침실가구 · 하락 6",
+          "url": "https://shopping.naver.com/ns/search?query=%EB%8F%99%EC%96%91%EA%B1%B4%EA%B0%95%EC%B9%A8%EB%8C%80",
           "tag": "buy"
         }
       ]
     },
     "daum": {
-      "updated": "2027-01-01T17:11:14.265+09:00",
+      "updated": "2027-01-02T01:02:12.906+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "김장훈 제주 기름 방제",
+          "k": "나 혼자 산다 이엘",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%9E%A5%ED%9B%88%20%EC%A0%9C%EC%A3%BC%20%EA%B8%B0%EB%A6%84%20%EB%B0%A9%EC%A0%9C"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4%20%EC%9D%B4%EC%97%98"
         },
         {
-          "k": "윤경호 우수연기상 수상",
+          "k": "듄 파트3",
           "rank": 2,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9C%A4%EA%B2%BD%ED%98%B8%20%EC%9A%B0%EC%88%98%EC%97%B0%EA%B8%B0%EC%83%81%20%EC%88%98%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%93%84%20%ED%8C%8C%ED%8A%B83"
         },
         {
-          "k": "최주환 키움 방출 요청",
+          "k": "고아라 손잡은 사진 공개",
           "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%B5%9C%EC%A3%BC%ED%99%98%20%ED%82%A4%EC%9B%80%20%EB%B0%A9%EC%B6%9C%20%EC%9A%94%EC%B2%AD"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B3%A0%EC%95%84%EB%9D%BC%20%EC%86%90%EC%9E%A1%EC%9D%80%20%EC%82%AC%EC%A7%84%20%EA%B3%B5%EA%B0%9C"
         },
         {
-          "k": "DB LG 제압",
+          "k": "김현이 SBS 연기대상 추모",
           "rank": 4,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=DB%20LG%20%EC%A0%9C%EC%95%95"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%ED%98%84%EC%9D%B4%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%B6%94%EB%AA%A8"
         },
         {
-          "k": "장혁 KBS 대상 공동수상",
+          "k": "임영웅 더 시즌즈 신년 특집",
           "rank": 5,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%A5%ED%98%81%20KBS%20%EB%8C%80%EC%83%81%20%EA%B3%B5%EB%8F%99%EC%88%98%EC%83%81"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%84%EC%98%81%EC%9B%85%20%EB%8D%94%20%EC%8B%9C%EC%A6%8C%EC%A6%88%20%EC%8B%A0%EB%85%84%20%ED%8A%B9%EC%A7%91"
         },
         {
-          "k": "대한항공 삼성화재 승리",
+          "k": "박건욱 마카오 공연 추가",
           "rank": 6,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC%20%EC%8A%B9%EB%A6%AC"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%B0%95%EA%B1%B4%EC%9A%B1%20%EB%A7%88%EC%B9%B4%EC%98%A4%20%EA%B3%B5%EC%97%B0%20%EC%B6%94%EA%B0%80"
         },
         {
-          "k": "이재명 지지율",
+          "k": "이정재 임세령 새해 맞이",
           "rank": 7,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EC%A7%80%EC%A7%80%EC%9C%A8"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%A0%95%EC%9E%AC%20%EC%9E%84%EC%84%B8%EB%A0%B9%20%EC%83%88%ED%95%B4%20%EB%A7%9E%EC%9D%B4"
         },
         {
-          "k": "장동혁 임기 주장",
+          "k": "김민수 축구선수",
           "rank": 8,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%A5%EB%8F%99%ED%98%81%20%EC%9E%84%EA%B8%B0%20%EC%A3%BC%EC%9E%A5"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EB%AF%BC%EC%88%98%20%EC%B6%95%EA%B5%AC%EC%84%A0%EC%88%98"
         },
         {
-          "k": "대학가 최후통첩",
+          "k": "맛있는 녀석들",
           "rank": 9,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%8C%80%ED%95%99%EA%B0%80%20%EC%B5%9C%ED%9B%84%ED%86%B5%EC%B2%A9"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%A7%9B%EC%9E%88%EB%8A%94%20%EB%85%80%EC%84%9D%EB%93%A4"
         },
         {
-          "k": "김연경 작전판 사과",
+          "k": "남대문 시장",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%97%B0%EA%B2%BD%20%EC%9E%91%EC%A0%84%ED%8C%90%20%EC%82%AC%EA%B3%BC"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%8B%9C%EC%9E%A5"
         }
       ]
     },
@@ -227,44 +227,44 @@
   },
   "items": [
     {
-      "k": "울산 현대모비스 대 서울 sk",
+      "k": "배준호",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "챔피언십",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "브리스틀 시티 대 웨스트 햄",
       "m": "검색량 500+"
     },
     {
-      "k": "엘니뇨",
+      "k": "네옴 sc 대 알아흘리 사우디",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "스완지 시티 대 찰턴",
       "m": "검색량 1000+"
     },
     {
-      "k": "사고",
+      "k": "임세령",
       "m": "검색량 2000+"
     },
     {
-      "k": "이승엽",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "청년문화패스",
-      "m": "검색량 500+"
-    },
-    {
-      "k": "유시은",
+      "k": "도심",
       "m": "검색량 200+"
     },
     {
-      "k": "에스컬레이터",
-      "m": "검색량 1000+"
+      "k": "현금",
+      "m": "검색량 50000+"
     },
     {
-      "k": "다시보기",
+      "k": "김신영",
       "m": "검색량 200+"
     },
     {
-      "k": "구리",
-      "m": "검색량 100+"
-    },
-    {
-      "k": "김연경",
-      "m": "검색량 10000+"
+      "k": "ai 데이터 센터",
+      "m": "검색량 200+"
     }
   ]
 }
