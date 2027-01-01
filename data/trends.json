@@ -1,48 +1,48 @@
 {
   "source": "Google Trends KR RSS + public realtime rankings",
-  "updated_at": "2027-01-01T16:44:08.254616+00:00",
-  "updated_kst": "2027년 01월 02일 01:44",
+  "updated_at": "2027-01-01T22:44:17.227928+00:00",
+  "updated_kst": "2027년 01월 02일 07:44",
   "sources": {
     "google": {
       "items": [
         {
-          "k": "배준호",
+          "k": "환율",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "박용진",
           "m": "검색량 200+"
         },
         {
-          "k": "챔피언십",
+          "k": "사관학교",
           "m": "검색량 200+"
         },
         {
-          "k": "브리스틀 시티 대 웨스트 햄",
+          "k": "중국",
+          "m": "검색량 200+"
+        },
+        {
+          "k": "버닝썬",
+          "m": "검색량 100+"
+        },
+        {
+          "k": "중앙일보",
           "m": "검색량 500+"
         },
         {
-          "k": "네옴 sc 대 알아흘리 사우디",
-          "m": "검색량 200+"
+          "k": "김도영",
+          "m": "검색량 100+"
         },
         {
-          "k": "스완지 시티 대 찰턴",
-          "m": "검색량 1000+"
-        },
-        {
-          "k": "임세령",
+          "k": "리즈 유나이티드 대 에버턴",
           "m": "검색량 2000+"
         },
         {
-          "k": "도심",
-          "m": "검색량 200+"
+          "k": "서울역",
+          "m": "검색량 10000+"
         },
         {
-          "k": "현금",
-          "m": "검색량 50000+"
-        },
-        {
-          "k": "김신영",
-          "m": "검색량 200+"
-        },
-        {
-          "k": "ai 데이터 센터",
+          "k": "김장훈",
           "m": "검색량 200+"
         }
       ]
@@ -113,69 +113,69 @@
       ]
     },
     "daum": {
-      "updated": "2027-01-02T01:02:12.906+09:00",
+      "updated": "2027-01-02T07:40:58.280+09:00",
       "provider": "Daum official",
       "source_url": "https://www.daum.net/",
       "items": [
         {
-          "k": "나 혼자 산다 이엘",
+          "k": "나 혼자 산다 이엘 일상",
           "rank": 1,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4%20%EC%9D%B4%EC%97%98"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4%20%EC%9D%B4%EC%97%98%20%EC%9D%BC%EC%83%81"
         },
         {
-          "k": "듄 파트3",
+          "k": "이정재 임세령 새해맞이",
           "rank": 2,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%93%84%20%ED%8C%8C%ED%8A%B83"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%A0%95%EC%9E%AC%20%EC%9E%84%EC%84%B8%EB%A0%B9%20%EC%83%88%ED%95%B4%EB%A7%9E%EC%9D%B4"
         },
         {
-          "k": "고아라 손잡은 사진 공개",
+          "k": "더 시즌즈 임영웅 신년 특집",
           "rank": 3,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B3%A0%EC%95%84%EB%9D%BC%20%EC%86%90%EC%9E%A1%EC%9D%80%20%EC%82%AC%EC%A7%84%20%EA%B3%B5%EA%B0%9C"
+          "url": "https://search.daum.net/search?w=tot&q=%EB%8D%94%20%EC%8B%9C%EC%A6%8C%EC%A6%88%20%EC%9E%84%EC%98%81%EC%9B%85%20%EC%8B%A0%EB%85%84%20%ED%8A%B9%EC%A7%91"
         },
         {
-          "k": "김현이 SBS 연기대상 추모",
+          "k": "손나은 김부장 수상",
           "rank": 4,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%ED%98%84%EC%9D%B4%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%B6%94%EB%AA%A8"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%86%90%EB%82%98%EC%9D%80%20%EA%B9%80%EB%B6%80%EC%9E%A5%20%EC%88%98%EC%83%81"
         },
         {
-          "k": "임영웅 더 시즌즈 신년 특집",
+          "k": "김정우 출연 예고",
           "rank": 5,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9E%84%EC%98%81%EC%9B%85%20%EB%8D%94%20%EC%8B%9C%EC%A6%8C%EC%A6%88%20%EC%8B%A0%EB%85%84%20%ED%8A%B9%EC%A7%91"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%A0%95%EC%9A%B0%20%EC%B6%9C%EC%97%B0%20%EC%98%88%EA%B3%A0"
         },
         {
-          "k": "박건욱 마카오 공연 추가",
+          "k": "현대모비스 이승현 SK전 승리",
           "rank": 6,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%B0%95%EA%B1%B4%EC%9A%B1%20%EB%A7%88%EC%B9%B4%EC%98%A4%20%EA%B3%B5%EC%97%B0%20%EC%B6%94%EA%B0%80"
+          "url": "https://search.daum.net/search?w=tot&q=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EC%9D%B4%EC%8A%B9%ED%98%84%20SK%EC%A0%84%20%EC%8A%B9%EB%A6%AC"
         },
         {
-          "k": "이정재 임세령 새해 맞이",
+          "k": "아일릿 모카 홍백가합전",
           "rank": 7,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%A0%95%EC%9E%AC%20%EC%9E%84%EC%84%B8%EB%A0%B9%20%EC%83%88%ED%95%B4%20%EB%A7%9E%EC%9D%B4"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%95%84%EC%9D%BC%EB%A6%BF%20%EB%AA%A8%EC%B9%B4%20%ED%99%8D%EB%B0%B1%EA%B0%80%ED%95%A9%EC%A0%84"
         },
         {
-          "k": "김민수 축구선수",
+          "k": "가수 장한별",
           "rank": 8,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EB%AF%BC%EC%88%98%20%EC%B6%95%EA%B5%AC%EC%84%A0%EC%88%98"
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%88%98%20%EC%9E%A5%ED%95%9C%EB%B3%84"
         },
         {
-          "k": "맛있는 녀석들",
+          "k": "이재용 부자 순위 95위",
           "rank": 9,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%A7%9B%EC%9E%88%EB%8A%94%20%EB%85%80%EC%84%9D%EB%93%A4"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%EC%9E%AC%EC%9A%A9%20%EB%B6%80%EC%9E%90%20%EC%88%9C%EC%9C%84%2095%EC%9C%84"
         },
         {
-          "k": "남대문 시장",
+          "k": "원희룡 비판",
           "rank": 10,
           "m": "다음 공식 실시간 트렌드",
-          "url": "https://search.daum.net/search?w=tot&q=%EB%82%A8%EB%8C%80%EB%AC%B8%20%EC%8B%9C%EC%9E%A5"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9B%90%ED%9D%AC%EB%A3%A1%20%EB%B9%84%ED%8C%90"
         }
       ]
     },
@@ -227,43 +227,43 @@
   },
   "items": [
     {
-      "k": "배준호",
+      "k": "환율",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "박용진",
       "m": "검색량 200+"
     },
     {
-      "k": "챔피언십",
+      "k": "사관학교",
       "m": "검색량 200+"
     },
     {
-      "k": "브리스틀 시티 대 웨스트 햄",
+      "k": "중국",
+      "m": "검색량 200+"
+    },
+    {
+      "k": "버닝썬",
+      "m": "검색량 100+"
+    },
+    {
+      "k": "중앙일보",
       "m": "검색량 500+"
     },
     {
-      "k": "네옴 sc 대 알아흘리 사우디",
-      "m": "검색량 200+"
+      "k": "김도영",
+      "m": "검색량 100+"
     },
     {
-      "k": "스완지 시티 대 찰턴",
-      "m": "검색량 1000+"
-    },
-    {
-      "k": "임세령",
+      "k": "리즈 유나이티드 대 에버턴",
       "m": "검색량 2000+"
     },
     {
-      "k": "도심",
-      "m": "검색량 200+"
+      "k": "서울역",
+      "m": "검색량 10000+"
     },
     {
-      "k": "현금",
-      "m": "검색량 50000+"
-    },
-    {
-      "k": "김신영",
-      "m": "검색량 200+"
-    },
-    {
-      "k": "ai 데이터 센터",
+      "k": "김장훈",
       "m": "검색량 200+"
     }
   ]
